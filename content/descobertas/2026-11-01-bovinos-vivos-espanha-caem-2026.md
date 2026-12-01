@@ -12,6 +12,9 @@ sources:
     url: "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pheadm/default/table"
 ---
 
+> **Atualização (1 de dezembro de 2026):** o Eurostat reviu em baixa os meses de junho a agosto de 2026. Com os dados revistos, janeiro–agosto de 2026 passa a 6 834 t e 34,0 M€. Ver [a descoberta de 1 de dezembro](/bovino-pt/descobertas/2026-12-01-vivos-descem-carne-sobe-espanha/), com os números até setembro.
+
+
 Depois do recorde de 2025, as vendas de **bovinos vivos** (código 0102 da Nomenclatura Combinada) de Portugal para Espanha recuaram em 2026. Somando os meses de **janeiro a agosto** (o último mês publicado pelo Eurostat):
 
 | Janeiro–agosto | Valor | Peso | Valor médio por kg |
