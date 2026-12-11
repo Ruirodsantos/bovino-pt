@@ -12,7 +12,7 @@ export const FRASE: Record<string, string> = {
 };
 /** Ordem editorial da galeria e tamanho de cada mosaico. */
 export const ORDEM: [string, string][] = [
-  ["mirandesa", "t-a"], ["barrosa", "t-b"], ["maronesa", "t-c"], ["cachena", "t-c"], ["arouquesa", "t-c"], ["ramo-grande", "t-d"], ["mertolenga", "t-c"],
+  ["mirandesa", "t-a"], ["barrosa", "t-b"], ["maronesa", "t-c"], ["cachena", "t-c"], ["arouquesa", "t-c"], ["ramo-grande", "t-d"], ["catrina", "t-c"], ["mertolenga", "t-c"],
   ["alentejana", "t-f"], ["minhota", "t-e"], ["marinhoa", "t-e"], ["garvonesa", "t-c"], ["algarvia", "t-c"],
   ["preta", "t-c"], ["jarmelista", "t-e"], ["brava-de-lide", "t-e"],
 ];
