@@ -17,7 +17,7 @@
     "period": "nov.–dez. 2025",
     "period_en": "Nov–Dec 2025",
     "published": "2026-11-18",
-    "verified": "2026-12-17"
+    "verified": "2026-12-18"
    }
   },
   {
@@ -38,7 +38,7 @@
     "period": "nov. 2025 – out. 2026",
     "period_en": "Nov 2025 – Oct 2026",
     "published": "2026-12-16",
-    "verified": "2026-12-17"
+    "verified": "2026-12-18"
    }
   },
   {
@@ -56,7 +56,7 @@
     "period": "nov. 2025 – out. 2026",
     "period_en": "Nov 2025 – Oct 2026",
     "published": "2026-12-16",
-    "verified": "2026-12-17"
+    "verified": "2026-12-18"
    }
   },
   {
@@ -74,25 +74,25 @@
     "period": "nov. 2025 – out. 2026",
     "period_en": "Nov 2025 – Oct 2026",
     "published": "2026-12-16",
-    "verified": "2026-12-17"
+    "verified": "2026-12-18"
    }
   },
   {
    "id": "pt_slaughter_heads",
    "label": "bovinos abatidos em matadouros portugueses",
-   "value": 346610.0,
+   "value": 343810.0,
    "unit": "cabeças",
    "label_en": "cattle slaughtered in Portuguese abattoirs",
-   "context_en": "Sep 2025 – Aug 2026 (12 months)",
-   "context": "set. 2025 – ago. 2026 (12 meses)",
+   "context_en": "Oct 2025 – Sep 2026 (12 months)",
+   "context": "out. 2025 – set. 2026 (12 meses)",
    "footnote": {
     "source": "Eurostat",
     "source_code": "apro_mt_pheadm",
     "dataset": "bovine_slaughter_heads_monthly",
-    "period": "set. 2025 – ago. 2026",
-    "period_en": "Sep 2025 – Aug 2026",
-    "published": "2026-12-07",
-    "verified": "2026-12-17"
+    "period": "out. 2025 – set. 2026",
+    "period_en": "Oct 2025 – Sep 2026",
+    "published": "2026-12-17",
+    "verified": "2026-12-18"
    }
   },
   {
@@ -110,7 +110,7 @@
     "period": "2025",
     "period_en": "2025",
     "published": "2026-10-06",
-    "verified": "2026-12-17"
+    "verified": "2026-12-18"
    }
   }
  ],
@@ -124,7 +124,7 @@
    "first_period": "2005",
    "last_period": "2025",
    "publication_date": "2026-11-18",
-   "retrieved_at": "2026-12-17T11:42:34+00:00",
+   "retrieved_at": "2026-12-18T11:22:28+00:00",
    "source_code": "apro_mt_lscatl"
   },
   {
@@ -132,11 +132,11 @@
    "title_pt": "Bovinos abatidos em matadouros (cabeças, mensal)",
    "title_en": "Cattle slaughtered in abattoirs (head, monthly)",
    "state": "ok",
-   "rows": 521,
+   "rows": 522,
    "first_period": "2005-01",
    "last_period": "2026-09",
-   "publication_date": "2026-12-07",
-   "retrieved_at": "2026-12-17T11:42:36+00:00",
+   "publication_date": "2026-12-17",
+   "retrieved_at": "2026-12-18T11:22:30+00:00",
    "source_code": "apro_mt_pheadm"
   },
   {
@@ -148,7 +148,7 @@
    "first_period": "2005",
    "last_period": "2025",
    "publication_date": "2026-10-06",
-   "retrieved_at": "2026-12-17T11:42:37+00:00",
+   "retrieved_at": "2026-12-18T11:22:32+00:00",
    "source_code": "apro_mt_pann"
   },
   {
@@ -159,8 +159,8 @@
    "rows": 100,
    "first_period": "2010",
    "last_period": "2023",
-   "publication_date": "2026-12-02",
-   "retrieved_at": "2026-12-17T11:42:39+00:00",
+   "publication_date": "2026-12-17",
+   "retrieved_at": "2026-12-18T11:22:33+00:00",
    "source_code": "ef_lsk_main"
   },
   {
@@ -172,7 +172,7 @@
    "first_period": "2005-01",
    "last_period": "2026-10",
    "publication_date": "2026-12-16",
-   "retrieved_at": "2026-12-17T11:42:40+00:00",
+   "retrieved_at": "2026-12-18T11:22:35+00:00",
    "source_code": "DS-045409"
   },
   {
@@ -184,12 +184,12 @@
    "first_period": "2005-01",
    "last_period": "2026-10",
    "publication_date": "2026-12-16",
-   "retrieved_at": "2026-12-17T11:43:10+00:00",
+   "retrieved_at": "2026-12-18T11:23:31+00:00",
    "source_code": "DS-045409"
   }
  ],
  "last_run": {
-  "finished_at": "2026-12-17T11:43:13+00:00",
+  "finished_at": "2026-12-18T11:23:35+00:00",
   "datasets": [
    {
     "dataset": "bovine_population",
@@ -200,7 +200,7 @@
    {
     "dataset": "bovine_slaughter_heads_monthly",
     "state": "ok",
-    "rows": 521,
+    "rows": 522,
     "last_period": "2026-09"
    },
    {

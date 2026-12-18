@@ -1,0 +1,16 @@
+{
+ "dataset": "bovine_slaughter_heads_monthly",
+ "retrieved_at": "2026-12-18T11:22:30+00:00",
+ "requests": [
+  {
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/apro_mt_pheadm?format=JSON&lang=en&sinceTimePeriod=2005&geo=PT&geo=ES&meat=B1000&unit=THS_HD",
+   "status": 200,
+   "bytes": 20126,
+   "file": "response_00.json",
+   "sha256": "367f0459a6c7aee065279a5202ca77ba3d7b8692efaf0eaf81419bf911e606c1",
+   "source_updated": "2026-12-17T23:00:00+0100"
+  }
+ ],
+ "used_code": "apro_mt_pheadm",
+ "attempts": []
+}

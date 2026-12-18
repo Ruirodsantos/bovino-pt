@@ -1,0 +1,24 @@
+{
+ "dataset": "trade_beef_pt_es",
+ "retrieved_at": "2026-12-18T11:23:31+00:00",
+ "requests": [
+  {
+   "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&lang=en&sinceTimePeriod=2005&reporter=PT&partner=ES&product=0201&flow=1&flow=2&freq=M",
+   "status": 200,
+   "bytes": 26041,
+   "file": "response_00.json",
+   "sha256": "1728546be08eaedc958c9188df969b9d621bd5f39bde83f45c70081394e299bd",
+   "source_updated": "2026-12-16T11:00:00+0100"
+  },
+  {
+   "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&lang=en&sinceTimePeriod=2005&reporter=PT&partner=ES&product=0202&flow=1&flow=2&freq=M",
+   "status": 200,
+   "bytes": 24917,
+   "file": "response_01.json",
+   "sha256": "13319fd3eda659ebf0cbdad8fdb9ef39bbb09ce566815b4537ea958a3e6babbf",
+   "source_updated": "2026-12-16T11:00:00+0100"
+  }
+ ],
+ "used_code": "DS-045409",
+ "attempts": []
+}
