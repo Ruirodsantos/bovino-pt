@@ -1,5 +1,5 @@
 {
- "finished_at": "2026-12-22T12:44:52+00:00",
+ "finished_at": "2026-12-23T12:22:19+00:00",
  "datasets": [
   {
    "dataset": "bovine_population",
@@ -10,8 +10,8 @@
   {
    "dataset": "bovine_slaughter_heads_monthly",
    "state": "ok",
-   "rows": 522,
-   "last_period": "2026-09"
+   "rows": 524,
+   "last_period": "2026-10"
   },
   {
    "dataset": "bovine_slaughter_tonnes",
@@ -39,5 +39,5 @@
   }
  ],
  "review_rows": 6,
- "revisions": 0
+ "revisions": 1
 }
