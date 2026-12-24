@@ -1,5 +1,5 @@
 {
- "finished_at": "2026-12-23T12:22:19+00:00",
+ "finished_at": "2026-12-24T12:31:43+00:00",
  "datasets": [
   {
    "dataset": "bovine_population",
@@ -39,5 +39,5 @@
   }
  ],
  "review_rows": 6,
- "revisions": 1
+ "revisions": 0
 }
