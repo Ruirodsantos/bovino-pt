@@ -1,5 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
+import ToolCards from "../components/ToolCards.astro";
+import Crumbs from "../components/Crumbs.astro";
 import Photo from "../components/Photo.astro";
 import Img from "../components/proto/Img.astro";
 import { breeds, breedEn, uniquePhoto, REGIONS, REGION_LABELS } from "../lib/data";
@@ -27,6 +29,7 @@ const gapNames = gaps.map((g) => g.name).join(", ");
     <h1 style="font-size:clamp(2.2rem,6vw,4.4rem);margin:.15em 0 .3em">{T("As raças", "The breeds", "Las razas", "Les races")}</h1>
     <p class="lead">{T("Escolha uma paisagem e siga a raça que a habita.", "Pick a landscape and follow the breed that lives there.", "Elija un paisaje y siga a la raza que lo habita.", "Choisissez un paysage et suivez la race qui l'habite.")}</p>
   </div></section>
+  <section class="block" style="padding:1.2rem 0 .4rem;border-top:0"><div class="wrap"><ToolCards lang={lang} /></div></section>
   <section class="block map" id="mapa">
     <div class="wrap">
       <span class="eyebrow">{T("Mapa", "Map", "Mapa", "Carte")}</span>

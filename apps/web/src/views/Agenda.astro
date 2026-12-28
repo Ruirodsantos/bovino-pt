@@ -1,0 +1,50 @@
+---
+import fs from "node:fs";
+import path from "node:path";
+import Base from "../layouts/Base.astro";
+import Crumbs from "../components/Crumbs.astro";
+import ToolCards from "../components/ToolCards.astro";
+import { fmtDate } from "../lib/data";
+import { href, tr, type Lang } from "../i18n";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const T = tr(lang);
+const reg = JSON.parse(fs.readFileSync(path.join(process.cwd(), "../../data/registry/agenda.json"), "utf-8"));
+const need = ["nome", "data_inicio", "data_fim", "municipio", "organizador", "url", "verificado_em"];
+const events: any[] = [...reg.eventos].sort((a, b) => a.data_inicio.localeCompare(b.data_inicio));
+for (const e of events) {
+  for (const k of need) if (!e[k]) throw new Error(`agenda.json: evento sem «${k}»`);
+  if (!/^2027-\d\d-\d\d$/.test(e.data_inicio) || !/^2027-\d\d-\d\d$/.test(e.data_fim)) throw new Error(`agenda.json: só são admitidas datas de 2027 (${e.nome})`);
+  if (!/^https:\/\//.test(e.url)) throw new Error(`agenda.json: URL inválido (${e.nome})`);
+}
+const title = T("Agenda e feiras", "Events and fairs", "Agenda y ferias", "Agenda et foires");
+const L = (u: string, t: string) => `<a href="${u}" rel="noopener">${t} ↗</a>`;
+---
+<Base lang={lang} title={title} description={T("Feiras, concursos e encontros de bovinos em 2027: só datas confirmadas pelo organizador ou pelo município, e um guia para encontrar as restantes nas fontes oficiais.", "Cattle fairs, shows and meetings in 2027: only dates confirmed by the organiser or municipality, plus a guide to finding the rest at official sources.", "Ferias, concursos y encuentros de bovinos en 2027: solo fechas confirmadas por el organizador o el municipio, y una guía para encontrar el resto en fuentes oficiales.", "Foires, concours et rencontres de bovins en 2027 : seules les dates confirmées par l'organisateur ou la commune, et un guide pour trouver le reste aux sources officielles.")}>
+  <article class="block" style="border-top:0;padding-top:clamp(90px,10vw,130px)"><div class="wrap narrow">
+    <Crumbs lang={lang} trail={[{ t: T("Mercado", "Market", "Mercado", "Marché"), p: "mercado-em-portugal/" }, { t: title }]} />
+    <h1>{title}</h1>
+    <p class="lede">{T("Só publicamos uma data quando o organizador ou o município a confirma numa página oficial, com a data em que a verificámos. Não usamos datas de edições anteriores nem estimativas.", "We only publish a date when the organiser or municipality confirms it on an official page, with the date we checked it. We do not use dates from earlier editions, nor estimates.", "Solo publicamos una fecha cuando el organizador o el municipio la confirma en una página oficial, con la fecha en que la comprobamos. No usamos fechas de ediciones anteriores ni estimaciones.", "Nous ne publions une date que lorsque l'organisateur ou la commune la confirme sur une page officielle, avec la date de notre vérification. Nous n'utilisons ni dates d'éditions précédentes ni estimations.")}</p>
+
+    <h2>{T("Datas confirmadas para 2027", "Confirmed dates for 2027", "Fechas confirmadas para 2027", "Dates confirmées pour 2027")}</h2>
+    {events.length ? (
+      <ul class="agenda-list">{events.map((e) => <li><strong>{e.nome}</strong><br />{fmtDate(e.data_inicio, lang)}{e.data_fim !== e.data_inicio ? ` → ${fmtDate(e.data_fim, lang)}` : ""} · {e.municipio} · {e.organizador}<br /><small><Fragment set:html={L(e.url, T("Página do organizador", "Organiser's page", "Página del organizador", "Page de l'organisateur"))} /> · {T("verificado em", "checked on", "verificado el", "vérifié le")} {fmtDate(e.verificado_em, lang)}</small></li>)}</ul>
+    ) : (
+      <div class="agenda-empty" style="padding:1.4em 1.2em;border:1px dashed rgba(41,61,48,.35);border-radius:14px;margin:1em 0">
+        <p style="margin:0 0 .5em"><strong>{T("Ainda não há datas de 2027 confirmadas por município ou organizador nas fontes que consultámos.", "There are no 2027 dates confirmed by a municipality or organiser in the sources we checked yet.", "Aún no hay fechas de 2027 confirmadas por un municipio u organizador en las fuentes que consultamos.", "Aucune date de 2027 n'est encore confirmée par une commune ou un organisateur dans les sources consultées.")}</strong></p>
+        <p style="margin:0">{T("Por exemplo, a Feira Nacional de Agricultura (Santarém) decorreu de 6 a 14 de junho em 2026; para 2027 não encontrámos uma data confirmada pelo organizador, por isso não a indicamos. Última verificação:", "For example, the Feira Nacional de Agricultura (Santarém) ran from 6 to 14 June in 2026; for 2027 we found no date confirmed by the organiser, so we do not list one. Last check:", "Por ejemplo, la Feira Nacional de Agricultura (Santarém) se celebró del 6 al 14 de junio de 2026; para 2027 no hemos encontrado una fecha confirmada por el organizador, por lo que no la indicamos. Última comprobación:", "Par exemple, la Feira Nacional de Agricultura (Santarém) s'est tenue du 6 au 14 juin 2026 ; pour 2027 nous n'avons trouvé aucune date confirmée par l'organisateur, nous n'en indiquons donc pas. Dernière vérification :")} {fmtDate(reg.atualizado, lang)}.</p>
+      </div>
+    )}
+
+    <h2>{T("Como encontrar feiras e concursos", "How to find fairs and shows", "Cómo encontrar ferias y concursos", "Comment trouver foires et concours")}</h2>
+    <ol>
+      <li><strong>{T("Pela associação da raça.", "Through the breed's association.", "Por la asociación de la raza.", "Par l'association de la race.")}</strong> {T("Os concursos de raça são organizados, em regra, pela entidade gestora do livro genealógico. Veja o nome oficial no", "Breed shows are usually organised by the herd-book manager. See its official name in the", "Los concursos de raza los organiza, por lo general, la entidad gestora del libro genealógico. Vea su nombre oficial en el", "Les concours de race sont en général organisés par le gestionnaire du livre généalogique. Consultez son nom officiel dans l'")} <a href={`${href(lang)}criadores/`}>{T("diretório", "directory", "directorio", "annuaire")}</a>.</li>
+      <li><strong>{T("Pelo município do solar da raça.", "Through the municipality of the breed's homeland.", "Por el municipio del solar de la raza.", "Par la commune du terroir de la race.")}</strong> {T("As câmaras publicam as feiras e festas anuais na sua agenda oficial. Confirme a edição do ano antes de viajar.", "Councils publish annual fairs and festivals on their official agenda. Confirm that year's edition before travelling.", "Los ayuntamientos publican las ferias y fiestas anuales en su agenda oficial. Confirme la edición del año antes de viajar.", "Les communes publient foires et fêtes annuelles sur leur agenda officiel. Vérifiez l'édition de l'année avant de vous déplacer.")}</li>
+      <li><strong>{T("Pelos recintos e feiras nacionais.", "Through venues and national fairs.", "Por los recintos y ferias nacionales.", "Par les sites et foires nationales.")}</strong> {T("A Feira Nacional de Agricultura, em Santarém, inclui exposição de raças autóctones e concursos; confirme as datas no sítio do organizador.", "The Feira Nacional de Agricultura in Santarém includes native-breed exhibitions and shows; confirm the dates on the organiser's site.", "La Feira Nacional de Agricultura, en Santarém, incluye exposición de razas autóctonas y concursos; confirme las fechas en el sitio del organizador.", "La Feira Nacional de Agricultura, à Santarém, comprend exposition de races autochtones et concours ; confirmez les dates sur le site de l'organisateur.")}</li>
+      <li><strong>{T("Para comprar ou vender gado.", "To buy or sell cattle.", "Para comprar o vender ganado.", "Pour acheter ou vendre du bétail.")}</strong> {T("Veja primeiro as regras de identificação e circulação no", "First see the identification and movement rules in the", "Vea primero las reglas de identificación y circulación en la", "Consultez d'abord les règles d'identification et de circulation dans le")} <a href={`${href(lang)}criadores/`}>{T("guia do criador", "breeder's guide", "guía del criador", "guide de l'éleveur")}</a> {T("e como ler os preços no", "and how to read prices in the", "y cómo leer los precios en la", "et comment lire les prix dans le")} <a href={`${href(lang)}mercado-em-portugal/`}>{T("guia de mercado", "market guide", "guía de mercado", "guide du marché")}</a>.</li>
+    </ol>
+    <p class="srcs">{T("Fontes consultadas a 28/12/2026: notícias da Lusa/Agroportal sobre a FNA 2026 (6 a 14 de junho, CNEMA, Santarém). Os dados desta página ficam em data/registry/agenda.json; um evento sem município, organizador, URL oficial e data de verificação não entra (a build falha).", "Sources checked on 28/12/2026: Lusa/Agroportal reports on FNA 2026 (6 to 14 June, CNEMA, Santarém). This page's data live in data/registry/agenda.json; an event without municipality, organiser, official URL and check date is rejected (the build fails).", "Fuentes consultadas el 28/12/2026: noticias de Lusa/Agroportal sobre la FNA 2026 (6 a 14 de junio, CNEMA, Santarém). Los datos de esta página están en data/registry/agenda.json; un evento sin municipio, organizador, URL oficial y fecha de verificación no entra (la build falla).", "Sources consultées le 28/12/2026 : dépêches Lusa/Agroportal sur la FNA 2026 (6 au 14 juin, CNEMA, Santarém). Les données de cette page sont dans data/registry/agenda.json ; un événement sans commune, organisateur, URL officielle et date de vérification est rejeté (la build échoue).")}</p>
+    <h2>{T("Continuar", "Next", "Continuar", "Continuer")}</h2>
+    <ToolCards lang={lang} current="agenda" />
+  </div></article>
+</Base>

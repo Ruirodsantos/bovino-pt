@@ -1,0 +1,24 @@
+---
+import { href, tr, type Lang } from "../i18n";
+interface Props { lang: Lang; current?: string }
+const { lang, current } = Astro.props;
+const T = tr(lang);
+const items = [
+  { id: "mercado-em-portugal", p: "mercado-em-portugal/", t: T("Mercado em Portugal", "Cattle market in Portugal", "Mercado en Portugal", "Marché au Portugal"), d: T("Como ler o boletim oficial de preços de bovinos.", "How to read the official cattle price bulletin.", "Cómo leer el boletín oficial de precios de bovinos.", "Comment lire le bulletin officiel des prix des bovins.") },
+  { id: "criadores", p: "criadores/", t: T("Guia e diretório do criador", "Breeder's guide and directory", "Guía y directorio del criador", "Guide et annuaire de l'éleveur"), d: T("Identificação, circulação e entidades gestoras, com fontes.", "Identification, movement and managing bodies, with sources.", "Identificación, circulación y entidades gestoras, con fuentes.", "Identification, circulation et organismes gestionnaires, avec sources.") },
+  { id: "comparar", p: "comparar/", t: T("Comparar raças", "Compare breeds", "Comparar razas", "Comparer les races"), d: T("Até 3 raças lado a lado, com dados oficiais e sem rankings.", "Up to 3 breeds side by side, with official data and no rankings.", "Hasta 3 razas lado a lado, con datos oficiales y sin clasificaciones.", "Jusqu'à 3 races côte à côte, données officielles, sans classement.") },
+  { id: "agenda", p: "agenda/", t: T("Agenda e feiras", "Events and fairs", "Agenda y ferias", "Agenda et foires"), d: T("Datas confirmadas e como encontrar feiras e concursos.", "Confirmed dates and how to find fairs and shows.", "Fechas confirmadas y cómo encontrar ferias y concursos.", "Dates confirmées et comment trouver foires et concours.") },
+].filter((i) => i.id !== current);
+---
+<nav class="toolcards" aria-label={T("Ferramentas e guias", "Tools and guides", "Herramientas y guías", "Outils et guides")}>
+  <ul>{items.map((i) => <li><a href={`${href(lang)}${i.p}`}><strong>{i.t}</strong><span>{i.d}</span></a></li>)}</ul>
+</nav>
+<style is:global>
+  .toolcards ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.9rem}
+  .toolcards a{display:flex;flex-direction:column;gap:.3rem;height:100%;padding:1rem 1.1rem;border:1px solid rgba(41,61,48,.2);border-radius:14px;background:rgba(255,255,255,.65);color:inherit;text-decoration:none;min-height:44px}
+  .toolcards a:hover,.toolcards a:focus-visible{border-color:#183C32;box-shadow:0 4px 18px rgba(24,60,50,.12);outline:none}
+  .toolcards a:focus-visible{outline:3px solid #b98a2b;outline-offset:2px}
+  .toolcards strong{font-size:1.02rem;color:#183C32}.toolcards span{font-size:.9rem;color:var(--muted)}
+  .crumbs{font-size:.85rem;color:var(--muted);margin:0 0 .6rem}.crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:.35rem;margin:0;padding:0}
+  .crumbs li+li::before{content:"›";margin-right:.35rem}.crumbs a{color:inherit}
+</style>

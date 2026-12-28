@@ -16,7 +16,7 @@ const nav: [string, string, string[]][] = [
   ["viagem/", T("A viagem", "The journey", "El viaje", "Le voyage"), ["viagem/", "anatomia-cortes/"]],
   ["guardioes-da-terra/", T("Guardiões", "Guardians", "Guardianes", "Gardiens"), ["guardioes-da-terra/"]],
   ["dados/", T("Dados", "Data", "Datos", "Données"), ["dados/", "observatorio/", "descobertas/", "metodologia/"]],
-  ["mercado/", T("Mercado", "Market", "Mercado", "Marché"), ["mercado/", "criadores/"]],
+  ["mercado/", T("Mercado", "Market", "Mercado", "Marché"), ["mercado/", "mercado-em-portugal/", "criadores/", "comparar/", "agenda/"]],
 ];
 const active = (p: string, g: string[]) => (p === "" ? path === pre : g.some((x) => path.startsWith(`${pre}${x}`)));
 const fullTitle = home ? brand : `${title} · ${brand}`;

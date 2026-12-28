@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import ToolCards from "../components/ToolCards.astro";
 import Img from "../components/proto/Img.astro";
 import credits from "../data/images.json";
 import { breeds, cardPhoto } from "../lib/data";
@@ -45,6 +46,8 @@ const stages: [string, string, string][] = [
     </div>
     <div class="journey-opening-photo"><img src={`${b}img/mirandesa-pasto-lg.webp`} alt={T("Bovinos em pastagem portuguesa", "Cattle in a Portuguese pasture", "Bovinos en un pasto portugués", "Bovins dans un pâturage portugais")} loading="lazy" /></div>
   </section>
+
+  <section class="block" style="border-top:0;padding:1.6rem 0"><div class="wrap"><ToolCards lang={lang} /></div></section>
 
   <section class="journey-welfare">
     <img src={`${b}img/paisagem-alentejo-ia-lg.webp`} alt={T("Bovinos a pastar no Alentejo", "Cattle grazing in Alentejo", "Bovinos pastando en el Alentejo", "Bovins au pâturage dans l'Alentejo")} loading="lazy" />

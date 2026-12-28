@@ -1,0 +1,12 @@
+---
+import { href, tr, type Lang } from "../i18n";
+interface Props { lang: Lang; trail: { t: string; p?: string }[] }
+const { lang, trail } = Astro.props;
+const T = tr(lang);
+---
+<nav class="crumbs" aria-label={T("Caminho", "Breadcrumb", "Ruta", "Fil d'Ariane")}>
+  <ol>
+    <li><a href={href(lang)}>{T("Início", "Home", "Inicio", "Accueil")}</a></li>
+    {trail.map((c, i) => <li>{c.p && i < trail.length - 1 ? <a href={`${href(lang)}${c.p}`}>{c.t}</a> : <span aria-current={i === trail.length - 1 ? "page" : undefined}>{c.t}</span>}</li>)}
+  </ol>
+</nav>

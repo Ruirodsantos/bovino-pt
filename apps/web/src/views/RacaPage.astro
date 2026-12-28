@@ -2,6 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import Base from "../layouts/Base.astro";
+import ToolCards from "../components/ToolCards.astro";
 import Img from "../components/proto/Img.astro";
 import credits from "../data/images.json";
 import { breeds, breedL, cardPhoto, fmtDate, num, type Breed } from "../lib/data";
@@ -264,6 +265,7 @@ const srcLine = (s?: { label: string; url: string }[]) => s && s.length > 0 ? s 
     const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) links.forEach((l) => l.classList.toggle("on", l.getAttribute("href") === "#" + e.target.id)); }), { rootMargin: "-40% 0px -55% 0px" });
     links.forEach((l) => { const t = document.querySelector(l.getAttribute("href")!); if (t) io.observe(t); });
   </script>
+  <section class="block" style="border-top:0;padding:2rem 0 3rem"><div class="wrap"><h2 style="font-size:1.3rem;margin:0 0 .8rem">{T("Compare e continue", "Compare and continue", "Compara y continúa", "Comparer et continuer")}</h2><p style="margin:0 0 1rem"><a href={`${href(lang)}comparar/?r=${b.slug}`}>{T(`Comparar a ${b.official_name} com outras raças →`, `Compare ${b.official_name} with other breeds →`, `Comparar ${b.official_name} con otras razas →`, `Comparer ${b.official_name} avec d'autres races →`)}</a></p><ToolCards lang={lang} current="comparar" /></div></section>
 </Base>
 <style is:global>
   .rg::after{background:linear-gradient(180deg,rgba(14,42,32,.82),rgba(14,42,32,.9))!important}

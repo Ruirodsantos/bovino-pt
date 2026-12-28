@@ -1,0 +1,216 @@
+---
+import fs from "node:fs";
+import path from "node:path";
+import Base from "../layouts/Base.astro";
+import ToolCards from "../components/ToolCards.astro";
+import Crumbs from "../components/Crumbs.astro";
+import { breeds, breedL, REGIONS, REGION_LABELS } from "../lib/data";
+import { href, tr, type Lang } from "../i18n";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const T = tr(lang);
+const root = path.join(process.cwd(), "../../data/registry");
+const rd = (f: string) => JSON.parse(fs.readFileSync(path.join(root, f), "utf-8"));
+const assoc = rd("associacoes.json");
+const evo = rd("dgav_evolucao_2017_2023.json");
+const fem = rd("dgav_femeas_2015_2024.json");
+const norm = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/\s+/g, "-");
+const series: Record<string, Record<string, { m: number | null; f: number | null; t: number | null }>> = {};
+for (const [k, v] of Object.entries<any>(evo.racas)) {
+  const o: Record<string, any> = {};
+  for (const [y, r] of Object.entries<any>(v)) o[y] = r.femeas_lga_lp == null && r.machos_lga == null ? null : { m: r.machos_lga, f: r.femeas_lga_lp, t: r.total };
+  series[norm(k)] = o;
+}
+const DG = "https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/";
+const dop: Record<string, { n: string; v: boolean; u: string }> = {
+  alentejana: { n: "Carnalentejana DOP", v: true, u: DG + "72-carnalentejana-dop" },
+  arouquesa: { n: "Carne Arouquesa DOP", v: true, u: DG + "74-carne-arouquesa-dop" },
+  barrosa: { n: "Carne Barrosã DOP", v: true, u: DG + "226-carne-barrosa-dop" },
+  cachena: { n: "Carne Cachena da Peneda DOP", v: true, u: DG + "76-carne-cachena-da-peneda-dop" },
+  marinhoa: { n: "Carne Marinhoa DOP", v: true, u: DG + "231-carne-marinhoa-dop" },
+  maronesa: { n: "Carne Maronesa DOP", v: true, u: DG + "224-carne-maronesa-dop" },
+  mertolenga: { n: "Carne Mertolenga DOP", v: true, u: DG + "233-carne-mertolenga-dop" },
+  mirandesa: { n: "Carne Mirandesa DOP", v: true, u: DG + "235-carne-mirandesa-dop" },
+  "ramo-grande": { n: "Carne Ramo Grande DOP", v: true, u: DG + "1080-carne-ramo-grande-dop" },
+  preta: { n: "Carne da Charneca DOP", v: false, u: DG + "228-carne-da-charneca-dop" },
+  "brava-de-lide": { n: "Carne de Bravo do Ribatejo DOP", v: false, u: "https://www.boe.es/doue/2013/298/L00017-00018.pdf" },
+};
+const APT = ["minhota", "arouquesa", "marinhoa", "catrina", "alentejana"];
+const list = breeds().map((b) => {
+  const a = assoc[b.slug];
+  const so = lang === "pt" ? b.solar : (breedL(b.slug, lang).solar ?? b.solar);
+  return {
+    slug: b.slug, name: b.official_name, solar: so ?? null,
+    regions: (REGIONS[b.slug] ?? []).map((r) => REGION_LABELS(lang)[r]),
+    assoc: a ? { n: a.nome, s: a.sigla, w: a.site ?? null } : null,
+    s: series[b.slug] ?? null,
+    f: fem.slide17_por_raca[b.slug] ?? null,
+    dop: dop[b.slug] ?? null,
+    apt: APT.includes(b.slug) ? b.slug : null,
+  };
+}).sort((x, y) => x.name.localeCompare(y.name, "pt"));
+const D: Record<string, [string, string, string, string]> = {
+  title: ["Comparar raças bovinas portuguesas", "Compare Portuguese cattle breeds", "Comparar razas bovinas portuguesas", "Comparer les races bovines portugaises"],
+  intro: ["Escolha até 3 raças e veja, lado a lado, dados oficiais com fonte, ano e universo. Não há classificações de «melhor»: só factos, e a indicação clara do que não sabemos.", "Pick up to 3 breeds and see official data side by side, with source, year and universe. There are no «best» rankings: only facts, and a clear statement of what we do not know.", "Elija hasta 3 razas y vea, lado a lado, datos oficiales con fuente, año y universo. No hay clasificaciones de «mejor»: solo hechos y la indicación clara de lo que no sabemos.", "Choisissez jusqu'à 3 races et comparez côte à côte des données officielles avec source, année et univers. Pas de classement du « meilleur » : seulement des faits, et ce que nous ne savons pas."],
+  slot: ["Raça", "Breed", "Raza", "Race"], none: ["— escolher —", "— choose —", "— elegir —", "— choisir —"],
+  year: ["Ano da série DGAV", "DGAV series year", "Año de la serie DGAV", "Année de la série DGAV"],
+  region: ["Mostrar só a região", "Show only region", "Mostrar solo la región", "Afficher seulement la région"], allRegions: ["Todas", "All", "Todas", "Toutes"],
+  share: ["Copiar ligação", "Copy link", "Copiar enlace", "Copier le lien"], copied: ["Ligação copiada.", "Link copied.", "Enlace copiado.", "Lien copié."],
+  clear: ["Limpar", "Clear", "Limpiar", "Effacer"], example: ["Ver um exemplo", "See an example", "Ver un ejemplo", "Voir un exemple"],
+  pick: ["Escolha pelo menos duas raças para comparar.", "Choose at least two breeds to compare.", "Elija al menos dos razas para comparar.", "Choisissez au moins deux races à comparer."],
+  noJs: ["O comparador precisa de JavaScript. Pode consultar cada raça nas fichas.", "The comparison tool needs JavaScript. You can still read each breed's page.", "El comparador necesita JavaScript. Puede consultar cada raza en sus fichas.", "Le comparateur nécessite JavaScript. Vous pouvez consulter la fiche de chaque race."],
+  rowBreed: ["Dado", "Item", "Dato", "Donnée"],
+  solar: ["Solar (região de origem)", "Homeland", "Solar (región de origen)", "Terroir d'origine"],
+  reg: ["Grupo de regiões", "Region group", "Grupo de regiones", "Groupe de régions"],
+  assoc: ["Entidade gestora do livro genealógico (DGAV, 17/12/2026)", "Herd-book manager (DGAV, 17/12/2026)", "Entidad gestora del libro genealógico (DGAV, 17/12/2026)", "Gestionnaire du livre généalogique (DGAV, 17/12/2026)"],
+  serTitle: ["Animais registados nos livros da raça — DGAV, série 2017–2023", "Animals registered in the breed's books — DGAV, 2017–2023 series", "Animales registrados en los libros de la raza — DGAV, serie 2017–2023", "Animaux enregistrés dans les livres de la race — DGAV, série 2017–2023"],
+  males: ["Machos (MLGA)", "Males (MLGA)", "Machos (MLGA)", "Mâles (MLGA)"], females: ["Fêmeas (FLGA+LP)", "Females (FLGA+LP)", "Hembras (FLGA+LP)", "Femelles (FLGA+LP)"], total: ["Total", "Total", "Total", "Total"],
+  fem2: ["Fêmeas com mais de 2 anos — apresentação DGAV 10/03/2026 (outro universo; 14 raças do continente)", "Females over 2 years — DGAV presentation 10/03/2026 (different universe; 14 mainland breeds)", "Hembras de más de 2 años — presentación DGAV 10/03/2026 (otro universo; 14 razas del continente)", "Femelles de plus de 2 ans — présentation DGAV 10/03/2026 (autre univers ; 14 races du continent)"],
+  dop: ["Certificação da carne (DOP/IGP)", "Meat certification (PDO/PGI)", "Certificación de la carne (DOP/IGP)", "Certification de la viande (AOP/IGP)"],
+  aptT: ["Aptidão (segundo a ficha da raça)", "Aptitude (according to the breed page)", "Aptitud (según la ficha de la raza)", "Aptitude (selon la fiche de la race)"],
+  ficha: ["Ficha completa", "Full breed page", "Ficha completa", "Fiche complète"],
+  nd: ["sem dado nesta série", "no data in this series", "sin dato en esta serie", "pas de donnée dans cette série"],
+  ndSeriesStart: ["sem dados: a raça só entra na série em 2021", "no data: the breed only enters the series in 2021", "sin datos: la raza solo entra en la serie en 2021", "pas de données : la race n'entre dans la série qu'en 2021"],
+  ndNot: ["não consta desta série da DGAV", "not in this DGAV series", "no consta en esta serie de la DGAV", "ne figure pas dans cette série de la DGAV"],
+  noAssoc: ["não consta do diretório consultado", "not in the directory consulted", "no consta en el directorio consultado", "ne figure pas dans l'annuaire consulté"],
+  noDop: ["Nenhuma DOP/IGP específica desta raça identificada (não prova que não exista)", "No breed-specific PDO/PGI identified (this does not prove none exists)", "Ninguna DOP/IGP específica de esta raza identificada (no prueba que no exista)", "Aucune AOP/IGP propre à cette race identifiée (cela ne prouve pas qu'il n'en existe pas)"],
+  dopCheck: ["estado atual por verificar", "current status not verified", "estado actual por verificar", "statut actuel non vérifié"],
+  aptNo: ["não indicada nesta comparação — ver ficha", "not stated in this comparison — see breed page", "no indicada en esta comparación — ver ficha", "non indiquée dans cette comparaison — voir la fiche"],
+  a_minhota: ["carne, leite e trabalho", "meat, milk and work", "carne, leche y trabajo", "viande, lait et travail"],
+  a_arouquesa: ["carne, trabalho e leite", "meat, work and milk", "carne, trabajo y leche", "viande, travail et lait"],
+  a_marinhoa: ["sobretudo carne; trabalho residual", "mainly meat; work is marginal", "sobre todo carne; trabajo residual", "surtout viande ; travail marginal"],
+  a_catrina: ["tradicionalmente múltipla (leite, trabalho e lazer)", "traditionally multiple (milk, work and leisure)", "tradicionalmente múltiple (leche, trabajo y ocio)", "traditionnellement multiple (lait, travail et loisirs)"],
+  a_alentejana: ["tradicionalmente trabalho; hoje explorada para carne", "traditionally work; now farmed for meat", "tradicionalmente trabajo; hoy explotada para carne", "traditionnellement travail ; aujourd'hui élevée pour la viande"],
+  srcNote: ["Fontes: DGAV (livros genealógicos, estatísticas GRGA, diretório de 17/12/2026), DGADR e fichas de cada raça. Séries diferentes não se somam nem se comparam entre si; «MLGA» e «FLGA+LP» são abreviaturas da folha da DGAV, não expandidas na fonte.", "Sources: DGAV (herd books, GRGA statistics, directory of 17/12/2026), DGADR and each breed's page. Different series are not added or compared with one another; «MLGA» and «FLGA+LP» are abbreviations from the DGAV sheet, not expanded at the source.", "Fuentes: DGAV (libros genealógicos, estadísticas GRGA, directorio de 17/12/2026), DGADR y fichas de cada raza. Las series distintas no se suman ni se comparan entre sí; «MLGA» y «FLGA+LP» son abreviaturas de la hoja de la DGAV, no expandidas en la fuente.", "Sources : DGAV (livres généalogiques, statistiques GRGA, annuaire du 17/12/2026), DGADR et fiche de chaque race. Les séries différentes ne s'additionnent ni ne se comparent ; « MLGA » et « FLGA+LP » sont des abréviations de la feuille DGAV, non développées à la source."],
+};
+const UI = Object.fromEntries(Object.entries(D).map(([k, v]) => [k, T(v[0], v[1], v[2], v[3])]));
+const years = Object.keys(Object.values<any>(evo.racas)[0]);
+const cfg = { UI, list, years, pre: href(lang), loc: T("pt-PT", "en-GB", "es-ES", "fr-FR"), regions: Object.values(REGION_LABELS(lang)), ex: ["mirandesa", "barrosa", "arouquesa"] };
+const title = UI.title;
+---
+<Base lang={lang} title={title} description={T("Compare até 3 raças bovinas autóctones portuguesas: região, entidade gestora, efetivos oficiais da DGAV e certificação da carne, com fontes e sem classificações.", "Compare up to 3 Portuguese native cattle breeds: region, herd-book manager, official DGAV numbers and meat certification, with sources and no rankings.", "Compare hasta 3 razas bovinas autóctonas portuguesas: región, entidad gestora, efectivos oficiales de la DGAV y certificación de la carne, con fuentes y sin clasificaciones.", "Comparez jusqu'à 3 races bovines autochtones portugaises : région, gestionnaire, effectifs officiels de la DGAV et certification de la viande, avec sources et sans classement.")}>
+  <article class="block" style="border-top:0;padding-top:clamp(90px,10vw,130px)"><div class="wrap">
+    <Crumbs lang={lang} trail={[{ t: T("As raças", "The breeds", "Las razas", "Les races"), p: "racas/" }, { t: title }]} />
+    <h1>{title}</h1>
+    <p class="lede" style="max-width:68ch">{UI.intro}</p>
+    <noscript><p>{UI.noJs}</p></noscript>
+    <div id="cmp-ctl" class="cmp-ctl" hidden>
+      <label>{UI.slot} 1<select id="cmp-s0"></select></label>
+      <label>{UI.slot} 2<select id="cmp-s1"></select></label>
+      <label>{UI.slot} 3<select id="cmp-s2"></select></label>
+      <label>{UI.year}<select id="cmp-y"></select></label>
+      <label>{UI.region}<select id="cmp-r"></select></label>
+      <div class="cmp-btns"><button type="button" class="chip-btn" id="cmp-share">{UI.share}</button><button type="button" class="chip-btn" id="cmp-clear">{UI.clear}</button><button type="button" class="chip-btn" id="cmp-ex">{UI.example}</button></div>
+    </div>
+    <p id="cmp-status" role="status" aria-live="polite" class="cmp-status"></p>
+    <div id="cmp-out" style="overflow-x:auto"></div>
+    <p class="srcs" style="max-width:80ch;margin-top:1.4em">{UI.srcNote}</p>
+    <p><a href={`${href(lang)}racas/`}>{T("As raças autóctones →", "The native breeds →", "Las razas autóctonas →", "Les races autochtones →")}</a> · <a href={`${href(lang)}criadores/`}>{T("Guia do criador →", "Breeder's guide →", "Guía del criador →", "Guide de l'éleveur →")}</a></p>
+    <h2 style="margin-top:2em">{T("Continuar", "Next", "Continuar", "Continuer")}</h2>
+    <ToolCards lang={lang} current="comparar" />
+  </div></article>
+</Base>
+<script type="application/json" id="cmp-data" set:html={JSON.stringify(cfg)} />
+<style is:global>
+  .cmp-ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.8em;margin:1.2em 0;align-items:end}
+  .cmp-ctl label{display:flex;flex-direction:column;gap:.25em;font-size:.85rem;color:var(--muted)}
+  .cmp-ctl select{font:inherit;padding:.55em .6em;border:1px solid rgba(41,61,48,.35);border-radius:8px;background:#fff;color:#1d2b24;width:100%;min-height:44px}
+  .cmp-btns{display:flex;gap:.6em;flex-wrap:wrap;grid-column:1/-1}
+  .cmp-ctl .chip-btn{font:inherit;font-size:.9rem;padding:.55em .95em;min-height:44px;border:1px solid rgba(41,61,48,.35);border-radius:999px;background:#fff;color:#183C32;cursor:pointer}
+  .cmp-ctl .chip-btn:focus-visible,.cmp-ctl select:focus-visible{outline:3px solid #b98a2b;outline-offset:2px}
+  .cmp-status{min-height:1.4em;color:var(--muted);margin:.3em 0}
+  table.cmp{border-collapse:collapse;width:100%;min-width:560px;font-size:.95rem}
+  table.cmp th,table.cmp td{padding:.6em .7em;text-align:left;vertical-align:top;border-top:1px solid rgba(41,61,48,.18)}
+  table.cmp thead th{border-top:0;font-size:1.05rem}
+  table.cmp tbody th[scope=row]{font-weight:600;width:24%}
+  table.cmp tr.sec th{background:rgba(41,61,48,.07);font-size:.82rem;text-transform:uppercase;letter-spacing:.05em;border-top:1px solid rgba(41,61,48,.25)}
+  table.cmp .nd{color:var(--muted);font-style:italic}
+</style>
+<script>
+  type Row = { slug: string; name: string; solar: string | null; regions: string[]; assoc: { n: string; s: string | null; w: string | null } | null; s: Record<string, { m: number | null; f: number | null; t: number | null } | null> | null; f: Record<string, number> | null; dop: { n: string; v: boolean; u: string } | null; apt: string | null };
+  const cfg = JSON.parse(document.getElementById("cmp-data")!.textContent || "{}") as { UI: Record<string, string>; list: Row[]; years: string[]; pre: string; loc: string; regions: string[]; ex: string[] };
+  const { UI, list, years } = cfg;
+  const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const esc = (s: unknown) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
+  const nf = (n: number) => n.toLocaleString(cfg.loc);
+  const bySlug = Object.fromEntries(list.map((b) => [b.slug, b]));
+  const slots = [0, 1, 2].map((i) => $<HTMLSelectElement>("cmp-s" + i));
+  const ySel = $<HTMLSelectElement>("cmp-y"), rSel = $<HTMLSelectElement>("cmp-r");
+  const nd = (t: string) => `<span class="nd">${esc(t)}</span>`;
+  function fillSlots() {
+    const reg = rSel.value;
+    slots.forEach((s) => {
+      const cur = s.value;
+      const opts = list.filter((b) => !reg || b.regions.includes(reg) || b.slug === cur);
+      s.innerHTML = `<option value="">${esc(UI.none)}</option>` + opts.map((b) => `<option value="${b.slug}">${esc(b.name)}</option>`).join("");
+      s.value = cur;
+    });
+  }
+  ySel.innerHTML = years.map((y) => `<option value="${y}">${y}</option>`).join("");
+  ySel.value = years[years.length - 1];
+  rSel.innerHTML = `<option value="">${esc(UI.allRegions)}</option>` + cfg.regions.map((r) => `<option value="${esc(r)}">${esc(r)}</option>`).join("");
+  fillSlots();
+  function readUrl() {
+    const q = new URLSearchParams(location.search);
+    const r = (q.get("r") || "").split(",").filter((x) => bySlug[x]).slice(0, 3);
+    r.forEach((v, i) => { slots[i].value = v; });
+    if (q.get("y") && years.includes(q.get("y")!)) ySel.value = q.get("y")!;
+  }
+  const chosen = () => { const seen = new Set<string>(); return slots.map((s) => s.value).filter((v) => v && !seen.has(v) && seen.add(v)); };
+  function writeUrl() {
+    const c = chosen(); const q = new URLSearchParams();
+    if (c.length) q.set("r", c.join(",")); if (c.length) q.set("y", ySel.value);
+    history.replaceState(null, "", location.pathname + (q.toString() ? "?" + q : ""));
+  }
+  function cell(b: Row, kind: string): string {
+    const y = ySel.value;
+    switch (kind) {
+      case "solar": return b.solar ? esc(b.solar) : nd(UI.nd);
+      case "reg": return b.regions.length ? esc(b.regions.join(" · ")) : nd(UI.nd);
+      case "assoc": return b.assoc ? esc(b.assoc.n) + (b.assoc.s ? ` (${esc(b.assoc.s)})` : "") + (b.assoc.w ? ` — <a href="${esc(b.assoc.w)}" rel="noopener">↗</a>` : "") : nd(UI.noAssoc);
+      case "m": case "f": case "t": {
+        if (!b.s) return nd(UI.ndNot);
+        const r = b.s[y];
+        if (!r) return nd(UI.ndSeriesStart);
+        const v = r[kind as "m" | "f" | "t"];
+        return v == null ? nd(UI.nd) : nf(v);
+      }
+      case "f15": case "f24": {
+        if (!b.f) return nd(UI.ndNot);
+        const v = b.f[kind === "f15" ? "2015" : "2024"];
+        return v == null ? nd(UI.nd) : nf(v);
+      }
+      case "dop": return b.dop ? `<a href="${esc(b.dop.u)}" rel="noopener">${esc(b.dop.n)} ↗</a>${b.dop.v ? "" : " — " + esc(UI.dopCheck)}` : nd(UI.noDop);
+      case "apt": return b.apt ? esc(UI["a_" + b.apt]) : nd(UI.aptNo);
+      case "ficha": return `<a href="${cfg.pre}racas/${b.slug}/">${esc(b.name)} →</a>`;
+    }
+    return "";
+  }
+  function render() {
+    const c = chosen().map((s) => bySlug[s]);
+    const out = $("cmp-out"), st = $("cmp-status");
+    if (c.length < 2) { out.innerHTML = ""; st.textContent = UI.pick; writeUrl(); return; }
+    const y = ySel.value;
+    const sec = (t: string) => `<tr class="sec"><th scope="colgroup" colspan="${c.length + 1}">${esc(t)}</th></tr>`;
+    const row = (label: string, kind: string) => `<tr><th scope="row">${esc(label)}</th>${c.map((b) => `<td>${cell(b, kind)}</td>`).join("")}</tr>`;
+    out.innerHTML = `<table class="cmp"><caption class="sr-only">${esc(UI.title)}</caption><thead><tr><th scope="col">${esc(UI.rowBreed)}</th>${c.map((b) => `<th scope="col">${esc(b.name)}</th>`).join("")}</tr></thead><tbody>` +
+      row(UI.solar, "solar") + row(UI.reg, "reg") + row(UI.assoc, "assoc") +
+      sec(`${UI.serTitle} · ${y}`) + row(UI.males, "m") + row(UI.females, "f") + row(UI.total, "t") +
+      sec(UI.fem2) + row("2015", "f15") + row("2024", "f24") +
+      sec(UI.dop) + row(UI.dop, "dop") + row(UI.aptT, "apt") + row(UI.ficha, "ficha") + `</tbody></table>`;
+    st.textContent = c.map((b) => b.name).join(", ") + " · " + y;
+    writeUrl();
+  }
+  slots.forEach((s) => s.addEventListener("change", render));
+  ySel.addEventListener("change", render);
+  rSel.addEventListener("change", () => { fillSlots(); render(); });
+  $("cmp-clear").addEventListener("click", () => { slots.forEach((s) => (s.value = "")); rSel.value = ""; fillSlots(); render(); slots[0].focus(); });
+  $("cmp-ex").addEventListener("click", () => { rSel.value = ""; fillSlots(); cfg.ex.forEach((v, i) => (slots[i].value = v)); render(); });
+  $("cmp-share").addEventListener("click", async () => {
+    writeUrl(); const url = location.href; const st = $("cmp-status");
+    try { await navigator.clipboard.writeText(url); st.textContent = UI.copied; } catch { st.textContent = url; }
+  });
+  readUrl();
+  $("cmp-ctl").hidden = false;
+  render();
+</script>

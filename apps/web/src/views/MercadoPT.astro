@@ -1,5 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
+import ToolCards from "../components/ToolCards.astro";
+import Crumbs from "../components/Crumbs.astro";
 import { href, tr, type Lang } from "../i18n";
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -21,7 +23,7 @@ const td = "padding:.5em .6em;vertical-align:top";
 ---
 <Base lang={lang} title={T("Mercado de bovinos em Portugal: como ler os preços", "Cattle market in Portugal: how to read the prices", "Mercado de bovinos en Portugal: cómo leer los precios", "Marché bovin au Portugal : comment lire les prix")} description={T("Guia independente para ler o boletim semanal oficial de preços de bovinos (GPP/SIMA): peso vivo, carcaça e preço por cabeça não se comparam.", "Independent guide to reading the official weekly cattle price bulletin (GPP/SIMA): live weight, carcass and price per head are not comparable.", "Guía independiente para leer el boletín semanal oficial de precios de bovinos (GPP/SIMA): peso vivo, canal y precio por cabeza no son comparables.", "Guide indépendant pour lire le bulletin hebdomadaire officiel des prix des bovins (GPP/SIMA) : poids vif, carcasse et prix par tête ne sont pas comparables.")}>
   <article class="block" style="border-top:0;padding-top:clamp(90px,10vw,130px)"><div class="wrap narrow">
-    <span class="eyebrow">{T("Mercado", "Market", "Mercado", "Marché")}</span>
+    <Crumbs lang={lang} trail={[{ t: T("Mercado", "Market", "Mercado", "Marché") }, { t: T("Mercado em Portugal", "Market in Portugal", "Mercado en Portugal", "Marché au Portugal") }]} />
     <h1>{T("Mercado de bovinos em Portugal: como ler os preços", "Cattle market in Portugal: how to read the prices", "Mercado de bovinos en Portugal: cómo leer los precios", "Marché bovin au Portugal : comment lire les prix")}</h1>
     <p class="lede">{T("O Estado publica todas as semanas preços de bovinos. O difícil não é encontrá-los: é perceber o que cada número mede. Este guia explica-o em cinco minutos e liga ao boletim oficial. Não copiamos cotações: pode confirmá-las sempre na fonte.", "The State publishes cattle prices every week. The hard part is not finding them but understanding what each number measures. This guide explains it in five minutes and links to the official bulletin. We do not copy quotes: you can always check them at the source.", "El Estado publica cada semana precios de bovinos. Lo difícil no es encontrarlos, sino entender qué mide cada número. Esta guía lo explica en cinco minutos y enlaza con el boletín oficial. No copiamos cotizaciones: siempre puede comprobarlas en la fuente.", "L'État publie chaque semaine des prix des bovins. Le difficile n'est pas de les trouver, mais de comprendre ce que mesure chaque chiffre. Ce guide l'explique en cinq minutes et renvoie au bulletin officiel. Nous ne copions pas les cotations : vous pouvez toujours les vérifier à la source.")}</p>
 
@@ -59,5 +61,6 @@ const td = "padding:.5em .6em;vertical-align:top";
 
     <h2>{T("Continuar", "Next", "Continuar", "Continuer")}</h2>
     <p><a href={`${href(lang)}criadores/`}>{T("Guia do criador: identificação, circulação e associações →", "Breeder's guide: identification, movement and associations →", "Guía del criador: identificación, circulación y asociaciones →", "Guide de l'éleveur : identification, circulation et associations →")}</a><br /><a href={`${href(lang)}racas/`}>{T("As raças autóctones →", "The native breeds →", "Las razas autóctonas →", "Les races autochtones →")}</a><br /><a href={`${href(lang)}mercado/`}>{T("Anúncios (em preparação) →", "Listings (in preparation) →", "Anuncios (en preparación) →", "Annonces (en préparation) →")}</a></p>
+    <ToolCards lang={lang} current="mercado-em-portugal" />
   </div></article>
 </Base>
