@@ -83,21 +83,30 @@ sections:
   blocks:
   - title: A carne
     paras:
-    - A descrição da carne desta raça (cor, gordura, maturação, cortes) ainda não foi confirmada em fonte. Não a publicamos até haver referência.
-    status: em investigação
+    - 'A Carne Marinhoa DOP é obtida de bovinos da raça Marinhoa, num sistema tradicional extensivo. Nas zonas ribeirinhas os animais pastam diretamente e só recebem água se necessário; noutras zonas comem
+      à manjedoura (azevém, feno, palha, milho e outros cereais). Categorias: vitelo(a) até 6 meses (até 120 kg), vitelão dos 6 meses aos 2 anos (120 a 300 kg), vaca dos 2 aos 6 anos (220 a 450 kg) e boi
+      dos 2 aos 5 anos (250 a 700 kg).'
+    sources: &id001
+    - label: DGADR — Carne Marinhoa DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/231-carne-marinhoa-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carne_Marinhoa.pdf
 - id: certificacao
   title: Certificação
   summary: Certificação e reconhecimentos.
   blocks:
-  - title: Certificação
+  - title: Carne Marinhoa DOP
     paras:
-    - 'Estado de DOP/IGP e outros reconhecimentos desta raça: por confirmar na lista oficial da DGADR e no eAmbrosia.'
-    status: em investigação
+    - 'Carne Marinhoa DOP (eAmbrosia EUGI00000013243). Concelhos (distritos de Aveiro e Coimbra), tal como impressos na página da DGADR: Ovar, Murtosa, Estarreja, Albergaria-a-Velha, Águeda, Oliveira do
+      Bairro, Sever do Vouga, Oliveira de Azeméis, Anadia, «Mealhada Mira», Cantanhede, Montemor-o-Velho, Soure e Figueira da Foz.'
+    - 'Entidade certificadora: CERTIS — Controlo e Certificação, Lda.'
+    - 'A DOP certifica a carne que cumpre o caderno de especificações, não a raça em si: animais da raça fora desse caderno, ou carne sem certificação, não são DOP.'
+    sources: *id001
 - id: onde
   title: Onde encontrar
   summary: Onde encontrar.
   blocks:
-  - title: Onde encontrar
+  - title: Agrupamento de produtores
     paras:
-    - 'Pontos de venda, produtores e associação de criadores: por pesquisar. Não indicamos pontos de venda nem preços que não tenhamos verificado.'
-    status: em investigação
+    - O agrupamento de produtores da DOP é a Associação de Criadores de Bovinos da Raça Marinhoa. A ficha da DGADR não publica contactos.
+    sources: *id001

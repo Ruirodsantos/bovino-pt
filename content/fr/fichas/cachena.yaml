@@ -84,21 +84,29 @@ sections:
   blocks:
   - title: La viande
     paras:
-    - La description de la viande de cette race (couleur, gras, maturation, morceaux) n’a pas encore été confirmée par une source. Nous ne la publions pas tant qu’il n’y a pas de référence.
-    status: en cours d'investigation
+    - La Carne Cachena da Peneda AOP provient de bovins de race Cachena. Du printemps à l'automne, les animaux pâturent exclusivement des prairies d'altitude ; en hiver ils pâturent plus bas et reçoivent
+      à l'auge des aliments uniquement naturels. Les produits modifiant la croissance normale sont interdits. Les catégories sont vitela, novilho, boi et vaca.
+    sources: &id001
+    - label: DGADR — Carne Cachena da Peneda DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/76-carne-cachena-da-peneda-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carne_Cachena_Peneda.pdf
 - id: certificacao
   title: Certification
   summary: Certification et reconnaissances.
   blocks:
-  - title: Certification
+  - title: Viande Cachena da Peneda AOP
     paras:
-    - 'Statut d’AOP/IGP et autres reconnaissances de cette race : à confirmer dans la liste officielle de la DGADR et dans eAmbrosia.'
-    status: en cours d'investigation
+    - 'Carne Cachena da Peneda AOP (eAmbrosia EUGI00000013306). Zone d''environ 743 km² dans le Minho de montagne : parties d''Arcos de Valdevez, Melgaço, Monção, Ponte da Barca, Terras de Bouro et Vila
+      Verde.'
+    - 'Organisme certificateur : CERTIS — Controlo e Certificação, Lda.'
+    - 'L''AOP certifie la viande conforme au cahier des charges, pas la race elle-même : des animaux de la race hors de ce cahier, ou de la viande non certifiée, ne sont pas AOP.'
+    sources: *id001
 - id: onde
-  title: Où en trouver
-  summary: Où en trouver.
+  title: Où la trouver
+  summary: Où la trouver.
   blocks:
-  - title: Où en trouver
+  - title: Groupement de producteurs
     paras:
-    - 'Points de vente, producteurs et association d’éleveurs : à rechercher. Nous n’indiquons ni points de vente ni prix que nous n’aurions pas vérifiés.'
-    status: en cours d'investigation
+    - Le groupement de producteurs de l'AOP est la Cooperativa Agrícola de Arcos de Valdevez e Ponte da Barca. La fiche de la DGADR ne publie pas de coordonnées.
+    sources: *id001

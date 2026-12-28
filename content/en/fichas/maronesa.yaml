@@ -79,21 +79,30 @@ sections:
   blocks:
   - title: The meat
     paras:
-    - The description of this breed’s meat (colour, fat, ageing, cuts) has not yet been confirmed in a source. We do not publish it until there is a reference.
-    status: em investigação
+    - 'Carne Maronesa PDO comes from Maronesa cattle of the area delimited by the Marão, Alvão and Padrela mountains, in a traditional farming system. Calves feed only on their mother''s milk until 2–3
+      months, then get hay, maize flour (alone or with potatoes) and tender grass; adults mostly graze outdoors and are stabled in bad weather. Categories: vitela (5 to 9 months; 75 to 130 kg), novilho
+      (9 to 24 months; minimum 130 kg) and vaca (animals of 2 to 4 years; carcass of 200 to 300 kg).'
+    sources: &id001
+    - label: DGADR — Carne Maronesa DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/224-carne-maronesa-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carne_Maronesa.pdf
 - id: certificacao
   title: Certification
-  summary: Certification and recognitions.
+  summary: Certification and recognition.
   blocks:
-  - title: Certification
+  - title: Maronesa PDO meat
     paras:
-    - 'PDO/PGI status and other recognitions for this breed: to be confirmed in the official DGADR list and in eAmbrosia.'
-    status: em investigação
+    - 'Carne Maronesa PDO (eAmbrosia EUGI00000013233). Municipalities: Cabeceiras de Basto, Mondim de Basto, Ribeira de Pena, Vila Pouca de Aguiar, Vila Real, Amarante, Boticas, Chaves, Montalegre, Murça
+      and Valpaços (districts of Vila Real and Braga).'
+    - 'Certifying body: CERTIS — Controlo e Certificação, Lda.'
+    - 'The PDO certifies meat that meets the specification, not the breed itself: animals of the breed outside that specification, or uncertified meat, are not PDO.'
+    sources: *id001
 - id: onde
   title: Where to find it
   summary: Where to find it.
   blocks:
-  - title: Where to find it
+  - title: Producer group
     paras:
-    - 'Points of sale, producers and breeders’ association: still to research. We do not list points of sale or prices we have not verified.'
-    status: em investigação
+    - The PDO producer group is the Agrupamento de Produtores de Carne Maronesa. The DGADR sheet does not publish contact details.
+    sources: *id001

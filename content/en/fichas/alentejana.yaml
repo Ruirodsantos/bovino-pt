@@ -85,21 +85,29 @@ sections:
   blocks:
   - title: The meat
     paras:
-    - The description of this breed’s meat (colour, fat, ageing, cuts) has not yet been confirmed in a source. We do not publish it until there is a reference.
-    status: em investigação
+    - Carnalentejana PDO comes from Alentejana cattle registered in the breed's birth register, with parents in the herd book. The system is extensive, with a stocking rate below 1.4 LU/ha; calves are suckled
+      by their mothers up to 6–9 months and then gradually supplemented with pasture and authorised concentrates. The DGADR page mentions slaughter-age classes but does not list them.
+    sources: &id001
+    - label: DGADR — Carnalentejana DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/72-carnalentejana-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carnalentejana.pdf
 - id: certificacao
   title: Certification
-  summary: Certification and recognitions.
+  summary: Certification and recognition.
   blocks:
-  - title: Certification
+  - title: Carnalentejana PDO meat
     paras:
-    - 'PDO/PGI status and other recognitions for this breed: to be confirmed in the official DGADR list and in eAmbrosia.'
-    status: em investigação
+    - 'Carnalentejana PDO (eAmbrosia EUGI00000013219). Area: all municipalities of the districts of Beja, Évora and Portalegre, plus listed municipalities of the districts of Setúbal, Santarém and Castelo
+      Branco.'
+    - 'Certifying body: CERTIS — Controlo e Certificação, Lda.'
+    - 'The PDO certifies meat that meets the specification, not the breed itself: animals of the breed outside that specification, or uncertified meat, are not PDO.'
+    sources: *id001
 - id: onde
   title: Where to find it
   summary: Where to find it.
   blocks:
-  - title: Where to find it
+  - title: Producer group
     paras:
-    - 'Points of sale, producers and breeders’ association: still to research. We do not list points of sale or prices we have not verified.'
-    status: em investigação
+    - The PDO producer group is CARNALENTEJANA S.A. — Agrupamento de Produtores de Bovinos da Raça Alentejana. The DGADR sheet does not publish contact details.
+    sources: *id001

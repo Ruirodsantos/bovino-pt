@@ -84,21 +84,29 @@ sections:
   blocks:
   - title: La carne
     paras:
-    - La descripción de la carne de esta raza (color, grasa, maduración, cortes) aún no se ha confirmado en una fuente. No la publicamos hasta que haya una referencia.
-    status: en investigación
+    - La Carnalentejana DOP procede de animales de raza Alentejana inscritos en el Libro de Nacimientos de la raza, hijos de padres inscritos en el Libro Genealógico. El sistema es extensivo, con una carga
+      inferior a 1,4 UGM/ha; los terneros son amamantados por las madres hasta los 6–9 meses y después se complementan gradualmente con pasto y concentrados autorizados. La página de la DGADR menciona clases
+      de edad de sacrificio pero no las enumera.
+    sources: &id001
+    - label: DGADR — Carnalentejana DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/72-carnalentejana-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carnalentejana.pdf
 - id: certificacao
   title: Certificación
   summary: Certificación y reconocimientos.
   blocks:
-  - title: Certificación
+  - title: Carne Carnalentejana DOP
     paras:
-    - 'Estado de DOP/IGP y otros reconocimientos de esta raza: pendiente de confirmar en la lista oficial de la DGADR y en eAmbrosia.'
-    status: en investigación
+    - 'Carnalentejana DOP (eAmbrosia EUGI00000013219). Zona: todos los municipios de los distritos de Beja, Évora y Portalegre, más municipios listados de los distritos de Setúbal, Santarém y Castelo Branco.'
+    - 'Organismo certificador: CERTIS — Controlo e Certificação, Lda.'
+    - 'La DOP certifica la carne que cumple el pliego de condiciones, no la raza en sí: animales de la raza fuera de ese pliego, o carne sin certificar, no son DOP.'
+    sources: *id001
 - id: onde
-  title: Dónde encontrar
-  summary: Dónde encontrar.
+  title: Dónde encontrarla
+  summary: Dónde encontrarla.
   blocks:
-  - title: Dónde encontrar
+  - title: Agrupación de productores
     paras:
-    - 'Puntos de venta, productores y asociación de criadores: pendiente de investigar. No indicamos puntos de venta ni precios que no hayamos verificado.'
-    status: en investigación
+    - La agrupación de productores de la DOP es CARNALENTEJANA S.A. — Agrupamento de Produtores de Bovinos da Raça Alentejana. La ficha de la DGADR no publica contactos.
+    sources: *id001

@@ -79,21 +79,30 @@ sections:
   blocks:
   - title: La viande
     paras:
-    - La description de la viande de cette race (couleur, gras, maturation, morceaux) n’a pas encore été confirmée par une source. Nous ne la publions pas tant qu’il n’y a pas de référence.
-    status: en cours de recherche
+    - 'La Carne Maronesa AOP provient de bovins de race Maronesa de la zone délimitée par les montagnes du Marão, de l''Alvão et de la Padrela, dans un système agricole traditionnel. Les veaux ne tètent
+      que jusqu''à 2–3 mois, puis reçoivent du foin, de la farine de maïs (seule ou avec des pommes de terre) et de l''herbe tendre ; les adultes pâturent surtout en plein air et sont stabulés par mauvais
+      temps. Catégories : vitela (5 à 9 mois ; 75 à 130 kg), novilho (9 à 24 mois ; minimum 130 kg) et vaca (animaux de 2 à 4 ans ; carcasse de 200 à 300 kg).'
+    sources: &id001
+    - label: DGADR — Carne Maronesa DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/224-carne-maronesa-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carne_Maronesa.pdf
 - id: certificacao
   title: Certification
   summary: Certification et reconnaissances.
   blocks:
-  - title: Certification
+  - title: Viande Maronesa AOP
     paras:
-    - 'Statut AOP/IGP et autres reconnaissances de cette race : à confirmer dans la liste officielle de la DGADR et dans eAmbrosia.'
-    status: en cours de recherche
+    - 'Carne Maronesa AOP (eAmbrosia EUGI00000013233). Communes : Cabeceiras de Basto, Mondim de Basto, Ribeira de Pena, Vila Pouca de Aguiar, Vila Real, Amarante, Boticas, Chaves, Montalegre, Murça et
+      Valpaços (districts de Vila Real et Braga).'
+    - 'Organisme certificateur : CERTIS — Controlo e Certificação, Lda.'
+    - 'L''AOP certifie la viande conforme au cahier des charges, pas la race elle-même : des animaux de la race hors de ce cahier, ou de la viande non certifiée, ne sont pas AOP.'
+    sources: *id001
 - id: onde
   title: Où la trouver
   summary: Où la trouver.
   blocks:
-  - title: Où la trouver
+  - title: Groupement de producteurs
     paras:
-    - 'Points de vente, producteurs et association d’éleveurs : à rechercher. Nous n’indiquons ni points de vente ni prix que nous n’aurions pas vérifiés.'
-    status: en cours de recherche
+    - Le groupement de producteurs de l'AOP est l'Agrupamento de Produtores de Carne Maronesa. La fiche de la DGADR ne publie pas de coordonnées.
+    sources: *id001

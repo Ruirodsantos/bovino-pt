@@ -83,21 +83,28 @@ sections:
   blocks:
   - title: The meat
     paras:
-    - The description of this breed’s meat (colour, fat, ageing, cuts) has not yet been confirmed in a source. We do not publish it until there is a reference.
-    status: em investigação
+    - Carne Cachena da Peneda PDO comes from Cachena cattle. From spring to autumn the animals graze only on high-altitude meadows; in winter they graze lower ground and get manger feed made only of natural
+      products. Products that alter normal growth are not allowed. The categories are vitela, novilho, boi and vaca.
+    sources: &id001
+    - label: DGADR — Carne Cachena da Peneda DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/76-carne-cachena-da-peneda-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carne_Cachena_Peneda.pdf
 - id: certificacao
   title: Certification
-  summary: Certification and recognitions.
+  summary: Certification and recognition.
   blocks:
-  - title: Certification
+  - title: Cachena da Peneda PDO meat
     paras:
-    - 'PDO/PGI status and other recognitions for this breed: to be confirmed in the official DGADR list and in eAmbrosia.'
-    status: em investigação
+    - 'Carne Cachena da Peneda PDO (eAmbrosia EUGI00000013306). Area of about 743 km² in the mountainous Minho: parts of Arcos de Valdevez, Melgaço, Monção, Ponte da Barca, Terras de Bouro and Vila Verde.'
+    - 'Certifying body: CERTIS — Controlo e Certificação, Lda.'
+    - 'The PDO certifies meat that meets the specification, not the breed itself: animals of the breed outside that specification, or uncertified meat, are not PDO.'
+    sources: *id001
 - id: onde
   title: Where to find it
   summary: Where to find it.
   blocks:
-  - title: Where to find it
+  - title: Producer group
     paras:
-    - 'Points of sale, producers and breeders’ association: still to research. We do not list points of sale or prices we have not verified.'
-    status: em investigação
+    - The PDO producer group is Cooperativa Agrícola de Arcos de Valdevez e Ponte da Barca. The DGADR sheet does not publish contact details.
+    sources: *id001

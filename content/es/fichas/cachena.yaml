@@ -84,21 +84,28 @@ sections:
   blocks:
   - title: La carne
     paras:
-    - La descripción de la carne de esta raza (color, grasa, maduración, cortes) aún no se ha confirmado en una fuente. No la publicamos hasta que haya una referencia.
-    status: en investigación
+    - La Carne Cachena da Peneda DOP procede de bovinos de raza Cachena. De primavera a otoño los animales pastan exclusivamente en prados de altitud; en invierno pastan en zonas más bajas y reciben alimento
+      en pesebre solo con productos naturales. No se permiten productos que alteren el crecimiento normal. Se prevén las categorías vitela, novilho, boi y vaca.
+    sources: &id001
+    - label: DGADR — Carne Cachena da Peneda DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/76-carne-cachena-da-peneda-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carne_Cachena_Peneda.pdf
 - id: certificacao
   title: Certificación
   summary: Certificación y reconocimientos.
   blocks:
-  - title: Certificación
+  - title: Carne Cachena da Peneda DOP
     paras:
-    - 'Estado de DOP/IGP y otros reconocimientos de esta raza: pendiente de confirmar en la lista oficial de la DGADR y en eAmbrosia.'
-    status: en investigación
+    - 'Carne Cachena da Peneda DOP (eAmbrosia EUGI00000013306). Zona de unos 743 km² en el Miño de montaña: partes de Arcos de Valdevez, Melgaço, Monção, Ponte da Barca, Terras de Bouro y Vila Verde.'
+    - 'Organismo certificador: CERTIS — Controlo e Certificação, Lda.'
+    - 'La DOP certifica la carne que cumple el pliego de condiciones, no la raza en sí: animales de la raza fuera de ese pliego, o carne sin certificar, no son DOP.'
+    sources: *id001
 - id: onde
-  title: Dónde encontrar
-  summary: Dónde encontrar.
+  title: Dónde encontrarla
+  summary: Dónde encontrarla.
   blocks:
-  - title: Dónde encontrar
+  - title: Agrupación de productores
     paras:
-    - 'Puntos de venta, productores y asociación de criadores: pendiente de investigar. No indicamos puntos de venta ni precios que no hayamos verificado.'
-    status: en investigación
+    - La agrupación de productores de la DOP es la Cooperativa Agrícola de Arcos de Valdevez e Ponte da Barca. La ficha de la DGADR no publica contactos.
+    sources: *id001

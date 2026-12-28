@@ -85,21 +85,29 @@ sections:
   blocks:
   - title: La viande
     paras:
-    - La description de la viande de cette race (couleur, gras, maturation, morceaux) n’a pas encore été confirmée par une source. Nous ne la publions pas tant qu’il n’y a pas de référence.
-    status: en cours d'investigation
+    - La Carnalentejana AOP provient d'animaux de race Alentejana inscrits au Livre des naissances de la race, de parents inscrits au Livre généalogique. Le système est extensif, avec une charge inférieure
+      à 1,4 UGB/ha ; les veaux sont allaités par leurs mères jusqu'à 6–9 mois puis complétés progressivement avec du pâturage et des concentrés autorisés. La page de la DGADR mentionne des classes d'âge
+      d'abattage mais ne les énumère pas.
+    sources: &id001
+    - label: DGADR — Carnalentejana DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/72-carnalentejana-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carnalentejana.pdf
 - id: certificacao
   title: Certification
   summary: Certification et reconnaissances.
   blocks:
-  - title: Certification
+  - title: Viande Carnalentejana AOP
     paras:
-    - 'Statut d’AOP/IGP et autres reconnaissances de cette race : à confirmer dans la liste officielle de la DGADR et dans eAmbrosia.'
-    status: en cours d'investigation
+    - 'Carnalentejana AOP (eAmbrosia EUGI00000013219). Zone : toutes les communes des districts de Beja, Évora et Portalegre, plus des communes listées des districts de Setúbal, Santarém et Castelo Branco.'
+    - 'Organisme certificateur : CERTIS — Controlo e Certificação, Lda.'
+    - 'L''AOP certifie la viande conforme au cahier des charges, pas la race elle-même : des animaux de la race hors de ce cahier, ou de la viande non certifiée, ne sont pas AOP.'
+    sources: *id001
 - id: onde
-  title: Où en trouver
-  summary: Où en trouver.
+  title: Où la trouver
+  summary: Où la trouver.
   blocks:
-  - title: Où en trouver
+  - title: Groupement de producteurs
     paras:
-    - 'Points de vente, producteurs et association d’éleveurs : à rechercher. Nous n’indiquons ni points de vente ni prix que nous n’aurions pas vérifiés.'
-    status: en cours d'investigation
+    - Le groupement de producteurs de l'AOP est CARNALENTEJANA S.A. — Agrupamento de Produtores de Bovinos da Raça Alentejana. La fiche de la DGADR ne publie pas de coordonnées.
+    sources: *id001

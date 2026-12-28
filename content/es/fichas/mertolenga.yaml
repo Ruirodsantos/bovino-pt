@@ -77,21 +77,29 @@ sections:
   blocks:
   - title: La carne
     paras:
-    - La descripción de la carne de esta raza (color, grasa, maduración, cortes) aún no se ha confirmado en fuente. No la publicamos hasta que haya referencia.
-    status: en investigación
+    - 'La Carne Mertolenga DOP procede de bovinos de raza Mertolenga, en explotación extensiva con pastos naturales y forrajes como heno y paja. Las pelajes elegibles incluyen roja, ruana (mil-flores),
+      roja manchada y manchada de rojo; los animales con marca blanca bien definida en la frente o espejo negro no son elegibles para el libro genealógico. Categorías: carne de vitela (6 a 10 meses; 90
+      a 120 kg) y carne de novilho (15 a 30 meses; 180 a 250 kg).'
+    sources: &id001
+    - label: DGADR — Carne Mertolenga DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/233-carne-mertolenga-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carne_Mertolenga_19042022.pdf
 - id: certificacao
   title: Certificación
   summary: Certificación y reconocimientos.
   blocks:
-  - title: Certificación
+  - title: Carne Mertolenga DOP
     paras:
-    - 'Estado de DOP/IGP y otros reconocimientos de esta raza: por confirmar en la lista oficial de la DGADR y en eAmbrosia.'
-    status: en investigación
+    - 'Carne Mertolenga DOP (eAmbrosia EUGI00000013222). Zona: distritos de Beja, Évora, Portalegre, Santarém y Setúbal.'
+    - 'Organismo certificador: CERTIS — Controlo e Certificação, Lda.'
+    - 'La DOP certifica la carne que cumple el pliego de condiciones, no la raza en sí: animales de la raza fuera de ese pliego, o carne sin certificar, no son DOP.'
+    sources: *id001
 - id: onde
-  title: Dónde encontrar
-  summary: Dónde encontrar.
+  title: Dónde encontrarla
+  summary: Dónde encontrarla.
   blocks:
-  - title: Dónde encontrar
+  - title: Agrupación de productores
     paras:
-    - 'Puntos de venta, productores y asociación de criadores: por investigar. No indicamos puntos de venta ni precios que no hayamos verificado.'
-    status: en investigación
+    - La agrupación de productores de la DOP es la Associação de Criadores de Bovinos Mertolengos. La ficha de la DGADR no publica contactos.
+    sources: *id001

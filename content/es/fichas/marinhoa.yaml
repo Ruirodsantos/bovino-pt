@@ -84,21 +84,30 @@ sections:
   blocks:
   - title: La carne
     paras:
-    - La descripción de la carne de esta raza (color, grasa, maduración, cortes) aún no se ha confirmado en fuente. No la publicamos hasta que haya referencia.
-    status: en investigación
+    - 'La Carne Marinhoa DOP se obtiene de bovinos de raza Marinhoa, en un sistema tradicional extensivo. En las zonas ribereñas los animales pastan directamente y solo reciben agua si es necesario; en
+      otras zonas comen en pesebre (raigrás, heno, paja, maíz y otros cereales). Categorías: vitelo(a) hasta 6 meses (hasta 120 kg), vitelão de 6 meses a 2 años (120 a 300 kg), vaca de 2 a 6 años (220 a
+      450 kg) y boi de 2 a 5 años (250 a 700 kg).'
+    sources: &id001
+    - label: DGADR — Carne Marinhoa DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/231-carne-marinhoa-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carne_Marinhoa.pdf
 - id: certificacao
   title: Certificación
   summary: Certificación y reconocimientos.
   blocks:
-  - title: Certificación
+  - title: Carne Marinhoa DOP
     paras:
-    - 'Estado de DOP/IGP y otros reconocimientos de esta raza: por confirmar en la lista oficial de la DGADR y en eAmbrosia.'
-    status: en investigación
+    - 'Carne Marinhoa DOP (eAmbrosia EUGI00000013243). Municipios (distritos de Aveiro y Coímbra), tal como figuran en la página de la DGADR: Ovar, Murtosa, Estarreja, Albergaria-a-Velha, Águeda, Oliveira
+      do Bairro, Sever do Vouga, Oliveira de Azeméis, Anadia, «Mealhada Mira», Cantanhede, Montemor-o-Velho, Soure y Figueira da Foz.'
+    - 'Organismo certificador: CERTIS — Controlo e Certificação, Lda.'
+    - 'La DOP certifica la carne que cumple el pliego de condiciones, no la raza en sí: animales de la raza fuera de ese pliego, o carne sin certificar, no son DOP.'
+    sources: *id001
 - id: onde
-  title: Dónde encontrar
-  summary: Dónde encontrar.
+  title: Dónde encontrarla
+  summary: Dónde encontrarla.
   blocks:
-  - title: Dónde encontrar
+  - title: Agrupación de productores
     paras:
-    - 'Puntos de venta, productores y asociación de criadores: por investigar. No indicamos puntos de venta ni precios que no hayamos verificado.'
-    status: en investigación
+    - La agrupación de productores de la DOP es la Associação de Criadores de Bovinos da Raça Marinhoa. La ficha de la DGADR no publica contactos.
+    sources: *id001

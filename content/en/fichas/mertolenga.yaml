@@ -76,21 +76,29 @@ sections:
   blocks:
   - title: The meat
     paras:
-    - The description of this breed’s meat (colour, fat, ageing, cuts) has not yet been confirmed in a source. We do not publish it until there is a reference.
-    status: em investigação
+    - 'Carne Mertolenga PDO comes from Mertolenga cattle in extensive farming with natural pastures and forage such as hay and straw. Eligible coats include red, roan (mil-flores), red-spotted and red-patched;
+      animals with a well-defined white mark on the forehead or a black mirror are not eligible for the herd book. Categories: carne de vitela (6 to 10 months; 90 to 120 kg) and carne de novilho (15 to
+      30 months; 180 to 250 kg).'
+    sources: &id001
+    - label: DGADR — Carne Mertolenga DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/233-carne-mertolenga-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carne_Mertolenga_19042022.pdf
 - id: certificacao
   title: Certification
-  summary: Certification and recognitions.
+  summary: Certification and recognition.
   blocks:
-  - title: Certification
+  - title: Mertolenga PDO meat
     paras:
-    - 'PDO/PGI status and other recognitions for this breed: to be confirmed in the official DGADR list and in eAmbrosia.'
-    status: em investigação
+    - 'Carne Mertolenga PDO (eAmbrosia EUGI00000013222). Area: districts of Beja, Évora, Portalegre, Santarém and Setúbal.'
+    - 'Certifying body: CERTIS — Controlo e Certificação, Lda.'
+    - 'The PDO certifies meat that meets the specification, not the breed itself: animals of the breed outside that specification, or uncertified meat, are not PDO.'
+    sources: *id001
 - id: onde
   title: Where to find it
   summary: Where to find it.
   blocks:
-  - title: Where to find it
+  - title: Producer group
     paras:
-    - 'Points of sale, producers and breeders’ association: still to research. We do not list points of sale or prices we have not verified.'
-    status: em investigação
+    - The PDO producer group is the Associação de Criadores de Bovinos Mertolengos. The DGADR sheet does not publish contact details.
+    sources: *id001

@@ -77,21 +77,29 @@ sections:
   blocks:
   - title: La viande
     paras:
-    - La description de la viande de cette race (couleur, gras, maturation, morceaux) n’a pas encore été confirmée par une source. Nous ne la publions pas tant qu’il n’y a pas de référence.
-    status: en cours de recherche
+    - 'La Carne Mertolenga AOP provient de bovins de race Mertolenga, en élevage extensif avec pâturages naturels et fourrages tels que foin et paille. Les robes admises comprennent rouge, rouanne (mil-flores),
+      rouge tachetée et tachetée de rouge ; les animaux avec une marque blanche bien définie au front ou un miroir noir ne sont pas admis au livre généalogique. Catégories : carne de vitela (6 à 10 mois
+      ; 90 à 120 kg) et carne de novilho (15 à 30 mois ; 180 à 250 kg).'
+    sources: &id001
+    - label: DGADR — Carne Mertolenga DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/233-carne-mertolenga-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carne_Mertolenga_19042022.pdf
 - id: certificacao
   title: Certification
   summary: Certification et reconnaissances.
   blocks:
-  - title: Certification
+  - title: Viande Mertolenga AOP
     paras:
-    - 'Statut AOP/IGP et autres reconnaissances de cette race : à confirmer dans la liste officielle de la DGADR et dans eAmbrosia.'
-    status: en cours de recherche
+    - 'Carne Mertolenga AOP (eAmbrosia EUGI00000013222). Zone : districts de Beja, Évora, Portalegre, Santarém et Setúbal.'
+    - 'Organisme certificateur : CERTIS — Controlo e Certificação, Lda.'
+    - 'L''AOP certifie la viande conforme au cahier des charges, pas la race elle-même : des animaux de la race hors de ce cahier, ou de la viande non certifiée, ne sont pas AOP.'
+    sources: *id001
 - id: onde
   title: Où la trouver
   summary: Où la trouver.
   blocks:
-  - title: Où la trouver
+  - title: Groupement de producteurs
     paras:
-    - 'Points de vente, producteurs et association d’éleveurs : à rechercher. Nous n’indiquons ni points de vente ni prix que nous n’aurions pas vérifiés.'
-    status: en cours de recherche
+    - Le groupement de producteurs de l'AOP est l'Associação de Criadores de Bovinos Mertolengos. La fiche de la DGADR ne publie pas de coordonnées.
+    sources: *id001

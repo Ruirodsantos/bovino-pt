@@ -79,21 +79,30 @@ sections:
   blocks:
   - title: La carne
     paras:
-    - La descripción de la carne de esta raza (color, grasa, maduración, cortes) aún no se ha confirmado en fuente. No la publicamos hasta que haya referencia.
-    status: en investigación
+    - 'La Carne Maronesa DOP procede de bovinos de raza Maronesa de la zona delimitada por las sierras del Marão, Alvão y Padrela, en un sistema agrícola tradicional. Los terneros solo maman hasta los 2–3
+      meses, después reciben heno, harina de maíz (sola o con patata) e hierba tierna; los adultos pastan sobre todo al aire libre y se estabulan con mal tiempo. Categorías: vitela (5 a 9 meses; 75 a 130
+      kg), novilho (9 a 24 meses; mínimo 130 kg) y vaca (animales de 2 a 4 años; canal de 200 a 300 kg).'
+    sources: &id001
+    - label: DGADR — Carne Maronesa DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/224-carne-maronesa-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carne_Maronesa.pdf
 - id: certificacao
   title: Certificación
   summary: Certificación y reconocimientos.
   blocks:
-  - title: Certificación
+  - title: Carne Maronesa DOP
     paras:
-    - 'Estado de DOP/IGP y otros reconocimientos de esta raza: por confirmar en la lista oficial de la DGADR y en eAmbrosia.'
-    status: en investigación
+    - 'Carne Maronesa DOP (eAmbrosia EUGI00000013233). Municipios: Cabeceiras de Basto, Mondim de Basto, Ribeira de Pena, Vila Pouca de Aguiar, Vila Real, Amarante, Boticas, Chaves, Montalegre, Murça y
+      Valpaços (distritos de Vila Real y Braga).'
+    - 'Organismo certificador: CERTIS — Controlo e Certificação, Lda.'
+    - 'La DOP certifica la carne que cumple el pliego de condiciones, no la raza en sí: animales de la raza fuera de ese pliego, o carne sin certificar, no son DOP.'
+    sources: *id001
 - id: onde
-  title: Dónde encontrar
-  summary: Dónde encontrar.
+  title: Dónde encontrarla
+  summary: Dónde encontrarla.
   blocks:
-  - title: Dónde encontrar
+  - title: Agrupación de productores
     paras:
-    - 'Puntos de venta, productores y asociación de criadores: por investigar. No indicamos puntos de venta ni precios que no hayamos verificado.'
-    status: en investigación
+    - La agrupación de productores de la DOP es el Agrupamento de Produtores de Carne Maronesa. La ficha de la DGADR no publica contactos.
+    sources: *id001
