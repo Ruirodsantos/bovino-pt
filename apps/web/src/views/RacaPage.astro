@@ -64,7 +64,7 @@ const rg = b.slug === "ramo-grande";
 const Src = (s?: { label: string; url: string }[]) => s;
 // Mapa esquemático dos Açores (só para o Ramo Grande), a partir da geometria NUTS do repositório.
 let islands: { name: string; d: string; x: number; y: number }[] = [], H = 0;
-if (rg || b.slug === "catrina") {
+if (rg || b.slug === "catrina" || b.slug === "brava-dos-acores") {
   const geo = JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/geo/nuts3_pt.json"), "utf-8"));
   const polys: number[][][][] = geo.features.find((f: any) => f.properties.name === "PT200").geometry.coordinates;
   const NAMES: [string, number, number][] = [["Santa Maria", 36.97, -25.08], ["São Miguel", 37.78, -25.5], ["Terceira", 38.72, -27.22], ["Graciosa", 39.05, -28.0], ["São Jorge", 38.65, -28.05], ["Pico", 38.47, -28.33], ["Faial", 38.58, -28.71], ["Flores", 39.45, -31.18], ["Corvo", 39.7, -31.11]];
@@ -81,7 +81,9 @@ if (rg || b.slug === "catrina") {
 }
 // Mapa de dispersão dos criadores (continente): pontos lidos das fichas da DGAV + geometria NUTS3 (Eurostat/GISCO).
 let dist: any = null, mainland: { d: string; label: string }[] = [], dots: { x: number; y: number; r: number }[] = [], MH = 0;
-const az = rg || b.slug === "catrina";
+const az = rg || b.slug === "catrina" || b.slug === "brava-dos-acores";
+// Ilhas onde a raça tem efetivo (fontes na ficha): só a Brava dos Açores tem lista de ilhas diferente da Terceira.
+const presentIslands: string[] = b.slug === "brava-dos-acores" ? ["Terceira", "São Miguel", "Graciosa", "São Jorge", "Pico", "Faial", "Flores"] : ["Terceira"];
 {
   const fp = path.join(process.cwd(), "../../data/registry/distribution", `${b.slug}.json`);
   if (!az && fs.existsSync(fp)) {
@@ -205,9 +207,10 @@ const srcLine = (s?: { label: string; url: string }[]) => s && s.length > 0 ? s 
               </div>
               {id === "territorio" && az && (
                 <div class="mapbox rv">
-                  <svg viewBox={`0 0 920 ${H.toFixed(0)}`} role="img" aria-label={T("Mapa esquemático dos Açores com a ilha Terceira destacada", "Schematic map of the Azores with Terceira island highlighted", "Mapa esquemático de las Azores con la isla Terceira destacada", "Carte schématique des Açores avec l'île de Terceira mise en évidence")}>
-                    {islands.map((is) => <g><path d={is.d} fill={is.name === "Terceira" ? "#183C32" : "#7FA07F"} stroke="#fff" stroke-width="1.2" stroke-linejoin="round"><title>{is.name}</title></path><text x={is.x} y={is.y + (is.name === "Terceira" ? 26 : 22)} text-anchor="middle" style="font:500 14px var(--sans);fill:#183C32">{is.name}</text></g>)}
+                  <svg viewBox={`0 0 920 ${H.toFixed(0)}`} role="img" aria-label={b.slug === "brava-dos-acores" ? T("Mapa esquemático dos Açores com as sete ilhas onde há animais destacadas", "Schematic map of the Azores with the seven islands that have animals highlighted", "Mapa esquemático de las Azores con las siete islas con animales destacadas", "Carte schématique des Açores avec les sept îles où il y a des animaux mises en évidence") : T("Mapa esquemático dos Açores com a ilha Terceira destacada", "Schematic map of the Azores with Terceira island highlighted", "Mapa esquemático de las Azores con la isla Terceira destacada", "Carte schématique des Açores avec l'île de Terceira mise en évidence")}>
+                    {islands.map((is) => <g><path d={is.d} fill={presentIslands.includes(is.name) ? "#183C32" : "#7FA07F"} stroke="#fff" stroke-width="1.2" stroke-linejoin="round"><title>{is.name}</title></path><text x={is.x} y={is.y + (presentIslands.includes(is.name) ? 26 : 22)} text-anchor="middle" style="font:500 14px var(--sans);fill:#183C32">{is.name}</text></g>)}
                   </svg>
+                  {b.slug === "brava-dos-acores" && <p class="srcs" style="margin:.6em 0 0">{T("Ilhas destacadas: onde o Governo dos Açores refere animais da raça (março de 2025). Não há contagem por ilha.", "Highlighted islands: where the Azores Government reports animals of the breed (March 2025). There is no count per island.", "Islas destacadas: donde el Gobierno de las Azores indica animales de la raza (marzo de 2025). No hay recuento por isla.", "Îles en évidence : où le Gouvernement des Açores signale des animaux de la race (mars 2025). Il n'y a pas de décompte par île.")}</p>}
                   <p class="srcs" style="margin:.6em 0 0">{T("Mapa esquemático, geometria generalizada (Eurostat/GISCO, © EuroGeographics).", "Schematic map, generalised geometry (Eurostat/GISCO, © EuroGeographics).", "Mapa esquemático, geometría generalizada (Eurostat/GISCO, © EuroGeographics).", "Carte schématique, géométrie généralisée (Eurostat/GISCO, © EuroGeographics).")}</p>
                 </div>
               )}

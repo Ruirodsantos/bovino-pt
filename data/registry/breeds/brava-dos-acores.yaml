@@ -1,0 +1,70 @@
+slug: brava-dos-acores
+official_name: Brava dos Açores
+species: bovine
+status: yellow
+status_reason: Reconhecimento, solar e efetivo vêm de notícias do Governo dos Açores e da DGAV (2025–2026); ainda não há ficha própria no catálogo/leaflets da DGAV nem série estatística nacional.
+name_sources:
+- url: https://www.dgav.pt/destaques/noticias/8-o-dia-do-criador-da-raca-ramo-grande/
+- url: https://radioilheu.pt/atualidade-processo-desenvolvido-pela-secretaria-regional-da-agricultura-brava-dos-acores-reconhecida-como-raca-autoctone-portuguesa/
+last_verified: '2026-12-28'
+fields:
+  geographic_origin:
+    value: Ilha Terceira, Açores
+    source_id: S19
+    verified_at: '2026-12-28'
+    source_url: https://radioilheu.pt/atualidade-processo-desenvolvido-pela-secretaria-regional-da-agricultura-brava-dos-acores-reconhecida-como-raca-autoctone-portuguesa/
+  historical_background:
+    value: População bovina formada na Terceira pela seleção dos ganadeiros ligada à tourada à corda; estudo genético da Universidade dos Açores aponta influência das castas Portuguesa, Vasquenha, Cabrera e Vistahermosa.
+    source_id: S19
+    verified_at: '2026-12-28'
+    source_url: https://repositorio.uac.pt/entities/publication/6e286900-fd11-4a95-af8e-b002de5f61ed
+  population:
+    value: 54 criadores e 2 104 animais em todo o arquipélago (Governo dos Açores, março de 2025)
+    source_id: S19
+    verified_at: '2026-12-28'
+    source_url: https://radioilheu.pt/atualidade-processo-desenvolvido-pela-secretaria-regional-da-agricultura-brava-dos-acores-reconhecida-como-raca-autoctone-portuguesa/
+  physical_characteristics:
+    value: Esqueleto fino, tipo elipométrico e brevilíneo, porte pequeno a médio, barbela reduzida; menos corpulento e mais ágil do que outros bravos. Temperamento nervoso, de maior distância de fuga.
+    source_id: S19
+    verified_at: '2026-12-28'
+    source_url: https://radioilheu.pt/atualidade-processo-desenvolvido-pela-secretaria-regional-da-agricultura-brava-dos-acores-reconhecida-como-raca-autoctone-portuguesa/
+  production_systems:
+    value: null
+    source_id: null
+    verified_at: null
+    missing_reason: por pesquisar
+  meat_characteristics:
+    value: null
+    source_id: null
+    verified_at: null
+    missing_reason: por pesquisar
+  certifications:
+    value: null
+    source_id: null
+    verified_at: null
+    missing_reason: não aplicável conhecido — raça de aptidão taurina; sem DOP/IGP identificada
+  producer_organizations:
+    value: null
+    source_id: null
+    verified_at: null
+    missing_reason: entidade gestora do livro genealógico não identificada em fonte
+  geographic_distribution:
+    value: Terceira, São Miguel, Graciosa, São Jorge, Pico, Faial e Flores (solar na Terceira)
+    source_id: S19
+    verified_at: '2026-12-28'
+    source_url: https://radioilheu.pt/atualidade-processo-desenvolvido-pela-secretaria-regional-da-agricultura-brava-dos-acores-reconhecida-como-raca-autoctone-portuguesa/
+  photographs:
+    value: null
+    source_id: null
+    verified_at: null
+    missing_reason: sem fotografia autorizada
+  economic_information:
+    value: Portaria n.º 116/2026 (Açores) prevê incluir a raça nos apoios à conservação de raças autóctones — 150 € por cabeça normal, a partir de 1 jan. 2027, dependente de aprovação da alteração ao PEPAC pela Comissão Europeia.
+    source_id: S19
+    verified_at: '2026-12-28'
+    source_url: https://diariodosacores.pt/2026/10/28/governo-aumenta-apoios-a-agricultura-biologica-e-acaba-com-regime-especial-das-ganadarias-em-2027/
+  historical_trends:
+    value: 2 342 animais em 2021 (população, nota do Governo Regional) e 2 104 em março de 2025 — universos e datas distintos, não comparar como série.
+    source_id: S17
+    verified_at: '2026-12-28'
+    source_url: https://bo.agroportal.pt/?p=763577

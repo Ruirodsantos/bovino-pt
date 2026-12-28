@@ -1,0 +1,97 @@
+slug: brava-dos-acores
+solar: Terceira island, Azores
+lat: 38.72
+lon: -27.22
+photo: terceira
+photo_kind: solar
+intro: The fighting-bull breed of Terceira, recognised as native in 2025.
+facts:
+- label: Homeland
+  value: Terceira island, Azores
+- label: Herd
+  value: 2,104 animals, 54 breeders
+  note: Azores Government, March 2025
+sections:
+- id: historia
+  title: History
+  summary: Origin and recognition of the breed.
+  blocks:
+  - title: An Azorean fighting breed
+    paras:
+    - The Brava dos Açores took shape on Terceira through breeders' selection linked to the street bullfight (tourada à corda). A genetic study by the University of the Azores found influence of the Portuguese,
+      Vasquenha, Cabrera and Vistahermosa lineages in the herds.
+    - The request to recognise it as a Portuguese native breed, submitted by the Regional Secretariat for Agriculture and Food to the DGAV, was approved on 21 March 2025. In October 2026 the DGAV names
+      Ramo Grande, Catrina and Brava dos Açores as the three native cattle breeds recognised in the Azores.
+    - 'It is not the same as the Brava de Lide breed, which has its own DGAV sheet and is raised on the mainland and in the Azores: they are recognised separately.'
+    sources:
+    - label: Rádio Ilhéu, 27/03/2025
+      url: https://radioilheu.pt/atualidade-processo-desenvolvido-pela-secretaria-regional-da-agricultura-brava-dos-acores-reconhecida-como-raca-autoctone-portuguesa/
+    - label: DGAV, 20/10/2026
+      url: https://www.dgav.pt/destaques/noticias/8-o-dia-do-criador-da-raca-ramo-grande/
+    - label: University of the Azores (repository)
+      url: https://repositorio.uac.pt/entities/publication/6e286900-fd11-4a95-af8e-b002de5f61ed
+- id: caracteristicas
+  title: Characteristics
+  summary: How to recognise the animal.
+  blocks:
+  - title: How to recognise it
+    paras:
+    - According to the Azores Government, it has a fine skeleton, an elipometric and brevilineal build, small to medium size and a reduced dewlap; it is less bulky and more agile than other fighting cattle.
+      Temperament is nervous, with a greater flight distance. It is adapted to the higher interior zones of the islands.
+    sources:
+    - label: Rádio Ilhéu, 27/03/2025
+      url: https://radioilheu.pt/atualidade-processo-desenvolvido-pela-secretaria-regional-da-agricultura-brava-dos-acores-reconhecida-como-raca-autoctone-portuguesa/
+- id: territorio
+  title: Territory
+  summary: The breed's homeland and registered herd.
+  blocks:
+  - title: Homeland and distribution
+    paras:
+    - 'The homeland is Terceira, but animals are found on seven islands: Terceira, São Miguel, Graciosa, São Jorge, Pico, Faial and Flores.'
+    sources:
+    - label: Rádio Ilhéu, 27/03/2025
+      url: https://radioilheu.pt/atualidade-processo-desenvolvido-pela-secretaria-regional-da-agricultura-brava-dos-acores-reconhecida-como-raca-autoctone-portuguesa/
+  - title: Herd
+    paras:
+    - 'In March 2025 the Azores Government counted 54 breeders and 2,104 animals across the archipelago. In 2021 a note from the same Government gave 2,342 animals of the Brava dos Açores population. These
+      are different dates and universes: we do not present them as a series. The breed is classed as Rare in the annex of the ordinance published in the Diário da República on 19/02/2026.'
+    sources:
+    - label: Regional Government (via Agroportal), 2021
+      url: https://bo.agroportal.pt/?p=763577
+    - label: Diário da República, 19/02/2026
+      url: https://files.diariodarepublica.pt/bases_especiais/legacor/2026/02/19/1054966748.pdf
+- id: criacao
+  title: Husbandry
+  summary: How and where it is raised.
+  blocks:
+  - title: Conservation support
+    paras:
+    - 'Ordinance no. 116/2026 provides for including the breed in the support for conserving native breeds: €150 per livestock unit, for females over six months old registered in the herd book with at least
+      one recorded calving. The measure is planned for 1 January 2027 and depends on the European Commission approving the amendment to the PEPAC.'
+    sources:
+    - label: Diário dos Açores, 28/10/2026
+      url: https://diariodosacores.pt/2026/10/28/governo-aumenta-apoios-a-agricultura-biologica-e-acaba-com-regime-especial-das-ganadarias-em-2027/
+- id: carne
+  title: Meat
+  summary: The meat of this breed.
+  blocks:
+  - title: The meat
+    status: under research
+    paras:
+    - The breed is of bullfighting aptitude. We found no meat description or designation of origin in an official source.
+- id: certificacao
+  title: Certification
+  summary: Certification and recognition.
+  blocks:
+  - title: Certification
+    status: under research
+    paras:
+    - No PDO/PGI has been identified for this breed. Recognition as a native breed dates from 2025.
+- id: onde
+  title: Where to find it
+  summary: Where to find it.
+  blocks:
+  - title: Herd book
+    status: under research
+    paras:
+    - The body that manages the herd book is not identified in the sources consulted. It will be listed here once confirmed in an official source.

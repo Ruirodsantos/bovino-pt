@@ -1,0 +1,97 @@
+slug: brava-dos-acores
+solar: Isla Terceira, Azores
+lat: 38.72
+lon: -27.22
+photo: terceira
+photo_kind: solar
+intro: La raza brava de la Terceira, reconocida como autóctona en 2025.
+facts:
+- label: Solar
+  value: Isla Terceira, Azores
+- label: Efectivo
+  value: 2.104 animales, 54 criadores
+  note: Gobierno de las Azores, marzo de 2025
+sections:
+- id: historia
+  title: Historia
+  summary: Origen y reconocimiento de la raza.
+  blocks:
+  - title: Una raza brava azoriana
+    paras:
+    - La Brava dos Açores se formó en la isla Terceira por la selección de los ganaderos ligada a la corrida a la cuerda (tourada à corda). Un estudio genético de la Universidad de las Azores halló en las
+      ganaderías influencia de las castas Portuguesa, Vasquenha, Cabrera y Vistahermosa.
+    - La solicitud de reconocimiento como raza autóctona portuguesa, presentada por la Secretaría Regional de Agricultura y Alimentación a la DGAV, fue aprobada el 21 de marzo de 2025. En octubre de 2026
+      la DGAV cita Ramo Grande, Catrina y Brava dos Açores como las tres razas bovinas autóctonas reconocidas en las Azores.
+    - 'No debe confundirse con la raza Brava de Lide, que tiene ficha propia en la DGAV y se cría en el continente y en las Azores: son razas reconocidas por separado.'
+    sources:
+    - label: Rádio Ilhéu, 27/03/2025
+      url: https://radioilheu.pt/atualidade-processo-desenvolvido-pela-secretaria-regional-da-agricultura-brava-dos-acores-reconhecida-como-raca-autoctone-portuguesa/
+    - label: DGAV, 20/10/2026
+      url: https://www.dgav.pt/destaques/noticias/8-o-dia-do-criador-da-raca-ramo-grande/
+    - label: Universidad de las Azores (repositorio)
+      url: https://repositorio.uac.pt/entities/publication/6e286900-fd11-4a95-af8e-b002de5f61ed
+- id: caracteristicas
+  title: Características
+  summary: Cómo se reconoce el animal.
+  blocks:
+  - title: Cómo se reconoce
+    paras:
+    - Según el Gobierno de las Azores, tiene esqueleto fino, tipo elipométrico y brevilíneo, tamaño pequeño a mediano y papada reducida; es menos corpulenta y más ágil que otros animales bravos. El temperamento
+      es nervioso y la distancia de fuga, mayor. Está adaptada a las zonas altas del interior de las islas.
+    sources:
+    - label: Rádio Ilhéu, 27/03/2025
+      url: https://radioilheu.pt/atualidade-processo-desenvolvido-pela-secretaria-regional-da-agricultura-brava-dos-acores-reconhecida-como-raca-autoctone-portuguesa/
+- id: territorio
+  title: Territorio
+  summary: El solar de la raza y el efectivo registrado.
+  blocks:
+  - title: Solar y distribución
+    paras:
+    - 'El solar es la Terceira, pero hay animales en siete islas: Terceira, São Miguel, Graciosa, São Jorge, Pico, Faial y Flores.'
+    sources:
+    - label: Rádio Ilhéu, 27/03/2025
+      url: https://radioilheu.pt/atualidade-processo-desenvolvido-pela-secretaria-regional-da-agricultura-brava-dos-acores-reconhecida-como-raca-autoctone-portuguesa/
+  - title: Efectivo
+    paras:
+    - 'En marzo de 2025 el Gobierno de las Azores contaba 54 criadores y 2.104 animales en todo el archipiélago. En 2021, una nota del mismo Gobierno indicaba 2.342 animales de la población Brava dos Açores.
+      Son fechas y universos distintos: no los presentamos como serie. La raza figura como Rara en el anexo de la orden publicada en el Diário da República el 19/02/2026.'
+    sources:
+    - label: Gobierno Regional (vía Agroportal), 2021
+      url: https://bo.agroportal.pt/?p=763577
+    - label: Diário da República, 19/02/2026
+      url: https://files.diariodarepublica.pt/bases_especiais/legacor/2026/02/19/1054966748.pdf
+- id: criacao
+  title: Cría
+  summary: Cómo y dónde se cría.
+  blocks:
+  - title: Ayudas a la conservación
+    paras:
+    - 'La Portaria n.º 116/2026 prevé incluir la raza en las ayudas a la conservación de razas autóctonas: 150 € por cabeza normal, para hembras de más de seis meses inscritas en el libro genealógico y
+      con al menos un parto registrado. La medida está prevista para el 1 de enero de 2027 y depende de que la Comisión Europea apruebe la modificación del PEPAC.'
+    sources:
+    - label: Diário dos Açores, 28/10/2026
+      url: https://diariodosacores.pt/2026/10/28/governo-aumenta-apoios-a-agricultura-biologica-e-acaba-com-regime-especial-das-ganadarias-em-2027/
+- id: carne
+  title: Carne
+  summary: La carne de esta raza.
+  blocks:
+  - title: La carne
+    status: en investigación
+    paras:
+    - La raza es de aptitud taurina. No hemos identificado descripción de la carne ni denominación de origen en ninguna fuente oficial.
+- id: certificacao
+  title: Certificación
+  summary: Certificación y reconocimientos.
+  blocks:
+  - title: Certificación
+    status: en investigación
+    paras:
+    - No se ha identificado DOP/IGP para esta raza. El reconocimiento como raza autóctona es de 2025.
+- id: onde
+  title: Dónde encontrarla
+  summary: Dónde encontrarla.
+  blocks:
+  - title: Libro genealógico
+    status: en investigación
+    paras:
+    - La entidad que gestiona el libro genealógico no figura en las fuentes consultadas. Se indicará aquí cuando se confirme en una fuente oficial.

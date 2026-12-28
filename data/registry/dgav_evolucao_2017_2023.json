@@ -1,0 +1,612 @@
+{
+ "fonte": "DGAV — Dados Estatísticos – Raças Autóctones, ficheiro 'Evolução das raças autóctones 2017-2023' (Excel)",
+ "url": "https://www.dgav.pt/wp-content/uploads/2024/07/Evolucao_racas_autoctones_2023.xlsx",
+ "pagina": "https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/",
+ "obtido_em": "2026-12-28",
+ "unidade": "animais (efetivos)",
+ "colunas": {
+  "machos_lga": "MLGA — machos inscritos no Livro Genealógico (abreviatura da folha DGAV; sigla não expandida na fonte)",
+  "femeas_lga_lp": "FLGA+LP — fêmeas no Livro Genealógico + Livro de Registo/Produção (abreviatura da folha; sigla não expandida na fonte)",
+  "total": "TOTAL da folha DGAV"
+ },
+ "notas": [
+  "Universo = animais registados nos livros da raça; NÃO é a mesma série que os efetivos totais do censo de 31/12/2019 do catálogo DGAV/GRGA (4 797 na Mirandesa, p.ex.) nem a métrica 'fêmeas >2 anos' (2015/2024).",
+  "Minhota 2021: machos 1195 (valor da fonte; outlier face a 165 em 2020 e 202 em 2023 — reproduzido tal como publicado, a confirmar com a DGAV).",
+  "Catrina: sem dados antes de 2021 (reconhecida depois; 0 nas colunas totais 2017–2020).",
+  "Brava dos Açores não consta deste ficheiro."
+ ],
+ "racas": {
+  "ALENTEJANA": {
+   "2017": {
+    "machos_lga": 224,
+    "femeas_lga_lp": 11491,
+    "total": 11715
+   },
+   "2018": {
+    "machos_lga": 197,
+    "femeas_lga_lp": 11119,
+    "total": 11316
+   },
+   "2019": {
+    "machos_lga": 185,
+    "femeas_lga_lp": 11098,
+    "total": 11283
+   },
+   "2020": {
+    "machos_lga": 191,
+    "femeas_lga_lp": 11282,
+    "total": 11473
+   },
+   "2021": {
+    "machos_lga": 197,
+    "femeas_lga_lp": 11355,
+    "total": 11552
+   },
+   "2022": {
+    "machos_lga": 181,
+    "femeas_lga_lp": 11040,
+    "total": 11221
+   },
+   "2023": {
+    "machos_lga": 182,
+    "femeas_lga_lp": 10222,
+    "total": 10404
+   }
+  },
+  "AROUQUESA": {
+   "2017": {
+    "machos_lga": 152,
+    "femeas_lga_lp": 4790,
+    "total": 4942
+   },
+   "2018": {
+    "machos_lga": 182,
+    "femeas_lga_lp": 4791,
+    "total": 4973
+   },
+   "2019": {
+    "machos_lga": 224,
+    "femeas_lga_lp": 4908,
+    "total": 5132
+   },
+   "2020": {
+    "machos_lga": 241,
+    "femeas_lga_lp": 4938,
+    "total": 5179
+   },
+   "2021": {
+    "machos_lga": 198,
+    "femeas_lga_lp": 4707,
+    "total": 4905
+   },
+   "2022": {
+    "machos_lga": 160,
+    "femeas_lga_lp": 4330,
+    "total": 4490
+   },
+   "2023": {
+    "machos_lga": 206,
+    "femeas_lga_lp": 4212,
+    "total": 4418
+   }
+  },
+  "BARROSÃ": {
+   "2017": {
+    "machos_lga": 297,
+    "femeas_lga_lp": 6815,
+    "total": 7112
+   },
+   "2018": {
+    "machos_lga": 328,
+    "femeas_lga_lp": 6846,
+    "total": 7174
+   },
+   "2019": {
+    "machos_lga": 353,
+    "femeas_lga_lp": 7540,
+    "total": 7893
+   },
+   "2020": {
+    "machos_lga": 362,
+    "femeas_lga_lp": 7770,
+    "total": 8132
+   },
+   "2021": {
+    "machos_lga": 401,
+    "femeas_lga_lp": 7923,
+    "total": 8324
+   },
+   "2022": {
+    "machos_lga": 380,
+    "femeas_lga_lp": 7465,
+    "total": 7845
+   },
+   "2023": {
+    "machos_lga": 400,
+    "femeas_lga_lp": 7847,
+    "total": 8247
+   }
+  },
+  "BRAVA DE LIDE": {
+   "2017": {
+    "machos_lga": 301,
+    "femeas_lga_lp": 5904,
+    "total": 6205
+   },
+   "2018": {
+    "machos_lga": 306,
+    "femeas_lga_lp": 6197,
+    "total": 6503
+   },
+   "2019": {
+    "machos_lga": 619,
+    "femeas_lga_lp": 8135,
+    "total": 8754
+   },
+   "2020": {
+    "machos_lga": 566,
+    "femeas_lga_lp": 8098,
+    "total": 8664
+   },
+   "2021": {
+    "machos_lga": 507,
+    "femeas_lga_lp": 7767,
+    "total": 8274
+   },
+   "2022": {
+    "machos_lga": 274,
+    "femeas_lga_lp": 6224,
+    "total": 6498
+   },
+   "2023": {
+    "machos_lga": 269,
+    "femeas_lga_lp": 6113,
+    "total": 6382
+   }
+  },
+  "CACHENA": {
+   "2017": {
+    "machos_lga": 213,
+    "femeas_lga_lp": 5410,
+    "total": 5623
+   },
+   "2018": {
+    "machos_lga": 197,
+    "femeas_lga_lp": 5011,
+    "total": 5208
+   },
+   "2019": {
+    "machos_lga": 259,
+    "femeas_lga_lp": 7121,
+    "total": 7380
+   },
+   "2020": {
+    "machos_lga": 256,
+    "femeas_lga_lp": 7521,
+    "total": 7777
+   },
+   "2021": {
+    "machos_lga": 242,
+    "femeas_lga_lp": 7839,
+    "total": 8081
+   },
+   "2022": {
+    "machos_lga": 297,
+    "femeas_lga_lp": 6875,
+    "total": 7172
+   },
+   "2023": {
+    "machos_lga": 296,
+    "femeas_lga_lp": 6898,
+    "total": 7194
+   }
+  },
+  "GARVONESA": {
+   "2017": {
+    "machos_lga": 23,
+    "femeas_lga_lp": 842,
+    "total": 865
+   },
+   "2018": {
+    "machos_lga": 24,
+    "femeas_lga_lp": 822,
+    "total": 846
+   },
+   "2019": {
+    "machos_lga": 24,
+    "femeas_lga_lp": 813,
+    "total": 837
+   },
+   "2020": {
+    "machos_lga": 25,
+    "femeas_lga_lp": 800,
+    "total": 825
+   },
+   "2021": {
+    "machos_lga": 25,
+    "femeas_lga_lp": 770,
+    "total": 795
+   },
+   "2022": {
+    "machos_lga": 30,
+    "femeas_lga_lp": 699,
+    "total": 729
+   },
+   "2023": {
+    "machos_lga": 26,
+    "femeas_lga_lp": 678,
+    "total": 704
+   }
+  },
+  "JARMELISTA": {
+   "2017": {
+    "machos_lga": 11,
+    "femeas_lga_lp": 101,
+    "total": 112
+   },
+   "2018": {
+    "machos_lga": 14,
+    "femeas_lga_lp": 112,
+    "total": 126
+   },
+   "2019": {
+    "machos_lga": 27,
+    "femeas_lga_lp": 215,
+    "total": 242
+   },
+   "2020": {
+    "machos_lga": 28,
+    "femeas_lga_lp": 270,
+    "total": 298
+   },
+   "2021": {
+    "machos_lga": 28,
+    "femeas_lga_lp": 277,
+    "total": 305
+   },
+   "2022": {
+    "machos_lga": 27,
+    "femeas_lga_lp": 323,
+    "total": 350
+   },
+   "2023": {
+    "machos_lga": 29,
+    "femeas_lga_lp": 354,
+    "total": 383
+   }
+  },
+  "MARINHOA": {
+   "2017": {
+    "machos_lga": 87,
+    "femeas_lga_lp": 1256,
+    "total": 1343
+   },
+   "2018": {
+    "machos_lga": 77,
+    "femeas_lga_lp": 1203,
+    "total": 1280
+   },
+   "2019": {
+    "machos_lga": 95,
+    "femeas_lga_lp": 1183,
+    "total": 1278
+   },
+   "2020": {
+    "machos_lga": 90,
+    "femeas_lga_lp": 1189,
+    "total": 1279
+   },
+   "2021": {
+    "machos_lga": 74,
+    "femeas_lga_lp": 1136,
+    "total": 1210
+   },
+   "2022": {
+    "machos_lga": 67,
+    "femeas_lga_lp": 1118,
+    "total": 1185
+   },
+   "2023": {
+    "machos_lga": 77,
+    "femeas_lga_lp": 1056,
+    "total": 1133
+   }
+  },
+  "MARONESA": {
+   "2017": {
+    "machos_lga": 147,
+    "femeas_lga_lp": 4013,
+    "total": 4160
+   },
+   "2018": {
+    "machos_lga": 194,
+    "femeas_lga_lp": 3907,
+    "total": 4101
+   },
+   "2019": {
+    "machos_lga": 175,
+    "femeas_lga_lp": 4458,
+    "total": 4633
+   },
+   "2020": {
+    "machos_lga": 176,
+    "femeas_lga_lp": 4588,
+    "total": 4764
+   },
+   "2021": {
+    "machos_lga": 186,
+    "femeas_lga_lp": 4500,
+    "total": 4686
+   },
+   "2022": {
+    "machos_lga": 158,
+    "femeas_lga_lp": 3786,
+    "total": 3944
+   },
+   "2023": {
+    "machos_lga": 161,
+    "femeas_lga_lp": 3755,
+    "total": 3916
+   }
+  },
+  "MERTOLENGA": {
+   "2017": {
+    "machos_lga": 256,
+    "femeas_lga_lp": 20161,
+    "total": 20417
+   },
+   "2018": {
+    "machos_lga": 248,
+    "femeas_lga_lp": 18963,
+    "total": 19211
+   },
+   "2019": {
+    "machos_lga": 237,
+    "femeas_lga_lp": 18404,
+    "total": 18641
+   },
+   "2020": {
+    "machos_lga": 227,
+    "femeas_lga_lp": 17302,
+    "total": 17529
+   },
+   "2021": {
+    "machos_lga": 206,
+    "femeas_lga_lp": 16263,
+    "total": 16469
+   },
+   "2022": {
+    "machos_lga": 209,
+    "femeas_lga_lp": 14305,
+    "total": 14514
+   },
+   "2023": {
+    "machos_lga": 219,
+    "femeas_lga_lp": 13184,
+    "total": 13403
+   }
+  },
+  "MINHOTA": {
+   "2017": {
+    "machos_lga": 104,
+    "femeas_lga_lp": 4918,
+    "total": 5022
+   },
+   "2018": {
+    "machos_lga": 131,
+    "femeas_lga_lp": 4832,
+    "total": 4963
+   },
+   "2019": {
+    "machos_lga": 126,
+    "femeas_lga_lp": 4955,
+    "total": 5081
+   },
+   "2020": {
+    "machos_lga": 165,
+    "femeas_lga_lp": 5557,
+    "total": 5722
+   },
+   "2021": {
+    "machos_lga": 165,
+    "femeas_lga_lp": 5588,
+    "total": 5753
+   },
+   "2022": {
+    "machos_lga": 1195,
+    "femeas_lga_lp": 6231,
+    "total": 7426
+   },
+   "2023": {
+    "machos_lga": 202,
+    "femeas_lga_lp": 6258,
+    "total": 6460
+   }
+  },
+  "MIRANDESA": {
+   "2017": {
+    "machos_lga": 293,
+    "femeas_lga_lp": 5329,
+    "total": 5622
+   },
+   "2018": {
+    "machos_lga": 312,
+    "femeas_lga_lp": 5425,
+    "total": 5737
+   },
+   "2019": {
+    "machos_lga": 324,
+    "femeas_lga_lp": 5369,
+    "total": 5693
+   },
+   "2020": {
+    "machos_lga": 321,
+    "femeas_lga_lp": 5308,
+    "total": 5629
+   },
+   "2021": {
+    "machos_lga": 291,
+    "femeas_lga_lp": 4999,
+    "total": 5290
+   },
+   "2022": {
+    "machos_lga": 294,
+    "femeas_lga_lp": 4901,
+    "total": 5195
+   },
+   "2023": {
+    "machos_lga": 290,
+    "femeas_lga_lp": 4425,
+    "total": 4715
+   }
+  },
+  "PRETA": {
+   "2017": {
+    "machos_lga": 79,
+    "femeas_lga_lp": 3380,
+    "total": 3459
+   },
+   "2018": {
+    "machos_lga": 89,
+    "femeas_lga_lp": 3174,
+    "total": 3263
+   },
+   "2019": {
+    "machos_lga": 78,
+    "femeas_lga_lp": 3048,
+    "total": 3126
+   },
+   "2020": {
+    "machos_lga": 57,
+    "femeas_lga_lp": 2821,
+    "total": 2878
+   },
+   "2021": {
+    "machos_lga": 60,
+    "femeas_lga_lp": 2659,
+    "total": 2719
+   },
+   "2022": {
+    "machos_lga": 60,
+    "femeas_lga_lp": 2659,
+    "total": 2719
+   },
+   "2023": {
+    "machos_lga": 65,
+    "femeas_lga_lp": 2534,
+    "total": 2599
+   }
+  },
+  "RAMO GRANDE": {
+   "2017": {
+    "machos_lga": 128,
+    "femeas_lga_lp": 1339,
+    "total": 1467
+   },
+   "2018": {
+    "machos_lga": 132,
+    "femeas_lga_lp": 1304,
+    "total": 1436
+   },
+   "2019": {
+    "machos_lga": 126,
+    "femeas_lga_lp": 1275,
+    "total": 1401
+   },
+   "2020": {
+    "machos_lga": 151,
+    "femeas_lga_lp": 1282,
+    "total": 1433
+   },
+   "2021": {
+    "machos_lga": 113,
+    "femeas_lga_lp": 1302,
+    "total": 1415
+   },
+   "2022": {
+    "machos_lga": 114,
+    "femeas_lga_lp": 1302,
+    "total": 1416
+   },
+   "2023": {
+    "machos_lga": 126,
+    "femeas_lga_lp": 1314,
+    "total": 1440
+   }
+  },
+  "CATRINA": {
+   "2017": {
+    "machos_lga": null,
+    "femeas_lga_lp": null,
+    "total": 0
+   },
+   "2018": {
+    "machos_lga": null,
+    "femeas_lga_lp": null,
+    "total": 0
+   },
+   "2019": {
+    "machos_lga": null,
+    "femeas_lga_lp": null,
+    "total": 0
+   },
+   "2020": {
+    "machos_lga": null,
+    "femeas_lga_lp": null,
+    "total": 0
+   },
+   "2021": {
+    "machos_lga": 4,
+    "femeas_lga_lp": 32,
+    "total": 36
+   },
+   "2022": {
+    "machos_lga": 4,
+    "femeas_lga_lp": 38,
+    "total": 42
+   },
+   "2023": {
+    "machos_lga": 4,
+    "femeas_lga_lp": 42,
+    "total": 46
+   }
+  },
+  "ALGARVIA": {
+   "2017": {
+    "machos_lga": 1,
+    "femeas_lga_lp": 7,
+    "total": 8
+   },
+   "2018": {
+    "machos_lga": 1,
+    "femeas_lga_lp": 7,
+    "total": 8
+   },
+   "2019": {
+    "machos_lga": 2,
+    "femeas_lga_lp": 7,
+    "total": 9
+   },
+   "2020": {
+    "machos_lga": 4,
+    "femeas_lga_lp": 11,
+    "total": 15
+   },
+   "2021": {
+    "machos_lga": 4,
+    "femeas_lga_lp": 23,
+    "total": 27
+   },
+   "2022": {
+    "machos_lga": 3,
+    "femeas_lga_lp": 28,
+    "total": 31
+   },
+   "2023": {
+    "machos_lga": 4,
+    "femeas_lga_lp": 38,
+    "total": 42
+   }
+  }
+ }
+}

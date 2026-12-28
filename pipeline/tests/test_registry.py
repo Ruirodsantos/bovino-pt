@@ -16,8 +16,8 @@ def test_repository_registry_is_valid():
     assert vr.main(ROOT) == 0
 
 
-def test_fifteen_bovine_breeds_registered():
-    assert len(list((ROOT / "data/registry/breeds").glob("*.yaml"))) == 16
+def test_seventeen_bovine_breeds_registered():
+    assert len(list((ROOT / "data/registry/breeds").glob("*.yaml"))) == 17
 
 
 @pytest.fixture
