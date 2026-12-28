@@ -68,3 +68,8 @@ fields:
     source_id: S17
     verified_at: '2026-12-28'
     source_url: https://bo.agroportal.pt/?p=763577
+solar: Ilha Terceira, Açores (animais em sete ilhas)
+lat: 38.68
+lon: -27.2
+photo: terceira
+photo_kind: solar

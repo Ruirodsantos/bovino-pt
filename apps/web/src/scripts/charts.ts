@@ -206,6 +206,9 @@ document.querySelectorAll<HTMLElement>("[data-chart]").forEach((el) => io.observ
 type BreedPt = { slug: string; official_name: string; solar: string; solar_en?: string; solar_es?: string; solar_fr?: string; lat: number; lon: number; photo?: string; photo_kind?: string;
   herd?: { year: number; males: number; females: number; breeders: number }; catalogue_page?: number };
 
+// Posição das etiquetas onde os pontos se tocam (solares próximos), para não se sobreporem.
+const LABEL_POS: Record<string, string> = { "ramo-grande": "right", catrina: "bottom", "brava-dos-acores": "top", cachena: "top", minhota: "left", maronesa: "bottom", barrosa: "right" };
+
 async function breedsMap(el: HTMLElement) {
   const t = theme();
   const [geo, list] = await Promise.all([
@@ -245,7 +248,7 @@ async function breedsMap(el: HTMLElement) {
     type: "scatter", coordinateSystem: "geo", geoIndex: gi, z: 5,
     data: list.filter((b: BreedPt) => zone(b) === z).map((b: BreedPt) => ({ name: b.official_name, value: [b.lon, b.lat], b, symbolSize: size(b),
       itemStyle: { color: b.slug === current ? t.ink : t.accent },
-      label: { position: b.lon > -6.6 && b.lon < -6 ? "left" : "right" } })),
+      label: { position: LABEL_POS[b.slug] ?? (b.lon > -6.6 && b.lon < -6 ? "left" : "right") } })),
     itemStyle: { color: t.accent, borderColor: "#fff", borderWidth: 2, shadowBlur: 6, shadowColor: "rgba(0,0,0,.25)" },
     label: { show: !small(), formatter: (p: any) => p.name, position: "right", color: t.ink, fontWeight: 600, fontFamily: "Lexend Variable", fontSize: 12,
       textBorderColor: css("--paper"), textBorderWidth: 3 },
