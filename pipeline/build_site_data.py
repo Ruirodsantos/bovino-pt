@@ -153,13 +153,18 @@ def main() -> int:
     # ---- breeds for the map (only verified, sourced fields) ----
     import glob
     bl = []
-    en = yaml.safe_load((ROOT / "data/registry/breeds_en.yaml").read_text(encoding="utf-8")) if (ROOT / "data/registry/breeds_en.yaml").exists() else {}
+    def _lx(lg):
+        f = ROOT / f"data/registry/breeds_{lg}.yaml"
+        return yaml.safe_load(f.read_text(encoding="utf-8")) if f.exists() else {}
+    en, es, fr = _lx("en"), _lx("es"), _lx("fr")
     for f in sorted(glob.glob(str(ROOT / "data/registry/breeds/*.yaml"))):
         b = yaml.safe_load(open(f, encoding="utf-8"))
         if b.get("lat") is None:
             continue
         bl.append({**{k: b.get(k) for k in ("slug", "official_name", "solar", "lat", "lon", "herd", "photo", "photo_kind", "catalogue_page")},
-                   "solar_en": (en.get(b["slug"]) or {}).get("solar") or b.get("solar")})
+                   "solar_en": (en.get(b["slug"]) or {}).get("solar") or b.get("solar"),
+                   "solar_es": (es.get(b["slug"]) or {}).get("solar") or (en.get(b["slug"]) or {}).get("solar") or b.get("solar"),
+                   "solar_fr": (fr.get(b["slug"]) or {}).get("solar") or (en.get(b["slug"]) or {}).get("solar") or b.get("solar")})
     (OUT / "breeds.json").write_text(json.dumps(bl, ensure_ascii=False), encoding="utf-8")
 
     # Downloadable CSVs and revision history served from the site itself (no external hosting links).

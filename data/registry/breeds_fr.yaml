@@ -86,3 +86,13 @@ ramo-grande:
   fields:
     geographic_origin: Île de Terceira, Açores (Praia da Vitória)
     population: 679 femelles et 84 mâles de race pure, avec 581 éleveurs (livre généalogique des adultes, 2019)
+catrina:
+  solar: "Île de Terceira, Açores (zones de moyenne et haute altitude)"
+  fields:
+    geographic_origin: "Île de Terceira, Açores"
+    population: "Environ 39 femelles de race pure et 12 mâles enregistrés (fiche de la DGAV, sans année de référence)"
+brava-dos-acores:
+  solar: "Île de Terceira, Açores (animaux sur sept îles)"
+  fields:
+    geographic_origin: "Île de Terceira, Açores"
+    population: "54 éleveurs et 2 104 animaux dans tout l'archipel (Gouvernement des Açores, mars 2025)"

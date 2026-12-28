@@ -71,24 +71,26 @@ const D: Record<string, [string, string, string, string]> = {
 const UI = Object.fromEntries(Object.entries(D).map(([k, v]) => [k, T(v[0], v[1], v[2], v[3])]));
 const DISTRICTS = ["Aveiro", "Beja", "Braga", "Bragança", "Castelo Branco", "Coimbra", "Évora", "Faro", "Guarda", "Leiria", "Lisboa", "Portalegre", "Porto", "Santarém", "Setúbal", "Viana do Castelo", "Vila Real", "Viseu", "Açores", "Madeira"];
 const OTHERS = ["Charolesa", "Limousine", "Frísia", "Blonde d'Aquitaine", "Salers"];
-const cfg = { UI, DEMO, native, DISTRICTS, OTHERS, loc: T("pt-PT", "en-GB", "es-ES", "fr-FR"), pre: href(lang), pref: new URLSearchParams("").toString() };
+const cfgDemo = { UI, DEMO, native, DISTRICTS, OTHERS, loc: T("pt-PT", "en-GB", "es-ES", "fr-FR"), pre: href(lang), pref: "" };
+// Produção: nenhuma cadeia, código, dados ou formulário do protótipo chega ao cliente.
+const cfg = DEMO ? cfgDemo : { UI: { soonTitle: UI.soonTitle, soonBody: UI.soonBody, guide: UI.guide, close: UI.close }, pre: href(lang) };
 ---
 <Base lang={lang} title={T("Mercado", "Market", "Mercado", "Marché")} description={UI.intro}>
   <article class="block" style="border-top:0;padding-top:clamp(90px,10vw,130px)"><div class="wrap">
     <span class="eyebrow">{T("Mercado", "Market", "Mercado", "Marché")} · {T("em preparação", "in preparation", "en preparación", "en préparation")}</span>
     <h1>{T("Anúncios de bovinos", "Cattle listings", "Anuncios de bovinos", "Annonces de bovins")}</h1>
     <p class="lede" style="max-width:68ch">{UI.intro}</p>
-    <div id="mk-demo" hidden style="background:#fff3cd;color:#5c4400;border:1px solid #e0c46c;border-radius:10px;padding:.7em 1em;margin:1em 0;font-weight:600"></div>
+    {DEMO && <div id="mk-demo" hidden style="background:#fff3cd;color:#5c4400;border:1px solid #e0c46c;border-radius:10px;padding:.7em 1em;margin:1em 0;font-weight:600"></div>}
     <div id="mk-bar" style="display:flex;gap:.8em;flex-wrap:wrap;align-items:center;margin:1.2em 0">
       <button class="btn" id="mk-publish" type="button">{UI.publish}</button>
       <a href={`${href(lang)}criadores/`}>{UI.guide} →</a>
       <a href={`${href(lang)}mercado-em-portugal/`}>{({pt:"Como ler os preços dos bovinos →",en:"How to read cattle prices →",es:"Cómo leer los precios de los bovinos →",fr:"Comment lire les prix des bovins →"} as Record<string,string>)[lang]}</a>
       {DEMO && <button type="button" id="mk-reset" class="chip-btn">{UI.resetDemo}</button>}
     </div>
-    <div id="mk-filters" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.7em;margin:1em 0"></div>
-    <p id="mk-count" style="color:var(--muted);margin:.4em 0"></p>
-    <div id="mk-list" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1em"></div>
-    <div id="mk-empty" hidden style="padding:2.2em 1.2em;border:1px dashed rgba(41,61,48,.35);border-radius:14px;text-align:center;margin:1em 0"><h2 style="margin:.1em 0 .4em">{UI.emptyTitle}</h2><p style="max-width:60ch;margin:0 auto">{UI.emptyBody}</p></div>
+    {DEMO && <div id="mk-filters" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.7em;margin:1em 0"></div>}
+    {DEMO && <p id="mk-count" style="color:var(--muted);margin:.4em 0"></p>}
+    {DEMO && <div id="mk-list" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1em"></div>}
+    <div id="mk-empty" hidden={DEMO} style="padding:2.2em 1.2em;border:1px dashed rgba(41,61,48,.35);border-radius:14px;text-align:center;margin:1em 0"><h2 style="margin:.1em 0 .4em">{UI.emptyTitle}</h2><p style="max-width:60ch;margin:0 auto">{UI.emptyBody}</p></div>
     <p class="srcs" style="margin-top:2em;max-width:72ch">{UI.safety}</p>
     <dialog id="mk-dlg" style="max-width:min(640px,94vw);width:100%;border:0;border-radius:16px;padding:1.4em;box-shadow:0 20px 60px rgba(0,0,0,.3)"><div id="mk-dlg-body"></div></dialog>
   </div></article>
@@ -111,7 +113,7 @@ const cfg = { UI, DEMO, native, DISTRICTS, OTHERS, loc: T("pt-PT", "en-GB", "es-
   #mk-dlg::backdrop{background:rgba(10,30,22,.55)}
   @media(max-width:560px){#mk-dlg .row{grid-template-columns:1fr}}
 </style>
-<script define:vars={{ cfg }}>
+{DEMO ? <script define:vars={{ cfg }}>
 (function () {
   var UI = cfg.UI, DEMO = cfg.DEMO, KEY = "bpt-demo-mercado-v1";
   var $ = function (id) { return document.getElementById(id); };
@@ -252,4 +254,16 @@ const cfg = { UI, DEMO, native, DISTRICTS, OTHERS, loc: T("pt-PT", "en-GB", "es-
   dlg.addEventListener("click", function (ev) { if (ev.target === dlg) hide(); });
   renderFilters(); renderList();
 })();
-</script>
+</script> : <script define:vars={{ cfg }}>
+(function () {
+  var UI = cfg.UI, dlg = document.getElementById("mk-dlg"), body = document.getElementById("mk-dlg-body");
+  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]; }); };
+  function hide() { try { dlg.close(); } catch (e) { dlg.removeAttribute("open"); } }
+  document.getElementById("mk-publish").addEventListener("click", function () {
+    body.innerHTML = "<h2 style=\"margin-top:0\">" + esc(UI.soonTitle) + "</h2><p>" + esc(UI.soonBody) + "</p><p><a href=\"" + cfg.pre + "criadores/\">" + esc(UI.guide) + " →</a></p><button class=\"chip-btn\" id=\"s-x\" type=\"button\">" + esc(UI.close) + "</button>";
+    try { dlg.showModal(); } catch (e) { dlg.setAttribute("open", ""); }
+    document.getElementById("s-x").addEventListener("click", hide);
+  });
+  dlg.addEventListener("click", function (ev) { if (ev.target === dlg) hide(); });
+})();
+</script>}

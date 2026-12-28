@@ -62,7 +62,7 @@ const more = [
       <h2>{T("Queres saber mais?", "Want to know more?", "¿Quieres saber más?", "Envie d'en savoir plus ?")}</h2>
       {more.map((m) => <details><summary>{m.q}</summary>{m.a.map((p) => <p>{p}</p>)}</details>)}
     </section>
-    <p class="fb-note"><span class="chip wait">{T("Texto original · em revisão", "Original text · under review", "Texto original · en revisión", "Texte original · en cours de révision")}</span></p>
+    <p class="fb-note"><span class="chip wait">{T("Texto original · sem revisão especializada", "Original text · no specialist review yet", "Texto original · sin revisión especializada", "Texte original · pas encore de relecture spécialisée")}</span></p>
   </article>
 </Base>
 <style is:global>

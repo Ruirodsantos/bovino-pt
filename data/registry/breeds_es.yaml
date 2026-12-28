@@ -86,3 +86,13 @@ ramo-grande:
   fields:
     geographic_origin: Isla Terceira, Azores (Praia da Vitória)
     population: 679 hembras y 84 machos de raza pura, con 581 criadores (libro genealógico de adultos, 2019)
+catrina:
+  solar: "Isla Terceira, Azores (zonas de media y alta altitud)"
+  fields:
+    geographic_origin: "Isla Terceira, Azores"
+    population: "Unas 39 hembras de raza pura y 12 machos registrados (ficha de la DGAV, sin año de referencia)"
+brava-dos-acores:
+  solar: "Isla Terceira, Azores (animales en siete islas)"
+  fields:
+    geographic_origin: "Isla Terceira, Azores"
+    population: "54 criadores y 2104 animales en todo el archipiélago (Gobierno de las Azores, marzo de 2025)"

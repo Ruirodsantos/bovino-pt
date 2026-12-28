@@ -11,7 +11,7 @@ const { Content } = await render(d);
 <Base lang={lang} title={d.data.title} description={d.data.summary}>
   <article class="block" style="border-top:0"><div class="wrap narrow">
     <a href={href(lang, "descobertas/")}>← {T("Descobertas", "Discoveries", "Descubrimientos", "Découvertes")}</a>
-    <p class="meta"><span class="mono">{fmtDate(d.data.date.toISOString().slice(0, 10), lang)}</span> <span class:list={["chip", d.data.status === "verificado" ? "ok" : "wait"]}>{d.data.status === "verificado" ? T("Verificado", "Verified", "Verificado", "Vérifié") : T("Em revisão", "Under review", "En revisión", "En cours de révision")}</span></p>
+    <p class="meta"><span class="mono">{fmtDate(d.data.date.toISOString().slice(0, 10), lang)}</span> <span class:list={["chip", d.data.status === "verificado" ? "ok" : "wait"]}>{d.data.status === "verificado" ? T("Verificado", "Verified", "Verificado", "Vérifié") : T("Sem revisão especializada", "No specialist review yet", "Sin revisión especializada", "Pas encore de relecture spécialisée")}</span></p>
     <h1>{d.data.title}</h1>
     <p class="lede">{d.data.summary}</p>
     <div class="prose"><Content /></div>

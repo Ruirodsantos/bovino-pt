@@ -86,3 +86,13 @@ ramo-grande:
   fields:
     geographic_origin: Terceira Island, Azores (Praia da Vitória)
     population: 679 females and 84 males in pure line, with 581 breeders (adult herd book, 2019)
+catrina:
+  solar: "Terceira Island, Azores (mid and high altitude areas)"
+  fields:
+    geographic_origin: "Terceira Island, Azores"
+    population: "About 39 purebred females and 12 registered males (DGAV sheet, no reference year)"
+brava-dos-acores:
+  solar: "Terceira Island, Azores (animals on seven islands)"
+  fields:
+    geographic_origin: "Terceira Island, Azores"
+    population: "54 breeders and 2,104 animals across the archipelago (Government of the Azores, March 2025)"
