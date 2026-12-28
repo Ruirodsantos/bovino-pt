@@ -12,26 +12,32 @@ sections:
   blocks:
   - title: L’histoire
     paras:
-    - L’origine de la Barrosã est très débattue. L’une des hypothèses citées par le catalogue la relie à des bovins d’Afrique du Nord, aux cornes grandes et épaisses, qui seraient arrivés dans la péninsule Ibérique à l’époque de la présence maure. Elle aurait ensuite été repoussée par d’autres groupes de bovins vers les hautes terres du Barroso, où elle est restée. Quelle que soit son origine, c’est une race à la morphologie très particulière, difficile à rattacher aux autres races ibériques.
+    - L’origine de la Barrosã est très débattue. L’une des hypothèses citées par le catalogue la relie à des bovins d’Afrique du Nord, aux cornes grandes et épaisses, qui seraient arrivés dans la péninsule
+      Ibérique à l’époque de la présence maure. Elle aurait ensuite été repoussée par d’autres groupes de bovins vers les hautes terres du Barroso, où elle est restée. Quelle que soit son origine, c’est
+      une race à la morphologie très particulière, difficile à rattacher aux autres races ibériques.
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 18
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Aujourd’hui
     paras:
-    - Le catalogue indique que la Barrosã est de plus en plus exploitée pour la viande, et mentionne l’appellation d’origine protégée « Carne Barrosã ». L’enregistrement exact de cette appellation sera confirmé dans la base européenne eAmbrosia avant d’être présenté comme une donnée vérifiée.
+    - Le catalogue indique que la Barrosã est de plus en plus exploitée pour la viande, et mentionne l’appellation d’origine protégée « Carne Barrosã ». L’enregistrement exact de cette appellation sera
+      confirmé dans la base européenne eAmbrosia avant d’être présenté comme une donnée vérifiée.
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 18
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: État du texte
     paras:
-    - Texte original du projet, réécrit à partir du Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 18. Aucun paragraphe n’est une copie du catalogue. Les faits ont été vérifiés avec le catalogue ; la relecture indépendante (ChatGPT/spécialiste) est en attente. Tous les chiffres et statuts de conservation sont ceux du catalogue de 2019, et non des effectifs actuels ; des données officielles plus récentes restent à rechercher.
+    - Texte original du projet, réécrit à partir du Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 18. Aucun paragraphe n’est une copie du catalogue. Les faits ont été vérifiés
+      avec le catalogue ; la relecture indépendante (ChatGPT/spécialiste) est en attente. Tous les chiffres et statuts de conservation sont ceux du catalogue de 2019, et non des effectifs actuels ; des
+      données officielles plus récentes restent à rechercher.
 - id: caracteristicas
   title: Caractéristiques
   summary: Comment reconnaître l’animal.
   blocks:
   - title: Comment la reconnaître
     paras:
-    - Ce sont les cornes, épaisses et longues, en lyre haute, que l’on voit d’abord. Le poil est brun clair, entre le paille et le cerise, et la peau est épaisse mais souple, avec des plis sur le cou. Le fanon est très développé. C’est une race docile, au fort instinct maternel.
+    - Ce sont les cornes, épaisses et longues, en lyre haute, que l’on voit d’abord. Le poil est brun clair, entre le paille et le cerise, et la peau est épaisse mais souple, avec des plis sur le cou. Le
+      fanon est très développé. C’est une race docile, au fort instinct maternel.
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 18
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -51,13 +57,24 @@ sections:
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 18
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Autres séries officielles
+    paras:
+    - 'Femelles de plus de 2 ans (continent) : 9 283 en 2015 et 8 648 en 2024.'
+    - 'Animaux inscrits dans les livres de la race : 7 112 en 2017 et 8 247 en 2023.'
+    - Univers et sources différents — non comparables entre eux, ni avec l'effectif du recensement de 2019 ci-dessus.
+    sources:
+    - label: Présentation DGAV, 10/03/2026 (diapositive 17 ; données IFAP/Ruralbit)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Évolution des races autochtones 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Élevage
   summary: Comment et où elle est élevée.
   blocks:
   - title: Comment elle est élevée
     paras:
-    - 'Elle est élevée en système extensif, en montagne et à mi-pente, en tirant parti de ressources comme la carqueja et l’ajonc. Le catalogue souligne son rôle pour le paysage rural : elle travaillait de petites parcelles et des terrasses, et fournissait du fumier pour les sols pauvres.'
+    - 'Elle est élevée en système extensif, en montagne et à mi-pente, en tirant parti de ressources comme la carqueja et l’ajonc. Le catalogue souligne son rôle pour le paysage rural : elle travaillait
+      de petites parcelles et des terrasses, et fournissait du fumier pour les sols pauvres.'
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 18
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -67,21 +84,38 @@ sections:
   blocks:
   - title: La viande
     paras:
-    - La description de la viande de cette race (couleur, gras, maturation, morceaux) n’a pas encore été confirmée par une source. Nous ne la publions pas tant qu’il n’y a pas de référence.
-    status: en cours d'investigation
+    - La Carne Barrosã AOP provient de bovins de race Barrosã élevés dans de petites exploitations familiales, avec pâturages naturels et fourrages. Sur le plateau du Barroso, l'alimentation repose surtout
+      sur du foin régional ; dans le Minho, sur des fourrages verts, de la paille de maïs et du ray-grass. La DGADR indique les catégories vitela (5 à 9 mois ; 70 à 130 kg), novilho (9 à 36 mois ; minimum
+      130 kg) et vaca (animaux abattus à 3–4 ans ; minimum 130 kg).
+    sources:
+    - label: DGADR — Carne Barrosã DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/226-carne-barrosa-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_carne_barrosa_analise_1.pdf
 - id: certificacao
   title: Certification
   summary: Certification et reconnaissances.
   blocks:
-  - title: Certification
+  - title: Viande AOP
     paras:
-    - 'Statut d’AOP/IGP et autres reconnaissances de cette race : à confirmer dans la liste officielle de la DGADR et dans eAmbrosia.'
-    status: en cours d'investigation
+    - 'Carne Barrosã AOP (eAmbrosia EUGI00000013076). Communes : Amares, Braga, Cabeceiras de Basto, Celorico de Basto, Fafe, Guimarães, Póvoa de Lanhoso, Terras de Bouro, Vieira do Minho et Vila Verde
+      (Braga) ; Felgueiras et Paços de Ferreira (Porto) ; Arcos de Valdevez, Melgaço, Monção, Ponte da Barca, Ponte de Lima, Paredes de Coura et Valença (Viana do Castelo) ; Boticas et Montalegre (Vila
+      Real). Organisme certificateur : CERTIS — Controlo e Certificação, Lda. À ne pas confondre avec l''IGP «Carne de Bovino Cruzado dos Lameiros do Barroso», qui concerne des animaux croisés.'
+    - 'L''AOP certifie la viande conforme au cahier des charges, pas la race elle-même : des animaux de la race hors de ce cahier, ou de la viande non certifiée, ne sont pas AOP.'
+    sources:
+    - label: DGADR — Carne Barrosã DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/226-carne-barrosa-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_carne_barrosa_analise_1.pdf
 - id: onde
-  title: Où en trouver
-  summary: Où en trouver.
+  title: Où la trouver
+  summary: Où la trouver.
   blocks:
-  - title: Où en trouver
+  - title: Groupement de producteurs
     paras:
-    - 'Points de vente, producteurs et association d’éleveurs : à rechercher. Nous n’indiquons ni points de vente ni prix que nous n’aurions pas vérifiés.'
-    status: en cours d'investigation
+    - Le groupement de producteurs de l'AOP est CAPOLIB — Cooperativa Agrícola de Boticas, CRL. La fiche de la DGADR ne publie pas de coordonnées.
+    sources:
+    - label: DGADR — Carne Barrosã DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/226-carne-barrosa-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_carne_barrosa_analise_1.pdf

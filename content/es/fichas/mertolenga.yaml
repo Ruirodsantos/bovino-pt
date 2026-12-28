@@ -12,20 +12,26 @@ sections:
   blocks:
   - title: La historia
     paras:
-    - 'La Mertolenga nace en el Baixo Alentejo, en las tierras de Mértola, Alcoutim y Martim Longo. Era conocida como el «buey de cabestro»: el manso que acompañaba al ganado de lidia en el Ribatejo. Hacia 1900, con la apertura de la frontera al ganado de los dos países ibéricos, llegaron de España bovinos manchados, con fama de rústicos. En las primeras décadas del siglo XX, las zonas arroceras del Tejo, del Sado y del Sorraia necesitaban un animal enérgico, que las otras razas no satisfacían, y surgió el tipo rojo bragado, ligado a Coruche. La mezcla de varias líneas, con un tipo rosillo («mil-flores»), consolidó la raza, y la Herdade da Abóboda sirvió de lugar de estandarización.'
+    - 'La Mertolenga nace en el Baixo Alentejo, en las tierras de Mértola, Alcoutim y Martim Longo. Era conocida como el «buey de cabestro»: el manso que acompañaba al ganado de lidia en el Ribatejo. Hacia
+      1900, con la apertura de la frontera al ganado de los dos países ibéricos, llegaron de España bovinos manchados, con fama de rústicos. En las primeras décadas del siglo XX, las zonas arroceras del
+      Tejo, del Sado y del Sorraia necesitaban un animal enérgico, que las otras razas no satisfacían, y surgió el tipo rojo bragado, ligado a Coruche. La mezcla de varias líneas, con un tipo rosillo («mil-flores»),
+      consolidó la raza, y la Herdade da Abóboda sirvió de lugar de estandarización.'
     sources:
     - label: Catálogo Oficial de Razas Autóctonas Portuguesas (DGAV/CAP, 2019), p. 46
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Estado del texto
     paras:
-    - Texto original del proyecto, reescrito a partir del Catálogo Oficial de Razas Autóctonas Portuguesas (DGAV/CAP, 2019), p. 46. Ningún párrafo es copia del catálogo. Los hechos se contrastaron con el catálogo; la revisión independiente (ChatGPT/especialista) está pendiente. Todas las cifras y estados de conservación son los del catálogo de 2019, no efectivos actuales; datos oficiales más recientes por buscar.
+    - Texto original del proyecto, reescrito a partir del Catálogo Oficial de Razas Autóctonas Portuguesas (DGAV/CAP, 2019), p. 46. Ningún párrafo es copia del catálogo. Los hechos se contrastaron con el
+      catálogo; la revisión independiente (ChatGPT/especialista) está pendiente. Todas las cifras y estados de conservación son los del catálogo de 2019, no efectivos actuales; datos oficiales más recientes
+      por buscar.
 - id: caracteristicas
   title: Características
   summary: Cómo se reconoce al animal.
   blocks:
   - title: Cómo se reconoce
     paras:
-    - El pelaje puede ser rojo, rosillo, rojo manchado o manchado de rojo. Los cuernos son finos, blancos, de punta oscura, en gancho o en lira baja. Es un animal de tamaño medio y esqueleto fino, de temperamento nervioso.
+    - El pelaje puede ser rojo, rosillo, rojo manchado o manchado de rojo. Los cuernos son finos, blancos, de punta oscura, en gancho o en lira baja. Es un animal de tamaño medio y esqueleto fino, de temperamento
+      nervioso.
     sources:
     - label: Catálogo Oficial de Razas Autóctonas Portuguesas (DGAV/CAP, 2019), p. 46
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -45,6 +51,16 @@ sections:
     sources:
     - label: Catálogo Oficial de Razas Autóctonas Portuguesas (DGAV/CAP, 2019), p. 46
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Otras series oficiales
+    paras:
+    - 'Hembras de más de 2 años (continente): 30.844 en 2015 y 18.260 en 2024.'
+    - 'Animales registrados en los libros de la raza: 20.417 en 2017 y 13.403 en 2023.'
+    - Universos y fuentes distintos — no son comparables entre sí, ni con el efectivo del censo de 2019 anterior.
+    sources:
+    - label: Presentación DGAV, 10/03/2026 (diapositiva 17; datos IFAP/Ruralbit)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Evolución de las razas autóctonas 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Cría
   summary: Cómo y dónde se cría.

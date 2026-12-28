@@ -12,7 +12,9 @@ sections:
   blocks:
   - title: A história
     paras:
-    - 'A Brava de Lide é diferente de todas as outras raças autóctones: foi selecionada não pelo corpo, mas pelo carácter. O catálogo associa a sua origem ao uro, o bovino selvagem que sobreviveu na Europa até ao século XVII; trata-se de uma tese de origem, não de uma filiação direta demonstrada neste texto. Em Portugal, os animais mais agressivos que apareciam entre os bovinos locais acabaram por dar origem a uma linha própria, cultivada pela bravura, e a lide tornou-se a razão de ser da raça.'
+    - 'A Brava de Lide é diferente de todas as outras raças autóctones: foi selecionada não pelo corpo, mas pelo carácter. O catálogo associa a sua origem ao uro, o bovino selvagem que sobreviveu na Europa
+      até ao século XVII; trata-se de uma tese de origem, não de uma filiação direta demonstrada neste texto. Em Portugal, os animais mais agressivos que apareciam entre os bovinos locais acabaram por dar
+      origem a uma linha própria, cultivada pela bravura, e a lide tornou-se a razão de ser da raça.'
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 22
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -24,14 +26,16 @@ sections:
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Estado do texto
     paras:
-    - Texto original do projeto, reescrito a partir do Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 22. Nenhum parágrafo é cópia do catálogo. Os factos foram conferidos com o catálogo; a revisão independente (ChatGPT/especialista) está pendente. Todos os números e estados de conservação são os do catálogo de 2019, não efetivos atuais; dados oficiais mais recentes por procurar.
+    - Texto original do projeto, reescrito a partir do Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 22. Nenhum parágrafo é cópia do catálogo. Os factos foram conferidos com o catálogo;
+      a revisão independente (ChatGPT/especialista) está pendente. Todos os números e estados de conservação são os do catálogo de 2019, não efetivos atuais; dados oficiais mais recentes por procurar.
 - id: caracteristicas
   title: Características
   summary: Como se reconhece o animal.
   blocks:
   - title: Como se reconhece
     paras:
-    - Tem esqueleto fino, pele fina, tronco bem musculado, pouca barbela e cornos finos, em forma de gancho. As pelagens são muito variadas e fazem parte do vocabulário da criação. Os pesos médios indicados no catálogo são de cerca de 500 kg nos machos e 280 kg nas fêmeas.
+    - Tem esqueleto fino, pele fina, tronco bem musculado, pouca barbela e cornos finos, em forma de gancho. As pelagens são muito variadas e fazem parte do vocabulário da criação. Os pesos médios indicados
+      no catálogo são de cerca de 500 kg nos machos e 280 kg nas fêmeas.
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 22
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -51,6 +55,16 @@ sections:
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 22
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Outras séries oficiais
+    paras:
+    - 'Fêmeas com mais de 2 anos (continente): 12 891 em 2015 e 10 533 em 2024.'
+    - 'Animais registados nos livros da raça: 6 205 em 2017 e 6 382 em 2023.'
+    - Universos e fontes diferentes — não são comparáveis entre si, nem com o efetivo do censo de 2019 acima.
+    sources:
+    - label: Apresentação DGAV, 10/03/2026 (slide 17; dados IFAP/Ruralbit)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Evolução das raças autóctones 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Criação
   summary: Como e onde se cria.

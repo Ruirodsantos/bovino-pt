@@ -12,20 +12,26 @@ sections:
   blocks:
   - title: L’histoire
     paras:
-    - 'La Mertolenga naît du Baixo Alentejo, dans les terres de Mértola, d’Alcoutim et de Martim Longo. On l’appelait le « bœuf de licol » (« boi de cabresto ») : le placide qui accompagnait le bétail de combat au Ribatejo. Vers 1900, avec l’ouverture de la frontière au bétail des deux pays ibériques, des bovins tachetés d’Espagne arrivèrent, réputés rustiques. Dans les premières décennies du XXe siècle, les zones rizicoles du Tejo, du Sado et du Sorraia avaient besoin d’un animal énergique, que les autres races ne satisfaisaient pas, et le type rouge bragado, lié à Coruche, apparut. Le mélange de plusieurs lignées, avec un type rouan (« mil-flores »), consolida la race, et la Herdade da Abóboda servit de lieu de standardisation.'
+    - 'La Mertolenga naît du Baixo Alentejo, dans les terres de Mértola, d’Alcoutim et de Martim Longo. On l’appelait le « bœuf de licol » (« boi de cabresto ») : le placide qui accompagnait le bétail de
+      combat au Ribatejo. Vers 1900, avec l’ouverture de la frontière au bétail des deux pays ibériques, des bovins tachetés d’Espagne arrivèrent, réputés rustiques. Dans les premières décennies du XXe
+      siècle, les zones rizicoles du Tejo, du Sado et du Sorraia avaient besoin d’un animal énergique, que les autres races ne satisfaisaient pas, et le type rouge bragado, lié à Coruche, apparut. Le mélange
+      de plusieurs lignées, avec un type rouan (« mil-flores »), consolida la race, et la Herdade da Abóboda servit de lieu de standardisation.'
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 46
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: État du texte
     paras:
-    - Texte original du projet, réécrit à partir du Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 46. Aucun paragraphe n’est une copie du catalogue. Les faits ont été confrontés au catalogue ; la relecture indépendante (ChatGPT/spécialiste) est en attente. Tous les chiffres et statuts de conservation sont ceux du catalogue de 2019, et non des effectifs actuels ; des données officielles plus récentes restent à trouver.
+    - Texte original du projet, réécrit à partir du Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 46. Aucun paragraphe n’est une copie du catalogue. Les faits ont été confrontés
+      au catalogue ; la relecture indépendante (ChatGPT/spécialiste) est en attente. Tous les chiffres et statuts de conservation sont ceux du catalogue de 2019, et non des effectifs actuels ; des données
+      officielles plus récentes restent à trouver.
 - id: caracteristicas
   title: Caractéristiques
   summary: Comment reconnaître l’animal.
   blocks:
   - title: Comment la reconnaître
     paras:
-    - La robe peut être rouge, rouan, rouge tacheté ou tacheté de rouge. Les cornes sont fines, blanches, à pointe sombre, en crochet ou en lyre basse. C’est un animal de taille moyenne, à l’ossature fine, de tempérament nerveux.
+    - La robe peut être rouge, rouan, rouge tacheté ou tacheté de rouge. Les cornes sont fines, blanches, à pointe sombre, en crochet ou en lyre basse. C’est un animal de taille moyenne, à l’ossature fine,
+      de tempérament nerveux.
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 46
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -45,6 +51,16 @@ sections:
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 46
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Autres séries officielles
+    paras:
+    - 'Femelles de plus de 2 ans (continent) : 30 844 en 2015 et 18 260 en 2024.'
+    - 'Animaux inscrits dans les livres de la race : 20 417 en 2017 et 13 403 en 2023.'
+    - Univers et sources différents — non comparables entre eux, ni avec l'effectif du recensement de 2019 ci-dessus.
+    sources:
+    - label: Présentation DGAV, 10/03/2026 (diapositive 17 ; données IFAP/Ruralbit)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Évolution des races autochtones 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Élevage
   summary: Comment et où on l’élève.

@@ -12,13 +12,16 @@ sections:
   blocks:
   - title: A história
     paras:
-    - Durante muito tempo chamou-se Minhota ou Galega. No início do registo zootécnico adotou-se o nome Galega, que durou até 2002 e ainda é comum entre os criadores. Para a distinguir da Rubia Gallega, a espanhola, o nome oficial passou a Minhota. O livro genealógico arrancou em 1997, e a partir de 2001 passou a produzir-se sémen de touros minhotos; em 2002 foi reconhecido o perigo de extinção e abriu-se a candidatura dos criadores às medidas agroambientais.
+    - Durante muito tempo chamou-se Minhota ou Galega. No início do registo zootécnico adotou-se o nome Galega, que durou até 2002 e ainda é comum entre os criadores. Para a distinguir da Rubia Gallega,
+      a espanhola, o nome oficial passou a Minhota. O livro genealógico arrancou em 1997, e a partir de 2001 passou a produzir-se sémen de touros minhotos; em 2002 foi reconhecido o perigo de extinção e
+      abriu-se a candidatura dos criadores às medidas agroambientais.
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 50
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Estado do texto
     paras:
-    - Texto original do projeto, reescrito a partir do Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 50. Nenhum parágrafo é cópia do catálogo. Os factos foram conferidos com o catálogo; a revisão independente (ChatGPT/especialista) está pendente. Todos os números e estados de conservação são os do catálogo de 2019, não efetivos atuais; dados oficiais mais recentes por procurar.
+    - Texto original do projeto, reescrito a partir do Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 50. Nenhum parágrafo é cópia do catálogo. Os factos foram conferidos com o catálogo;
+      a revisão independente (ChatGPT/especialista) está pendente. Todos os números e estados de conservação são os do catálogo de 2019, não efetivos atuais; dados oficiais mais recentes por procurar.
 - id: caracteristicas
   title: Características
   summary: Como se reconhece o animal.
@@ -45,13 +48,26 @@ sections:
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 50
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Outras séries oficiais
+    paras:
+    - 'Fêmeas com mais de 2 anos (continente): 9 323 em 2015 e 7 067 em 2024.'
+    - 'Animais registados nos livros da raça: 5 022 em 2017 e 6 460 em 2023.'
+    - Universos e fontes diferentes — não são comparáveis entre si, nem com o efetivo do censo de 2019 acima.
+    sources:
+    - label: Apresentação DGAV, 10/03/2026 (slide 17; dados IFAP/Ruralbit)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Evolução das raças autóctones 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: carne
   title: Carne
   summary: A carne desta raça.
   blocks:
   - title: A carne
     paras:
-    - 'O catálogo é aqui mais concreto do que para outras raças. O principal produto é a vitela, vendida em média aos 6,2 ± 1,15 meses; 52,5 % dos abates de animais Minhotos dão carcaças de categoria V (animais com menos de 8 meses), com peso médio de carcaça de 149,6 ± 31,41 kg. A produção de machos castrados, com grande tradição em algumas regiões, tem tendência a recuperar: os animais são castrados entre os 6 e os 8 meses, atingem grande desenvolvimento e abatem-se normalmente depois dos três anos. A carcaça tem excelente conformação e a carne é de elevada tenrura. O catálogo aponta a exportação para Espanha, que absorve grande parte da produção, como um dos motivos para a recuperação dos castrados. Estes valores são do catálogo (2019 ou anterior).'
+    - 'O catálogo é aqui mais concreto do que para outras raças. O principal produto é a vitela, vendida em média aos 6,2 ± 1,15 meses; 52,5 % dos abates de animais Minhotos dão carcaças de categoria V
+      (animais com menos de 8 meses), com peso médio de carcaça de 149,6 ± 31,41 kg. A produção de machos castrados, com grande tradição em algumas regiões, tem tendência a recuperar: os animais são castrados
+      entre os 6 e os 8 meses, atingem grande desenvolvimento e abatem-se normalmente depois dos três anos. A carcaça tem excelente conformação e a carne é de elevada tenrura. O catálogo aponta a exportação
+      para Espanha, que absorve grande parte da produção, como um dos motivos para a recuperação dos castrados. Estes valores são do catálogo (2019 ou anterior).'
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 50
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf

@@ -1,0 +1,254 @@
+---
+import Base from "../layouts/Base.astro";
+import { breeds } from "../lib/data";
+import { href, tr, type Lang } from "../i18n";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const T = tr(lang);
+// O protótipo com dados fictícios só existe em builds de teste (PUBLIC_MERCADO_DEMO=1). Em produção: estado vazio honesto.
+const DEMO = import.meta.env.PUBLIC_MERCADO_DEMO === "1";
+const native = breeds().map((b) => ({ slug: b.slug, name: b.official_name })).sort((a, b) => a.name.localeCompare(b.name, "pt"));
+const D: Record<string, [string, string, string, string]> = {
+  all: ["Todos", "All", "Todos", "Tous"],
+  breedGroup: ["Tipo de raça", "Breed type", "Tipo de raza", "Type de race"],
+  g_native: ["Raça autóctone", "Native breed", "Raza autóctona", "Race autochtone"],
+  g_other: ["Outra raça", "Other breed", "Otra raza", "Autre race"],
+  g_cross: ["Cruzado / sem identificação confirmada", "Crossbred / no confirmed identification", "Cruzado / sin identificación confirmada", "Croisé / sans identification confirmée"],
+  breed: ["Raça (declarada)", "Breed (declared)", "Raza (declarada)", "Race (déclarée)"],
+  district: ["Distrito / região", "District / region", "Distrito / región", "District / région"],
+  category: ["Categoria", "Category", "Categoría", "Catégorie"],
+  c_vaca: ["Vaca", "Cow", "Vaca", "Vache"], c_novilha: ["Novilha", "Heifer", "Novilla", "Génisse"], c_touro: ["Touro", "Bull", "Toro", "Taureau"],
+  c_vitelo: ["Vitelo", "Calf", "Ternero", "Veau"], c_boi: ["Boi", "Ox / steer", "Buey", "Bœuf"], c_lote: ["Lote", "Lot", "Lote", "Lot"],
+  ageMin: ["Idade mín. (meses)", "Min. age (months)", "Edad mín. (meses)", "Âge min. (mois)"], ageMax: ["Idade máx. (meses)", "Max. age (months)", "Edad máx. (meses)", "Âge max. (mois)"],
+  priceMax: ["Preço pedido máx. (€)", "Max. asking price (€)", "Precio solicitado máx. (€)", "Prix demandé max. (€)"],
+  pedigree: ["Registo genealógico declarado", "Declared pedigree registration", "Registro genealógico declarado", "Inscription généalogique déclarée"],
+  p_yes: ["Sim", "Yes", "Sí", "Oui"], p_no: ["Não", "No", "No", "Non"], p_na: ["Não indicado", "Not stated", "No indicado", "Non indiqué"],
+  sort: ["Ordenar por", "Sort by", "Ordenar por", "Trier par"],
+  s_new: ["Mais recentes", "Newest", "Más recientes", "Plus récentes"], s_pa: ["Preço pedido ↑", "Asking price ↑", "Precio solicitado ↑", "Prix demandé ↑"], s_pd: ["Preço pedido ↓", "Asking price ↓", "Precio solicitado ↓", "Prix demandé ↓"], s_age: ["Idade ↑", "Age ↑", "Edad ↑", "Âge ↑"],
+  reset: ["Limpar filtros", "Clear filters", "Limpiar filtros", "Effacer les filtres"],
+  results: ["anúncios", "listings", "anuncios", "annonces"],
+  publish: ["Publicar anúncio", "Post a listing", "Publicar anuncio", "Publier une annonce"],
+  askPrice: ["preço pedido", "asking price", "precio solicitado", "prix demandé"],
+  perHead: ["por cabeça", "per head", "por cabeza", "par tête"], perLot: ["por lote", "per lot", "por lote", "par lot"], onRequest: ["Sob consulta", "On request", "A consultar", "Sur demande"],
+  months: ["meses", "months", "meses", "mois"], heads: ["cabeças", "head", "cabezas", "têtes"],
+  published: ["Publicado em", "Published on", "Publicado el", "Publié le"], expires: ["Expira em", "Expires on", "Caduca el", "Expire le"],
+  declared: ["Raça declarada pelo vendedor — não verificada pelo Bovino Português nem consultada no SNIRA.", "Breed declared by the seller — not verified by Bovino Português nor checked in SNIRA.", "Raza declarada por el vendedor — no verificada por Bovino Português ni consultada en el SNIRA.", "Race déclarée par le vendeur — non vérifiée par Bovino Português ni consultée dans le SNIRA."],
+  sold: ["Vendido", "Sold", "Vendido", "Vendu"],
+  close: ["Fechar", "Close", "Cerrar", "Fermer"],
+  report: ["Denunciar anúncio", "Report listing", "Denunciar anuncio", "Signaler l'annonce"],
+  reported: ["Denúncia registada (demonstração: não foi enviada a ninguém).", "Report recorded (demo: not sent to anyone).", "Denuncia registrada (demostración: no se ha enviado a nadie).", "Signalement enregistré (démo : envoyé à personne)."],
+  contact: ["Contacto escolhido pelo vendedor", "Contact chosen by the seller", "Contacto elegido por el vendedor", "Contact choisi par le vendeur"],
+  safety: ["O Bovino Português não intermedeia vendas, não recebe pagamentos e não garante o estado sanitário nem a identificação dos animais. Antes de qualquer negócio, confirme identificação, SNIRA e guia de circulação nas fontes oficiais.", "Bovino Português does not intermediate sales, receive payments or guarantee the animals' health status or identification. Before any deal, check identification, SNIRA and the movement guide at the official sources.", "Bovino Português no intermedia ventas, no recibe pagos y no garantiza el estado sanitario ni la identificación de los animales. Antes de cualquier trato, confirme identificación, SNIRA y guía de circulación en las fuentes oficiales.", "Bovino Português n'intermédie pas les ventes, ne reçoit pas de paiements et ne garantit ni l'état sanitaire ni l'identification des animaux. Avant toute transaction, vérifiez l'identification, le SNIRA et le guide de circulation auprès des sources officielles."],
+  guide: ["Guia do criador (identificação, registo, circulação)", "Breeder's guide (identification, registration, movement)", "Guía del criador (identificación, registro, circulación)", "Guide de l'éleveur (identification, enregistrement, circulation)"],
+  emptyTitle: ["Ainda não há anúncios.", "There are no listings yet.", "Aún no hay anuncios.", "Il n'y a pas encore d'annonces."],
+  emptyBody: ["Esta área está em preparação e ainda não aceita anúncios reais. Não mostramos anúncios, preços nem utilizadores que não existam.", "This area is being prepared and does not yet accept real listings. We show no listings, prices or users that do not exist.", "Esta área está en preparación y aún no acepta anuncios reales. No mostramos anuncios, precios ni usuarios que no existan.", "Cette zone est en préparation et n'accepte pas encore de vraies annonces. Nous n'affichons ni annonces, ni prix, ni utilisateurs qui n'existent pas."],
+  noMatch: ["Nenhum anúncio corresponde a estes filtros.", "No listing matches these filters.", "Ningún anuncio coincide con estos filtros.", "Aucune annonce ne correspond à ces filtres."],
+  soonTitle: ["Publicar anúncios: ainda não disponível", "Posting listings: not yet available", "Publicar anuncios: aún no disponible", "Publier des annonces : pas encore disponible"],
+  soonBody: ["Quando abrir, o formulário será curto e pensado para o telemóvel: raça declarada, categoria, idade, preço pedido ou «sob consulta», localização por distrito e concelho, fotografias próprias e o contacto que escolher mostrar. Não pediremos nem mostraremos brincos, NIF ou morada exata. Os anúncios serão moderados e expiram. Antes de aceitar anúncios reais, os requisitos legais terão de ser revistos.", "When it opens, the form will be short and designed for the phone: declared breed, category, age, asking price or «on request», location by district and municipality, your own photographs and the contact you choose to show. We will not ask for or display ear tags, tax numbers or exact addresses. Listings will be moderated and will expire. Before accepting real listings, the legal requirements must be reviewed.", "Cuando abra, el formulario será corto y pensado para el móvil: raza declarada, categoría, edad, precio solicitado o «a consultar», ubicación por distrito y municipio, fotografías propias y el contacto que elija mostrar. No pediremos ni mostraremos crotales, NIF ni dirección exacta. Los anuncios serán moderados y caducarán. Antes de aceptar anuncios reales deberán revisarse los requisitos legales.", "À l'ouverture, le formulaire sera court et pensé pour le téléphone : race déclarée, catégorie, âge, prix demandé ou « sur demande », localisation par district et commune, photos personnelles et le contact que vous choisissez d'afficher. Nous ne demanderons ni n'afficherons boucles, numéro fiscal ou adresse exacte. Les annonces seront modérées et expireront. Avant d'accepter de vraies annonces, les exigences légales devront être revues."],
+  demoBanner: ["MODO DE DEMONSTRAÇÃO — todos os anúncios são FICTÍCIOS e ficam apenas guardados neste navegador. Nada é enviado.", "DEMO MODE — all listings are FICTITIOUS and stored only in this browser. Nothing is sent.", "MODO DEMOSTRACIÓN — todos los anuncios son FICTICIOS y se guardan solo en este navegador. No se envía nada.", "MODE DÉMO — toutes les annonces sont FICTIVES et ne sont stockées que dans ce navigateur. Rien n'est envoyé."],
+  fake: ["FICTÍCIO", "FICTITIOUS", "FICTICIO", "FICTIF"],
+  f_title: ["Novo anúncio (demonstração)", "New listing (demo)", "Nuevo anuncio (demostración)", "Nouvelle annonce (démo)"],
+  f_edit: ["Editar anúncio (demonstração)", "Edit listing (demo)", "Editar anuncio (demostración)", "Modifier l'annonce (démo)"],
+  f_heads: ["Número de cabeças", "Number of head", "Número de cabezas", "Nombre de têtes"],
+  f_age: ["Idade (meses)", "Age (months)", "Edad (meses)", "Âge (mois)"],
+  f_price: ["Preço pedido (€)", "Asking price (€)", "Precio solicitado (€)", "Prix demandé (€)"],
+  f_priceMode: ["Preço", "Price", "Precio", "Prix"],
+  f_concelho: ["Concelho", "Municipality", "Municipio", "Commune"],
+  f_desc: ["Descrição (sem brincos, NIF nem morada)", "Description (no ear tags, tax numbers or address)", "Descripción (sin crotales, NIF ni dirección)", "Description (sans boucles, numéro fiscal ni adresse)"],
+  f_contact: ["Contacto a mostrar (email ou telefone)", "Contact to show (email or phone)", "Contacto a mostrar (email o teléfono)", "Contact à afficher (email ou téléphone)"],
+  f_photos: ["Fotografias próprias: o envio de fotografias não está ativo neste protótipo.", "Your own photographs: photo upload is not active in this prototype.", "Fotografías propias: el envío de fotografías no está activo en este prototipo.", "Photos personnelles : l'envoi de photos n'est pas actif dans ce prototype."],
+  f_consent: ["Declaro que sou o vendedor, que a raça indicada é a que declaro (não verificada) e aceito que o anúncio seja moderado e expire.", "I declare that I am the seller, that the breed stated is the one I declare (unverified), and I accept that the listing is moderated and expires.", "Declaro que soy el vendedor, que la raza indicada es la que declaro (no verificada) y acepto que el anuncio sea moderado y caduque.", "Je déclare être le vendeur, que la race indiquée est celle que je déclare (non vérifiée) et j'accepte que l'annonce soit modérée et expire."],
+  f_save: ["Guardar (só neste navegador)", "Save (this browser only)", "Guardar (solo en este navegador)", "Enregistrer (ce navigateur seulement)"],
+  f_cancel: ["Cancelar", "Cancel", "Cancelar", "Annuler"],
+  f_sensitive: ["Parece haver um brincos/NIF/número de identificação no texto. Remova-o: não publicamos identificadores nem moradas.", "The text seems to contain an ear tag / tax / ID number. Remove it: we do not publish identifiers or addresses.", "El texto parece contener un crotal / NIF / número de identificación. Elimínelo: no publicamos identificadores ni direcciones.", "Le texte semble contenir une boucle / un numéro fiscal / un numéro d'identification. Supprimez-le : nous ne publions ni identifiants ni adresses."],
+  f_required: ["Preencha raça, categoria, idade, distrito, concelho, contacto e aceite a declaração.", "Fill in breed, category, age, district, municipality, contact and accept the declaration.", "Complete raza, categoría, edad, distrito, municipio, contacto y acepte la declaración.", "Renseignez race, catégorie, âge, district, commune, contact et acceptez la déclaration."],
+  edit: ["Editar", "Edit", "Editar", "Modifier"], markSold: ["Marcar como vendido", "Mark as sold", "Marcar como vendido", "Marquer comme vendu"], remove: ["Retirar anúncio", "Withdraw listing", "Retirar anuncio", "Retirer l'annonce"],
+  mine: ["O meu anúncio (neste navegador)", "My listing (this browser)", "Mi anuncio (en este navegador)", "Mon annonce (dans ce navigateur)"],
+  otherBreed: ["Outra / não sei", "Other / not sure", "Otra / no sé", "Autre / je ne sais pas"],
+  resetDemo: ["Repor dados de demonstração", "Reset demo data", "Restablecer datos de demostración", "Réinitialiser les données de démo"],
+  intro: ["Uma área adicional para consultar e, no futuro, publicar anúncios de bovinos, com informação rigorosa e sem tirar o foco ao património das raças. O preço mostrado é sempre o preço pedido pelo vendedor, nunca um preço efetivo nem uma cotação.", "An additional area to browse and, in the future, post cattle listings, with rigorous information and without taking the focus off the breeds' heritage. The price shown is always the seller's asking price, never an effective price or a quote.", "Un área adicional para consultar y, en el futuro, publicar anuncios de bovinos, con información rigurosa y sin quitar protagonismo al patrimonio de las razas. El precio mostrado es siempre el precio solicitado por el vendedor, nunca un precio efectivo ni una cotización.", "Une zone supplémentaire pour consulter et, à l'avenir, publier des annonces de bovins, avec une information rigoureuse et sans détourner l'attention du patrimoine des races. Le prix affiché est toujours le prix demandé par le vendeur, jamais un prix effectif ni une cotation."],
+};
+const UI = Object.fromEntries(Object.entries(D).map(([k, v]) => [k, T(v[0], v[1], v[2], v[3])]));
+const DISTRICTS = ["Aveiro", "Beja", "Braga", "Bragança", "Castelo Branco", "Coimbra", "Évora", "Faro", "Guarda", "Leiria", "Lisboa", "Portalegre", "Porto", "Santarém", "Setúbal", "Viana do Castelo", "Vila Real", "Viseu", "Açores", "Madeira"];
+const OTHERS = ["Charolesa", "Limousine", "Frísia", "Blonde d'Aquitaine", "Salers"];
+const cfg = { UI, DEMO, native, DISTRICTS, OTHERS, loc: T("pt-PT", "en-GB", "es-ES", "fr-FR"), pre: href(lang), pref: new URLSearchParams("").toString() };
+---
+<Base lang={lang} title={T("Mercado", "Market", "Mercado", "Marché")} description={UI.intro}>
+  <article class="block" style="border-top:0;padding-top:clamp(90px,10vw,130px)"><div class="wrap">
+    <span class="eyebrow">{T("Mercado", "Market", "Mercado", "Marché")} · {T("em preparação", "in preparation", "en preparación", "en préparation")}</span>
+    <h1>{T("Anúncios de bovinos", "Cattle listings", "Anuncios de bovinos", "Annonces de bovins")}</h1>
+    <p class="lede" style="max-width:68ch">{UI.intro}</p>
+    <div id="mk-demo" hidden style="background:#fff3cd;color:#5c4400;border:1px solid #e0c46c;border-radius:10px;padding:.7em 1em;margin:1em 0;font-weight:600"></div>
+    <div id="mk-bar" style="display:flex;gap:.8em;flex-wrap:wrap;align-items:center;margin:1.2em 0">
+      <button class="btn" id="mk-publish" type="button">{UI.publish}</button>
+      <a href={`${href(lang)}criadores/`}>{UI.guide} →</a>
+      {DEMO && <button type="button" id="mk-reset" class="chip-btn">{UI.resetDemo}</button>}
+    </div>
+    <div id="mk-filters" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.7em;margin:1em 0"></div>
+    <p id="mk-count" style="color:var(--muted);margin:.4em 0"></p>
+    <div id="mk-list" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1em"></div>
+    <div id="mk-empty" hidden style="padding:2.2em 1.2em;border:1px dashed rgba(41,61,48,.35);border-radius:14px;text-align:center;margin:1em 0"><h2 style="margin:.1em 0 .4em">{UI.emptyTitle}</h2><p style="max-width:60ch;margin:0 auto">{UI.emptyBody}</p></div>
+    <p class="srcs" style="margin-top:2em;max-width:72ch">{UI.safety}</p>
+    <dialog id="mk-dlg" style="max-width:min(640px,94vw);width:100%;border:0;border-radius:16px;padding:1.4em;box-shadow:0 20px 60px rgba(0,0,0,.3)"><div id="mk-dlg-body"></div></dialog>
+  </div></article>
+</Base>
+<style is:global>
+  .mk-chip,#mk-bar .chip-btn,#mk-filters .chip-btn,#mk-dlg .chip-btn{font:inherit;font-size:.9rem;padding:.5em .9em;border:1px solid rgba(41,61,48,.35);border-radius:999px;background:#fff;color:#183C32;cursor:pointer}
+  #mk-dlg{color:#1d2b24;font-size:1rem}#mk-dlg h2{font-size:1.4rem}#mk-dlg p{font-size:.98rem;margin:.5em 0}
+  #mk-dlg .btn,#mk-bar .btn{font:inherit;cursor:pointer;border:0}
+  .mk-card{border:1px solid rgba(41,61,48,.2);border-radius:14px;padding:1em;background:#fff;cursor:pointer;display:flex;flex-direction:column;gap:.35em;text-align:left;font:inherit;color:inherit}
+  .mk-card:hover,.mk-card:focus-visible{border-color:#183C32;outline:none;box-shadow:0 4px 18px rgba(24,60,50,.12)}
+  .mk-card h3{margin:0;font-size:1.05rem}.mk-meta{color:var(--muted);font-size:.86rem}.mk-price{font-weight:700;font-size:1.05rem}
+  .mk-tag{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.06em;padding:.15em .5em;border-radius:6px;background:#fff3cd;color:#5c4400;margin-left:.4em}
+  .mk-sold{background:#e6e6e6;color:#444}
+  #mk-filters label{display:flex;flex-direction:column;gap:.25em;font-size:.82rem;color:var(--muted)}
+  #mk-filters select,#mk-filters input,#mk-dlg select,#mk-dlg input,#mk-dlg textarea{font:inherit;padding:.5em .6em;border:1px solid rgba(41,61,48,.3);border-radius:8px;background:#fff;color:#1d2b24;width:100%;box-sizing:border-box}
+  #mk-dlg label{display:flex;flex-direction:column;gap:.25em;font-size:.88rem;margin:.6em 0}
+  #mk-dlg label.chk{flex-direction:row;gap:.6em;align-items:flex-start}#mk-dlg label.chk input{width:auto;margin-top:.25em}
+  #mk-dlg .row{display:grid;grid-template-columns:1fr 1fr;gap:.7em}
+  #mk-dlg .err{color:#9b1c1c;font-weight:600}
+  #mk-dlg::backdrop{background:rgba(10,30,22,.55)}
+  @media(max-width:560px){#mk-dlg .row{grid-template-columns:1fr}}
+</style>
+<script define:vars={{ cfg }}>
+(function () {
+  var UI = cfg.UI, DEMO = cfg.DEMO, KEY = "bpt-demo-mercado-v1";
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]; }); };
+  var CATS = ["vaca", "novilha", "touro", "vitelo", "boi", "lote"];
+  var catLabel = function (c) { return UI["c_" + c] || c; };
+  var now = new Date(); var iso = function (d) { return d.toISOString().slice(0, 10); };
+  var ago = function (n) { var d = new Date(now); d.setDate(d.getDate() - n); return iso(d); };
+  var plus = function (s, n) { var d = new Date(s); d.setDate(d.getDate() + n); return iso(d); };
+  function seed() {
+    var a = [
+      ["Mirandesa", "native", "vaca", 54, 1, 1400, "head", "yes", "Bragança", "Vimioso", 3, "Exemplo fictício. Vaca de cria, mansa."],
+      ["Barrosã", "native", "novilha", 22, 2, 1100, "head", "yes", "Vila Real", "Montalegre", 9, "Exemplo fictício. Novilhas para recria."],
+      ["Alentejana", "native", "lote", 30, 12, 9800, "lot", "na", "Évora", "Évora", 14, "Exemplo fictício. Lote de vacas com crias ao pé."],
+      ["Charolesa", "other", "touro", 36, 1, null, "ask", "no", "Santarém", "Coruche", 5, "Exemplo fictício. Touro de aptidão carne."],
+      ["Arouquesa", "native", "vitelo", 7, 3, 650, "head", "yes", "Aveiro", "Arouca", 1, "Exemplo fictício. Vitelos desmamados."],
+      ["Cruzado", "cross", "boi", 28, 2, 1500, "head", "na", "Castelo Branco", "Idanha-a-Nova", 20, "Exemplo fictício. Bois para engorda, sem identificação de raça confirmada."],
+      ["Maronesa", "native", "vaca", 80, 1, null, "ask", "yes", "Vila Real", "Vila Pouca de Aguiar", 7, "Exemplo fictício. Vaca de serra, sob consulta."],
+      ["Ramo Grande", "native", "novilha", 18, 4, 5200, "lot", "yes", "Açores", "Angra do Heroísmo", 11, "Exemplo fictício. Lote de novilhas."]
+    ];
+    return a.map(function (r, i) { var p = ago(r[10]); return { id: "demo-" + (i + 1), fake: true, breed: r[0], group: r[1], cat: r[2], age: r[3], heads: r[4], price: r[5], mode: r[6], pedigree: r[7], district: r[8], concelho: r[9], date: p, exp: plus(p, 60), desc: r[11], contact: "demo@exemplo.invalid", sold: false, mine: false }; });
+  }
+  var store = { get: function () { try { var v = localStorage.getItem(KEY); return v ? JSON.parse(v) : null; } catch (e) { return mem.v; } }, set: function (v) { mem.v = v; try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {} } };
+  var mem = { v: null };
+  var data = [];
+  if (DEMO) { data = store.get() || seed(); store.set(data); }
+  var F = { group: "", breed: "", district: "", cat: "", amin: "", amax: "", pmax: "", ped: "", sort: "new" };
+  try { var q = new URLSearchParams(location.search); if (q.get("raca")) { F.breed = q.get("raca"); } } catch (e) {}
+  var nativeByslug = {}; cfg.native.forEach(function (n) { nativeByslug[n.slug] = n.name; });
+  if (F.breed && nativeByslug[F.breed]) { F.group = "native"; F.breed = nativeByslug[F.breed]; } else { F.breed = ""; }
+  function sel(id, label, opts, val) { return '<label>' + esc(label) + '<select id="f-' + id + '"><option value="">' + esc(UI.all) + '</option>' + opts.map(function (o) { return '<option value="' + esc(o[0]) + '"' + (String(val) === String(o[0]) ? " selected" : "") + ">" + esc(o[1]) + "</option>"; }).join("") + "</select></label>"; }
+  function num(id, label, val) { return '<label>' + esc(label) + '<input id="f-' + id + '" type="number" min="0" inputmode="numeric" value="' + esc(val) + '"></label>'; }
+  function renderFilters() {
+    var breedOpts = F.group === "native" ? cfg.native.map(function (n) { return [n.name, n.name]; }) : F.group === "other" ? cfg.OTHERS.map(function (n) { return [n, n]; }) : [];
+    $("mk-filters").innerHTML =
+      sel("group", UI.breedGroup, [["native", UI.g_native], ["other", UI.g_other], ["cross", UI.g_cross]], F.group) +
+      (breedOpts.length ? sel("breed", UI.breed, breedOpts, F.breed) : "") +
+      sel("district", UI.district, cfg.DISTRICTS.map(function (d) { return [d, d]; }), F.district) +
+      sel("cat", UI.category, CATS.map(function (c) { return [c, catLabel(c)]; }), F.cat) +
+      num("amin", UI.ageMin, F.amin) + num("amax", UI.ageMax, F.amax) + num("pmax", UI.priceMax, F.pmax) +
+      sel("ped", UI.pedigree, [["yes", UI.p_yes], ["no", UI.p_no], ["na", UI.p_na]], F.ped) +
+      '<label>' + esc(UI.sort) + '<select id="f-sort">' + [["new", UI.s_new], ["pa", UI.s_pa], ["pd", UI.s_pd], ["age", UI.s_age]].map(function (o) { return '<option value="' + o[0] + '"' + (F.sort === o[0] ? " selected" : "") + ">" + esc(o[1]) + "</option>"; }).join("") + "</select></label>" +
+      '<label>&nbsp;<button type="button" class="chip-btn" id="f-reset">' + esc(UI.reset) + "</button></label>";
+    ["group", "breed", "district", "cat", "amin", "amax", "pmax", "ped", "sort"].forEach(function (k) {
+      var el = $("f-" + k); if (!el) return;
+      el.addEventListener("change", function () { F[k] = el.value; if (k === "group") F.breed = ""; if (k === "group") renderFilters(); renderList(); });
+    });
+    $("f-reset").addEventListener("click", function () { F = { group: "", breed: "", district: "", cat: "", amin: "", amax: "", pmax: "", ped: "", sort: "new" }; renderFilters(); renderList(); });
+  }
+  function priceTxt(l) { if (l.mode === "ask" || l.price == null) return UI.onRequest; return Number(l.price).toLocaleString(cfg.loc) + " € " + (l.mode === "lot" ? UI.perLot : UI.perHead); }
+  function visible() {
+    var n = new Date().toISOString().slice(0, 10);
+    var r = data.filter(function (l) {
+      if (l.exp && l.exp < n) return false;
+      if (F.group && l.group !== F.group) return false;
+      if (F.breed && l.breed !== F.breed) return false;
+      if (F.district && l.district !== F.district) return false;
+      if (F.cat && l.cat !== F.cat) return false;
+      if (F.amin !== "" && l.age < Number(F.amin)) return false;
+      if (F.amax !== "" && l.age > Number(F.amax)) return false;
+      if (F.pmax !== "" && (l.price == null || l.price > Number(F.pmax))) return false;
+      if (F.ped && l.pedigree !== F.ped) return false;
+      return true;
+    });
+    var cmp = { new: function (a, b) { return a.date < b.date ? 1 : -1; }, pa: function (a, b) { return (a.price == null) - (b.price == null) || a.price - b.price; }, pd: function (a, b) { return (a.price == null) - (b.price == null) || b.price - a.price; }, age: function (a, b) { return a.age - b.age; } };
+    return r.sort(cmp[F.sort] || cmp.new);
+  }
+  function renderList() {
+    var r = visible();
+    $("mk-count").textContent = data.length ? r.length + " " + UI.results : "";
+    $("mk-list").innerHTML = r.map(function (l) {
+      return '<button type="button" class="mk-card" data-id="' + esc(l.id) + '"><h3>' + esc(l.breed) + " · " + esc(catLabel(l.cat)) + (l.fake ? '<span class="mk-tag">' + esc(UI.fake) + "</span>" : "") + (l.sold ? '<span class="mk-tag mk-sold">' + esc(UI.sold) + "</span>" : "") + '</h3><span class="mk-price">' + esc(priceTxt(l)) + ' <span class="mk-meta">(' + esc(UI.askPrice) + ')</span></span><span class="mk-meta">' + esc(l.age) + " " + esc(UI.months) + " · " + esc(l.heads) + " " + esc(UI.heads) + '</span><span class="mk-meta">' + esc(l.concelho) + ", " + esc(l.district) + '</span><span class="mk-meta">' + esc(UI.published) + " " + esc(l.date) + (l.mine ? " · " + esc(UI.mine) : "") + "</span></button>";
+    }).join("");
+    $("mk-empty").hidden = r.length > 0 && data.length > 0;
+    if (data.length && !r.length) { $("mk-empty").hidden = false; $("mk-empty").innerHTML = "<p>" + esc(UI.noMatch) + "</p>"; }
+    else if (!data.length) { $("mk-empty").innerHTML = "<h2 style=\"margin:.1em 0 .4em\">" + esc(UI.emptyTitle) + "</h2><p style=\"max-width:60ch;margin:0 auto\">" + esc(UI.emptyBody) + "</p>"; }
+    Array.prototype.forEach.call($("mk-list").querySelectorAll(".mk-card"), function (b) { b.addEventListener("click", function () { openDetail(b.getAttribute("data-id")); }); });
+  }
+  var dlg = $("mk-dlg"), body = $("mk-dlg-body");
+  function show(html) { body.innerHTML = html; if (!dlg.open) { try { dlg.showModal(); } catch (e) { dlg.setAttribute("open", ""); } } }
+  function hide() { try { dlg.close(); } catch (e) { dlg.removeAttribute("open"); } }
+  function openDetail(id) {
+    var l = data.filter(function (x) { return x.id === id; })[0]; if (!l) return;
+    var h = "<h2 style=\"margin-top:0\">" + esc(l.breed) + " · " + esc(catLabel(l.cat)) + (l.fake ? '<span class="mk-tag">' + esc(UI.fake) + "</span>" : "") + (l.sold ? '<span class="mk-tag mk-sold">' + esc(UI.sold) + "</span>" : "") + "</h2>" +
+      "<p class=\"mk-price\">" + esc(priceTxt(l)) + " <span class=\"mk-meta\">(" + esc(UI.askPrice) + ")</span></p>" +
+      "<p>" + esc(l.age) + " " + esc(UI.months) + " · " + esc(l.heads) + " " + esc(UI.heads) + " · " + esc(UI.pedigree) + ": " + esc(l.pedigree === "yes" ? UI.p_yes : l.pedigree === "no" ? UI.p_no : UI.p_na) + "</p>" +
+      "<p>" + esc(l.concelho) + ", " + esc(l.district) + "</p><p>" + esc(l.desc) + "</p>" +
+      "<p class=\"mk-meta\">" + esc(UI.published) + " " + esc(l.date) + " · " + esc(UI.expires) + " " + esc(l.exp) + "</p>" +
+      "<p><strong>" + esc(UI.contact) + ":</strong> " + esc(l.contact) + "</p>" +
+      "<p class=\"srcs\">" + esc(UI.declared) + "</p><p class=\"srcs\">" + esc(UI.safety) + "</p>" +
+      "<div style=\"display:flex;gap:.6em;flex-wrap:wrap;margin-top:1em\">" +
+      (l.mine ? "<button class=\"btn\" id=\"d-edit\" type=\"button\">" + esc(UI.edit) + "</button><button class=\"chip-btn\" id=\"d-sold\" type=\"button\">" + esc(UI.markSold) + "</button><button class=\"chip-btn\" id=\"d-del\" type=\"button\">" + esc(UI.remove) + "</button>" : "") +
+      "<button class=\"chip-btn\" id=\"d-rep\" type=\"button\">" + esc(UI.report) + "</button><button class=\"chip-btn\" id=\"d-x\" type=\"button\">" + esc(UI.close) + "</button></div><p id=\"d-msg\" class=\"mk-meta\" role=\"status\"></p>";
+    show(h);
+    $("d-x").addEventListener("click", hide);
+    $("d-rep").addEventListener("click", function () { $("d-msg").textContent = UI.reported; });
+    if (l.mine) {
+      $("d-edit").addEventListener("click", function () { openForm(l); });
+      $("d-sold").addEventListener("click", function () { l.sold = true; store.set(data); hide(); renderList(); });
+      $("d-del").addEventListener("click", function () { data = data.filter(function (x) { return x.id !== l.id; }); store.set(data); hide(); renderList(); });
+    }
+  }
+  var SENSITIVE = /(\bPT\s?\d{10,14}\b|\b\d{9}\b|\b\d{12,14}\b|rua |avenida |av\. |estrada )/i;
+  function openForm(l) {
+    var e = l || {};
+    var opt = function (arr, v) { return arr.map(function (o) { return '<option value="' + esc(o[0]) + '"' + (String(v) === String(o[0]) ? " selected" : "") + ">" + esc(o[1]) + "</option>"; }).join(""); };
+    var breeds = cfg.native.map(function (n) { return [n.name, n.name]; }).concat(cfg.OTHERS.map(function (n) { return [n, n]; })).concat([["Cruzado", UI.g_cross], ["Outra", UI.otherBreed]]);
+    show("<h2 style=\"margin-top:0\">" + esc(l ? UI.f_edit : UI.f_title) + "</h2><p class=\"mk-meta\">" + esc(UI.demoBanner) + "</p><form id=\"mk-form\" novalidate>" +
+      "<label>" + esc(UI.breed) + "<select name=\"breed\">" + opt(breeds, e.breed) + "</select></label>" +
+      "<div class=\"row\"><label>" + esc(UI.category) + "<select name=\"cat\">" + opt(CATS.map(function (c) { return [c, catLabel(c)]; }), e.cat) + "</select></label><label>" + esc(UI.f_heads) + "<input name=\"heads\" type=\"number\" min=\"1\" value=\"" + esc(e.heads || 1) + "\"></label></div>" +
+      "<div class=\"row\"><label>" + esc(UI.f_age) + "<input name=\"age\" type=\"number\" min=\"0\" value=\"" + esc(e.age == null ? "" : e.age) + "\"></label><label>" + esc(UI.pedigree) + "<select name=\"pedigree\">" + opt([["na", UI.p_na], ["yes", UI.p_yes], ["no", UI.p_no]], e.pedigree || "na") + "</select></label></div>" +
+      "<div class=\"row\"><label>" + esc(UI.f_priceMode) + "<select name=\"mode\">" + opt([["head", UI.perHead], ["lot", UI.perLot], ["ask", UI.onRequest]], e.mode || "head") + "</select></label><label>" + esc(UI.f_price) + "<input name=\"price\" type=\"number\" min=\"0\" value=\"" + esc(e.price == null ? "" : e.price) + "\"></label></div>" +
+      "<div class=\"row\"><label>" + esc(UI.district) + "<select name=\"district\">" + opt(cfg.DISTRICTS.map(function (d) { return [d, d]; }), e.district) + "</select></label><label>" + esc(UI.f_concelho) + "<input name=\"concelho\" value=\"" + esc(e.concelho || "") + "\"></label></div>" +
+      "<label>" + esc(UI.f_desc) + "<textarea name=\"desc\" rows=\"3\" maxlength=\"400\">" + esc(e.desc || "") + "</textarea></label>" +
+      "<label>" + esc(UI.f_contact) + "<input name=\"contact\" value=\"" + esc(e.contact || "") + "\"></label>" +
+      "<p class=\"mk-meta\">" + esc(UI.f_photos) + "</p>" +
+      "<label class=\"chk\"><input type=\"checkbox\" name=\"consent\"><span>" + esc(UI.f_consent) + "</span></label>" +
+      "<p class=\"err\" id=\"f-err\" role=\"alert\"></p>" +
+      "<div style=\"display:flex;gap:.6em;flex-wrap:wrap\"><button class=\"btn\" type=\"submit\">" + esc(UI.f_save) + "</button><button class=\"chip-btn\" type=\"button\" id=\"f-cancel\">" + esc(UI.f_cancel) + "</button></div></form>");
+    $("f-cancel").addEventListener("click", hide);
+    $("mk-form").addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      var f = ev.target, v = function (n) { return f.elements[n].value.trim(); };
+      if (!v("breed") || !v("cat") || v("age") === "" || !v("district") || !v("concelho") || !v("contact") || !f.elements.consent.checked) { $("f-err").textContent = UI.f_required; return; }
+      if (SENSITIVE.test(v("desc")) || SENSITIVE.test(v("concelho"))) { $("f-err").textContent = UI.f_sensitive; return; }
+      var breed = v("breed"), group = cfg.native.some(function (n) { return n.name === breed; }) ? "native" : breed === "Cruzado" || breed === "Outra" ? "cross" : "other";
+      var rec = { id: l ? l.id : "demo-u" + Date.now(), fake: true, mine: true, sold: l ? l.sold : false, breed: breed, group: group, cat: v("cat"), age: Number(v("age")), heads: Math.max(1, Number(v("heads")) || 1), mode: v("mode"), price: v("mode") === "ask" || v("price") === "" ? null : Number(v("price")), pedigree: v("pedigree"), district: v("district"), concelho: v("concelho"), desc: v("desc"), contact: v("contact"), date: l ? l.date : iso(new Date()), exp: l ? l.exp : plus(iso(new Date()), 60) };
+      data = l ? data.map(function (x) { return x.id === l.id ? rec : x; }) : [rec].concat(data);
+      store.set(data); hide(); renderList();
+    });
+  }
+  $("mk-publish").addEventListener("click", function () {
+    if (DEMO) { openForm(null); return; }
+    show("<h2 style=\"margin-top:0\">" + esc(UI.soonTitle) + "</h2><p>" + esc(UI.soonBody) + "</p><p><a href=\"" + cfg.pre + "criadores/\">" + esc(UI.guide) + " →</a></p><button class=\"chip-btn\" id=\"s-x\" type=\"button\">" + esc(UI.close) + "</button>");
+    $("s-x").addEventListener("click", hide);
+  });
+  if (DEMO) { $("mk-demo").hidden = false; $("mk-demo").textContent = UI.demoBanner; $("mk-reset").addEventListener("click", function () { data = seed(); store.set(data); renderList(); }); }
+  dlg.addEventListener("click", function (ev) { if (ev.target === dlg) hide(); });
+  renderFilters(); renderList();
+})();
+</script>

@@ -12,7 +12,10 @@ sections:
   blocks:
   - title: A história
     paras:
-    - Em 1870, o arrolamento do gado descrevia a raça Jarmelista, concentrada no antigo concelho de Jarmelo (hoje parte da Guarda), como a melhor do distrito, talvez do país. Depois, em cerca de cinquenta anos, sofreu um declínio tão grande que em 1954 um autor a dava por extinta. O que a salvou foi a persistência das gentes da região e da associação de criadores (Acriguarda), que identificaram os animais com as características da raça. Em 2006, um estudo com 185 caracteres morfológicos nas fêmeas e 170 nos machos mostrou que formam um grupo distinto e independente de todas as outras raças autóctones.
+    - Em 1870, o arrolamento do gado descrevia a raça Jarmelista, concentrada no antigo concelho de Jarmelo (hoje parte da Guarda), como a melhor do distrito, talvez do país. Depois, em cerca de cinquenta
+      anos, sofreu um declínio tão grande que em 1954 um autor a dava por extinta. O que a salvou foi a persistência das gentes da região e da associação de criadores (Acriguarda), que identificaram os
+      animais com as características da raça. Em 2006, um estudo com 185 caracteres morfológicos nas fêmeas e 170 nos machos mostrou que formam um grupo distinto e independente de todas as outras raças
+      autóctones.
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 34
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -24,14 +27,16 @@ sections:
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Estado do texto
     paras:
-    - Texto original do projeto, reescrito a partir do Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 34. Nenhum parágrafo é cópia do catálogo. Os factos foram conferidos com o catálogo; a revisão independente (ChatGPT/especialista) está pendente. Todos os números e estados de conservação são os do catálogo de 2019, não efetivos atuais; dados oficiais mais recentes por procurar.
+    - Texto original do projeto, reescrito a partir do Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 34. Nenhum parágrafo é cópia do catálogo. Os factos foram conferidos com o catálogo;
+      a revisão independente (ChatGPT/especialista) está pendente. Todos os números e estados de conservação são os do catálogo de 2019, não efetivos atuais; dados oficiais mais recentes por procurar.
 - id: caracteristicas
   title: Características
   summary: Como se reconhece o animal.
   blocks:
   - title: Como se reconhece
     paras:
-    - É um bovino comprido, de estatura grande e esqueleto fino, de pelo amarelo claro com as extremidades mais escuras. Os machos costumam ser mais escuros. Os cornos são médios, claros e de ponta escura. As pernas são altas.
+    - É um bovino comprido, de estatura grande e esqueleto fino, de pelo amarelo claro com as extremidades mais escuras. Os machos costumam ser mais escuros. Os cornos são médios, claros e de ponta escura.
+      As pernas são altas.
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 34
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -51,13 +56,24 @@ sections:
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 34
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Outras séries oficiais
+    paras:
+    - 'Fêmeas com mais de 2 anos (continente): 161 em 2015 e 358 em 2024.'
+    - 'Animais registados nos livros da raça: 112 em 2017 e 383 em 2023.'
+    - Universos e fontes diferentes — não são comparáveis entre si, nem com o efetivo do censo de 2019 acima.
+    sources:
+    - label: Apresentação DGAV, 10/03/2026 (slide 17; dados IFAP/Ruralbit)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Evolução das raças autóctones 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Criação
   summary: Como e onde se cria.
   blocks:
   - title: Como se cria
     paras:
-    - Em regime extensivo, em montanha, com pastagens de altitude, grandes amplitudes térmicas e muitas explorações pequenas com poucos animais. É muito rústica e dócil, e resiste melhor do que outras raças criadas no mesmo sistema, segundo o catálogo.
+    - Em regime extensivo, em montanha, com pastagens de altitude, grandes amplitudes térmicas e muitas explorações pequenas com poucos animais. É muito rústica e dócil, e resiste melhor do que outras raças
+      criadas no mesmo sistema, segundo o catálogo.
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 34
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf

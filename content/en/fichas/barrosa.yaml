@@ -12,26 +12,32 @@ sections:
   blocks:
   - title: The history
     paras:
-    - The origin of the Barrosã is much debated. One of the hypotheses the catalogue mentions links it to North African cattle with large, thick horns, which would have reached the Iberian Peninsula during the Moorish presence. It would later have been pushed by other groups of cattle into the highlands of Barroso, where it stayed. Whatever its origin, it is a breed of very distinctive morphology, hard to fit among the other Iberian breeds.
+    - The origin of the Barrosã is much debated. One of the hypotheses the catalogue mentions links it to North African cattle with large, thick horns, which would have reached the Iberian Peninsula during
+      the Moorish presence. It would later have been pushed by other groups of cattle into the highlands of Barroso, where it stayed. Whatever its origin, it is a breed of very distinctive morphology, hard
+      to fit among the other Iberian breeds.
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 18
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Today
     paras:
-    - The catalogue states that the Barrosã is increasingly raised for meat, and mentions the Protected Designation of Origin (PDO) «Carne Barrosã». The exact registration of the designation will be confirmed in the European eAmbrosia database before it is shown as verified data.
+    - The catalogue states that the Barrosã is increasingly raised for meat, and mentions the Protected Designation of Origin (PDO) «Carne Barrosã». The exact registration of the designation will be confirmed
+      in the European eAmbrosia database before it is shown as verified data.
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 18
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Status of the text
     paras:
-    - Original projeto text, rewritten from the Official Catalogue of Portuguese Native Breeds (Catálogo Oficial de Raças Autóctones Portuguesas, DGAV/CAP, 2019), p. 18. No paragraph is copied from the catalogue. The facts have been checked against the catalogue; independent review (ChatGPT/specialist) is pending. All figures and conservation statuses are those of the 2019 catalogue, not current herd numbers; more recent official data is still to be found.
+    - Original projeto text, rewritten from the Official Catalogue of Portuguese Native Breeds (Catálogo Oficial de Raças Autóctones Portuguesas, DGAV/CAP, 2019), p. 18. No paragraph is copied from the
+      catalogue. The facts have been checked against the catalogue; independent review (ChatGPT/specialist) is pending. All figures and conservation statuses are those of the 2019 catalogue, not current
+      herd numbers; more recent official data is still to be found.
 - id: caracteristicas
   title: Characteristics
   summary: How to recognise the animal.
   blocks:
   - title: How to recognise it
     paras:
-    - The thick, long horns, in a high lyre, are what one sees first. The coat is light brown, between straw and cherry-red, and the skin is thick but soft, with folds on the neck. The dewlap is very well developed. It is a docile breed with a strong maternal instinct.
+    - The thick, long horns, in a high lyre, are what one sees first. The coat is light brown, between straw and cherry-red, and the skin is thick but soft, with folds on the neck. The dewlap is very well
+      developed. It is a docile breed with a strong maternal instinct.
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 18
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -51,13 +57,24 @@ sections:
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 18
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Other official series
+    paras:
+    - 'Females over 2 years old (mainland): 9,283 in 2015 and 8,648 in 2024.'
+    - 'Animals registered in the breed''s books: 7,112 in 2017 and 8,247 in 2023.'
+    - Different universes and sources — not comparable with each other, nor with the 2019 census herd above.
+    sources:
+    - label: DGAV presentation, 10/03/2026 (slide 17; IFAP/Ruralbit data)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Evolution of native breeds 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Rearing
   summary: How and where it is raised.
   blocks:
   - title: How it is raised
     paras:
-    - 'It is raised in an extensive system, in the mountains and on mid-slopes, making use of resources such as carqueja and gorse. The catalogue stresses its role in the rural landscape: it worked small plots and terraces, and supplied manure for poor soils.'
+    - 'It is raised in an extensive system, in the mountains and on mid-slopes, making use of resources such as carqueja and gorse. The catalogue stresses its role in the rural landscape: it worked small
+      plots and terraces, and supplied manure for poor soils.'
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 18
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -67,21 +84,37 @@ sections:
   blocks:
   - title: The meat
     paras:
-    - The description of this breed’s meat (colour, fat, ageing, cuts) has not yet been confirmed in a source. We do not publish it until there is a reference.
-    status: em investigação
+    - Carne Barrosã PDO comes from Barrosã cattle raised on small family farms, with natural pastures and forage. On the Barroso plateau the diet is mainly regional hay; in the Minho, green forage, maize
+      straw and ryegrass. The DGADR lists the categories vitela (5 to 9 months; 70 to 130 kg), novilho (9 to 36 months; minimum 130 kg) and vaca (animals slaughtered at 3–4 years; minimum 130 kg).
+    sources:
+    - label: DGADR — Carne Barrosã DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/226-carne-barrosa-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_carne_barrosa_analise_1.pdf
 - id: certificacao
   title: Certification
-  summary: Certification and recognitions.
+  summary: Certification and recognition.
   blocks:
-  - title: Certification
+  - title: Meat DOP
     paras:
-    - 'PDO/PGI status and other recognitions for this breed: to be confirmed in the official DGADR list and in eAmbrosia.'
-    status: em investigação
+    - 'Carne Barrosã PDO (eAmbrosia EUGI00000013076). Municipalities: Amares, Braga, Cabeceiras de Basto, Celorico de Basto, Fafe, Guimarães, Póvoa de Lanhoso, Terras de Bouro, Vieira do Minho and Vila
+      Verde (Braga); Felgueiras and Paços de Ferreira (Porto); Arcos de Valdevez, Melgaço, Monção, Ponte da Barca, Ponte de Lima, Paredes de Coura and Valença (Viana do Castelo); Boticas and Montalegre
+      (Vila Real). Certifying body: CERTIS — Controlo e Certificação, Lda. Not to be confused with the PGI «Carne de Bovino Cruzado dos Lameiros do Barroso», which is for crossbred animals.'
+    - 'The PDO certifies meat that meets the specification, not the breed itself: animals of the breed outside that specification, or uncertified meat, are not PDO.'
+    sources:
+    - label: DGADR — Carne Barrosã DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/226-carne-barrosa-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_carne_barrosa_analise_1.pdf
 - id: onde
   title: Where to find it
   summary: Where to find it.
   blocks:
-  - title: Where to find it
+  - title: Producer group
     paras:
-    - 'Points of sale, producers and breeders’ association: still to research. We do not list points of sale or prices we have not verified.'
-    status: em investigação
+    - The PDO producer group is CAPOLIB — Cooperativa Agrícola de Boticas, CRL. The DGADR sheet does not publish contact details.
+    sources:
+    - label: DGADR — Carne Barrosã DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/226-carne-barrosa-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_carne_barrosa_analise_1.pdf

@@ -12,7 +12,10 @@ sections:
   blocks:
   - title: L’histoire
     paras:
-    - En 1870, le recensement du bétail décrivait la race Jarmelista, concentrée dans l’ancienne commune de Jarmelo (aujourd’hui partie de la Guarda), comme la meilleure du district, peut-être du pays. Puis, en une cinquantaine d’années, elle a connu un déclin si grand qu’en 1954 un auteur la donnait pour éteinte. Ce qui l’a sauvée, c’est la persévérance des gens de la région et de l’association d’éleveurs (Acriguarda), qui ont repéré les animaux présentant les caractéristiques de la race. En 2006, une étude portant sur 185 caractères morphologiques chez les femelles et 170 chez les mâles a montré qu’ils forment un groupe distinct et indépendant de toutes les autres races autochtones.
+    - En 1870, le recensement du bétail décrivait la race Jarmelista, concentrée dans l’ancienne commune de Jarmelo (aujourd’hui partie de la Guarda), comme la meilleure du district, peut-être du pays.
+      Puis, en une cinquantaine d’années, elle a connu un déclin si grand qu’en 1954 un auteur la donnait pour éteinte. Ce qui l’a sauvée, c’est la persévérance des gens de la région et de l’association
+      d’éleveurs (Acriguarda), qui ont repéré les animaux présentant les caractéristiques de la race. En 2006, une étude portant sur 185 caractères morphologiques chez les femelles et 170 chez les mâles
+      a montré qu’ils forment un groupe distinct et indépendant de toutes les autres races autochtones.
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 34
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -24,14 +27,17 @@ sections:
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: État du texte
     paras:
-    - Texte original du projet, réécrit à partir du Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 34. Aucun paragraphe n’est une copie du catalogue. Les faits ont été vérifiés avec le catalogue ; la relecture indépendante (ChatGPT/spécialiste) est en attente. Tous les chiffres et statuts de conservation sont ceux du catalogue de 2019, et non des effectifs actuels ; des données officielles plus récentes restent à rechercher.
+    - Texte original du projet, réécrit à partir du Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 34. Aucun paragraphe n’est une copie du catalogue. Les faits ont été vérifiés
+      avec le catalogue ; la relecture indépendante (ChatGPT/spécialiste) est en attente. Tous les chiffres et statuts de conservation sont ceux du catalogue de 2019, et non des effectifs actuels ; des
+      données officielles plus récentes restent à rechercher.
 - id: caracteristicas
   title: Caractéristiques
   summary: Comment reconnaître l’animal.
   blocks:
   - title: Comment la reconnaître
     paras:
-    - C’est un bovin long, de grande stature et à squelette fin, au poil jaune clair avec les extrémités plus foncées. Les mâles sont généralement plus foncés. Les cornes sont moyennes, claires et à pointe sombre. Les jambes sont hautes.
+    - C’est un bovin long, de grande stature et à squelette fin, au poil jaune clair avec les extrémités plus foncées. Les mâles sont généralement plus foncés. Les cornes sont moyennes, claires et à pointe
+      sombre. Les jambes sont hautes.
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 34
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -51,13 +57,24 @@ sections:
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 34
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Autres séries officielles
+    paras:
+    - 'Femelles de plus de 2 ans (continent) : 161 en 2015 et 358 en 2024.'
+    - 'Animaux inscrits dans les livres de la race : 112 en 2017 et 383 en 2023.'
+    - Univers et sources différents — non comparables entre eux, ni avec l'effectif du recensement de 2019 ci-dessus.
+    sources:
+    - label: Présentation DGAV, 10/03/2026 (diapositive 17 ; données IFAP/Ruralbit)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Évolution des races autochtones 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Élevage
   summary: Comment et où elle est élevée.
   blocks:
   - title: Comment elle est élevée
     paras:
-    - En régime extensif, en montagne, avec des pâturages d’altitude, de grandes amplitudes thermiques et de nombreuses petites exploitations comptant peu d’animaux. Elle est très rustique et docile, et résiste mieux que d’autres races élevées dans le même système, selon le catalogue.
+    - En régime extensif, en montagne, avec des pâturages d’altitude, de grandes amplitudes thermiques et de nombreuses petites exploitations comptant peu d’animaux. Elle est très rustique et docile, et
+      résiste mieux que d’autres races élevées dans le même système, selon le catalogue.
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 34
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf

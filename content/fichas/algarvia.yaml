@@ -12,27 +12,31 @@ sections:
   blocks:
   - title: A história
     paras:
-    - 'A Algarvia é um caso raro: em 2004, o relatório nacional sobre os recursos genéticos animais classificou-a como uma das raças extintas em Portugal no século XX. A razão era a prática dos criadores: cruzar as vacas com raças como a Limousine e a Charolesa para obter vitelos de crescimento rápido, os chamados «chamuscos». Ao longo das gerações, os animais puros foram desaparecendo.'
+    - 'A Algarvia é um caso raro: em 2004, o relatório nacional sobre os recursos genéticos animais classificou-a como uma das raças extintas em Portugal no século XX. A razão era a prática dos criadores:
+      cruzar as vacas com raças como a Limousine e a Charolesa para obter vitelos de crescimento rápido, os chamados «chamuscos». Ao longo das gerações, os animais puros foram desaparecendo.'
     - Em 2005 começou um projeto de recuperação. Encontrou 43 fêmeas e 4 machos, com variabilidade suficiente para representar uma população geneticamente distinta das outras raças autóctones do sul.
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 10
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Hoje
     paras:
-    - O livro genealógico de adultos tinha, em 2019, apenas 2 machos e 2 fêmeas em linha pura, em 3 criadores. É o efetivo mais pequeno de todas as raças bovinas autóctones registadas, e justifica a classificação de raça gravemente ameaçada.
+    - O livro genealógico de adultos tinha, em 2019, apenas 2 machos e 2 fêmeas em linha pura, em 3 criadores. É o efetivo mais pequeno de todas as raças bovinas autóctones registadas, e justifica a classificação
+      de raça gravemente ameaçada.
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 10
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Estado do texto
     paras:
-    - Texto original do projeto, reescrito a partir do Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 10. Nenhum parágrafo é cópia do catálogo. Os factos foram conferidos com o catálogo; a revisão independente (ChatGPT/especialista) está pendente. Todos os números e estados de conservação são os do catálogo de 2019, não efetivos atuais; dados oficiais mais recentes por procurar.
+    - Texto original do projeto, reescrito a partir do Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 10. Nenhum parágrafo é cópia do catálogo. Os factos foram conferidos com o catálogo;
+      a revisão independente (ChatGPT/especialista) está pendente. Todos os números e estados de conservação são os do catálogo de 2019, não efetivos atuais; dados oficiais mais recentes por procurar.
 - id: caracteristicas
   title: Características
   summary: Como se reconhece o animal.
   blocks:
   - title: Como se reconhece
     paras:
-    - Pelagem uniforme, vermelha ou castanha, de pelo curto. A cabeça é grande e de forma piramidal; os cornos são pouco desenvolvidos e crescem para trás e para os lados em espiral. Os membros são curtos e fortes.
+    - Pelagem uniforme, vermelha ou castanha, de pelo curto. A cabeça é grande e de forma piramidal; os cornos são pouco desenvolvidos e crescem para trás e para os lados em espiral. Os membros são curtos
+      e fortes.
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 10
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -52,13 +56,24 @@ sections:
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 10
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Outras séries oficiais
+    paras:
+    - 'Fêmeas com mais de 2 anos (continente): 4 em 2015 e 29 em 2024.'
+    - 'Animais registados nos livros da raça: 8 em 2017 e 42 em 2023.'
+    - Universos e fontes diferentes — não são comparáveis entre si, nem com o efetivo do censo de 2019 acima.
+    sources:
+    - label: Apresentação DGAV, 10/03/2026 (slide 17; dados IFAP/Ruralbit)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Evolução das raças autóctones 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Criação
   summary: Como e onde se cria.
   blocks:
   - title: Como se cria
     paras:
-    - O solar tradicional vai de Aljezur e do planalto de Monchique, pelo Barrocal, até ao concelho de Castro Marim e à margem direita do Guadiana. É uma raça rústica, criada em pastoreio contínuo de vegetação espontânea, adaptada a solos pobres.
+    - O solar tradicional vai de Aljezur e do planalto de Monchique, pelo Barrocal, até ao concelho de Castro Marim e à margem direita do Guadiana. É uma raça rústica, criada em pastoreio contínuo de vegetação
+      espontânea, adaptada a solos pobres.
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 10
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf

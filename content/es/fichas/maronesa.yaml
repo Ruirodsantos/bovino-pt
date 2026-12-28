@@ -12,21 +12,28 @@ sections:
   blocks:
   - title: La historia
     paras:
-    - La Maronesa es una raza de montaña, primitiva y rústica. El nombre oficial viene de la sierra del Marão, pero el catálogo dice que el nombre más acertado sería Alvanesa, porque su verdadero solar es la sierra del Alvão. Dentro de la región se llama «Serrana». Fuera de ella, en zonas de expansión, se hizo conocida como «Penato», por Ribeira de Pena, centro de comercio, y como «gado carreiro», por su capacidad de trabajo.
-    - En 1919 Bernardo Lima atribuyó su origen a un cruce de Barrosã con Mirandesa. Los estudios de genética molecular de los últimos años apuntan, según el catálogo, a un vínculo con el uro; el proyecto no confirmó los estudios originales, por lo que ese vínculo queda como hipótesis atribuida al catálogo y no como hecho asentado. Cuando la mecanización acabó con la demanda de animales de trabajo, la apuesta para salvar la raza fue la carne.
+    - La Maronesa es una raza de montaña, primitiva y rústica. El nombre oficial viene de la sierra del Marão, pero el catálogo dice que el nombre más acertado sería Alvanesa, porque su verdadero solar
+      es la sierra del Alvão. Dentro de la región se llama «Serrana». Fuera de ella, en zonas de expansión, se hizo conocida como «Penato», por Ribeira de Pena, centro de comercio, y como «gado carreiro»,
+      por su capacidad de trabajo.
+    - En 1919 Bernardo Lima atribuyó su origen a un cruce de Barrosã con Mirandesa. Los estudios de genética molecular de los últimos años apuntan, según el catálogo, a un vínculo con el uro; el proyecto
+      no confirmó los estudios originales, por lo que ese vínculo queda como hipótesis atribuida al catálogo y no como hecho asentado. Cuando la mecanización acabó con la demanda de animales de trabajo,
+      la apuesta para salvar la raza fue la carne.
     sources:
     - label: Catálogo Oficial de Razas Autóctonas Portuguesas (DGAV/CAP, 2019), p. 42
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Estado del texto
     paras:
-    - Texto original del proyecto, reescrito a partir del Catálogo Oficial de Razas Autóctonas Portuguesas (DGAV/CAP, 2019), p. 42. Ningún párrafo es copia del catálogo. Los hechos se contrastaron con el catálogo; la revisión independiente (ChatGPT/especialista) está pendiente. Todas las cifras y estados de conservación son los del catálogo de 2019, no efectivos actuales; datos oficiales más recientes por buscar.
+    - Texto original del proyecto, reescrito a partir del Catálogo Oficial de Razas Autóctonas Portuguesas (DGAV/CAP, 2019), p. 42. Ningún párrafo es copia del catálogo. Los hechos se contrastaron con el
+      catálogo; la revisión independiente (ChatGPT/especialista) está pendiente. Todas las cifras y estados de conservación son los del catálogo de 2019, no efectivos actuales; datos oficiales más recientes
+      por buscar.
 - id: caracteristicas
   title: Características
   summary: Cómo se reconoce al animal.
   blocks:
   - title: Cómo se reconoce
     paras:
-    - Cabeza corta y seca, de frente ancha. Los cuernos salen en horizontal y luego se vuelven hacia delante y hacia abajo, con las puntas hacia arriba. El color de origen es negro con una raya dorsolumbar rojiza; hoy predominan las hembras castañas.
+    - Cabeza corta y seca, de frente ancha. Los cuernos salen en horizontal y luego se vuelven hacia delante y hacia abajo, con las puntas hacia arriba. El color de origen es negro con una raya dorsolumbar
+      rojiza; hoy predominan las hembras castañas.
     sources:
     - label: Catálogo Oficial de Razas Autóctonas Portuguesas (DGAV/CAP, 2019), p. 42
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -46,6 +53,16 @@ sections:
     sources:
     - label: Catálogo Oficial de Razas Autóctonas Portuguesas (DGAV/CAP, 2019), p. 42
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Otras series oficiales
+    paras:
+    - 'Hembras de más de 2 años (continente): 5427 en 2015 y 4734 en 2024.'
+    - 'Animales registrados en los libros de la raza: 4160 en 2017 y 3916 en 2023.'
+    - Universos y fuentes distintos — no son comparables entre sí, ni con el efectivo del censo de 2019 anterior.
+    sources:
+    - label: Presentación DGAV, 10/03/2026 (diapositiva 17; datos IFAP/Ruralbit)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Evolución de las razas autóctonas 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Cría
   summary: Cómo y dónde se cría.

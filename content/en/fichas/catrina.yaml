@@ -12,8 +12,11 @@ sections:
   blocks:
   - title: A breed of the island
     paras:
-    - The Catrina is rooted in Terceira and differs from the island's other cattle populations, in particular from fighting cattle. Although it was used in bullfighting events, its skittish temperament, shaped by freedom and neglect, sets it apart both from the Brava breed and from the island's tame oxen. The sheet estimates that the Portuguese breeds taken to the islands around 1427 form the genetic base of Azorean cattle.
-    - The name only appears in the early twentieth century, but it was already known in the island's rural world as a synonym for local, corral or "upland" cattle, because it lived in the high areas and was penned daily for milking. There are several theories about the name; one links it to a bull called "Catrina Velho", whose offspring had a white patch near the groin.
+    - The Catrina is rooted in Terceira and differs from the island's other cattle populations, in particular from fighting cattle. Although it was used in bullfighting events, its skittish temperament,
+      shaped by freedom and neglect, sets it apart both from the Brava breed and from the island's tame oxen. The sheet estimates that the Portuguese breeds taken to the islands around 1427 form the genetic
+      base of Azorean cattle.
+    - The name only appears in the early twentieth century, but it was already known in the island's rural world as a synonym for local, corral or "upland" cattle, because it lived in the high areas and
+      was penned daily for milking. There are several theories about the name; one links it to a bull called "Catrina Velho", whose offspring had a white patch near the groin.
     sources: &id001
     - label: Ficha da raça Catrina (DGAV, Livros Genealógicos)
       url: https://www.dgav.pt/wp-content/uploads/2022/11/Catrina.pdf
@@ -23,7 +26,9 @@ sections:
   blocks:
   - title: How to recognise it
     paras:
-    - 'It is a small animal with a long, lean profile, agile and well muscled but without much fat, with hard hooves. Coat colour varies: red or black brindle, black, thousand-flower roan, red or black piebald and striped brown, often with a clearly defined white blaze on the forehead and sometimes on the groin. The head is large and pyramidal, with elliptical-section horns, off-white with black tips. The temperament is nervous and the breed is very hardy.'
+    - 'It is a small animal with a long, lean profile, agile and well muscled but without much fat, with hard hooves. Coat colour varies: red or black brindle, black, thousand-flower roan, red or black
+      piebald and striped brown, often with a clearly defined white blaze on the forehead and sometimes on the groin. The head is large and pyramidal, with elliptical-section horns, off-white with black
+      tips. The temperament is nervous and the breed is very hardy.'
     sources: *id001
 - id: territorio
   title: Territory
@@ -37,6 +42,13 @@ sections:
     paras:
     - About 39 purebred females and 12 registered males. The sheet gives no reference year, so we do not assume one; it is a breed with a very small herd.
     sources: *id001
+  - title: Other official series
+    paras:
+    - 'Animals registered in the breed''s books: 36 in 2021 and 46 in 2023.'
+    - Different universes and sources — not comparable with each other, nor with the 2019 census herd above.
+    sources:
+    - label: DGAV — Evolution of native breeds 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Rearing
   summary: How and where it is reared.

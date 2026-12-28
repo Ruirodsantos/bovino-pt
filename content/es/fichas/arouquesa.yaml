@@ -12,7 +12,9 @@ sections:
   blocks:
   - title: La historia
     paras:
-    - 'La Arouquesa es una raza de montaña. Nunca salió mucho del territorio donde nació: las laderas entre el valle del Vouga y el Duero. El nombre puede venir del uro, el antepasado salvaje de los bovinos, hoy extinto, o de la villa de Arouca; los autores discrepan. En el pasado se reconocían variedades locales, con nombres como Sulanos (S. Pedro do Sul), Paivotos (río Paiva), Caramuleiros (sierra del Caramulo) y Canaveses (Marco de Canaveses y Baião).'
+    - 'La Arouquesa es una raza de montaña. Nunca salió mucho del territorio donde nació: las laderas entre el valle del Vouga y el Duero. El nombre puede venir del uro, el antepasado salvaje de los bovinos,
+      hoy extinto, o de la villa de Arouca; los autores discrepan. En el pasado se reconocían variedades locales, con nombres como Sulanos (S. Pedro do Sul), Paivotos (río Paiva), Caramuleiros (sierra del
+      Caramulo) y Canaveses (Marco de Canaveses y Baião).'
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 14
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -24,14 +26,17 @@ sections:
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Estado del texto
     paras:
-    - Texto original del proyecto, reescrito a partir del Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 14. Ningún párrafo es copia del catálogo. Los hechos se han contrastado con el catálogo; la revisión independiente (ChatGPT/especialista) está pendiente. Todas las cifras y estados de conservación son los del catálogo de 2019, no efectivos actuales; faltan por localizar datos oficiales más recientes.
+    - Texto original del proyecto, reescrito a partir del Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 14. Ningún párrafo es copia del catálogo. Los hechos se han contrastado con
+      el catálogo; la revisión independiente (ChatGPT/especialista) está pendiente. Todas las cifras y estados de conservación son los del catálogo de 2019, no efectivos actuales; faltan por localizar datos
+      oficiales más recientes.
 - id: caracteristicas
   title: Características
   summary: Cómo se reconoce al animal.
   blocks:
   - title: Cómo se reconoce
     paras:
-    - Es una raza de porte pequeño a mediano, de formas redondeadas y expresión dócil pero viva. El pelo es castaño, del tono pajizo al cerezo, más oscuro alrededor de los ojos y de las orejas. Los cuernos tienen forma de lira baja, claros en la mayor parte de su longitud y con las puntas oscuras.
+    - Es una raza de porte pequeño a mediano, de formas redondeadas y expresión dócil pero viva. El pelo es castaño, del tono pajizo al cerezo, más oscuro alrededor de los ojos y de las orejas. Los cuernos
+      tienen forma de lira baja, claros en la mayor parte de su longitud y con las puntas oscuras.
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 14
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -51,13 +56,24 @@ sections:
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 14
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Otras series oficiales
+    paras:
+    - 'Hembras de más de 2 años (continente): 5377 en 2015 y 4281 en 2024.'
+    - 'Animales registrados en los libros de la raza: 4942 en 2017 y 4418 en 2023.'
+    - Universos y fuentes distintos — no son comparables entre sí, ni con el efectivo del censo de 2019 anterior.
+    sources:
+    - label: Presentación DGAV, 10/03/2026 (diapositiva 17; datos IFAP/Ruralbit)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Evolución de las razas autóctonas 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Cría
   summary: Cómo y dónde se cría.
   blocks:
   - title: Cómo se cría
     paras:
-    - 'Vive de los pastos pobres de la sierra y de los brotes de tojo, carqueja, retama y roble. Los sistemas varían: pastoreo en terrenos baldíos comunales (raro hoy), estabulación permanente, estabulación solo en invierno o un régimen semiextensivo en el que los animales solo duermen en el establo. El catálogo destaca tres aptitudes: la carne, el trabajo y la leche.'
+    - 'Vive de los pastos pobres de la sierra y de los brotes de tojo, carqueja, retama y roble. Los sistemas varían: pastoreo en terrenos baldíos comunales (raro hoy), estabulación permanente, estabulación
+      solo en invierno o un régimen semiextensivo en el que los animales solo duermen en el establo. El catálogo destaca tres aptitudes: la carne, el trabajo y la leche.'
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 14
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -67,21 +83,38 @@ sections:
   blocks:
   - title: La carne
     paras:
-    - La descripción de la carne de esta raza (color, grasa, maduración, cortes) aún no se ha confirmado en una fuente. No la publicamos hasta que haya una referencia.
-    status: en investigación
+    - La Carne Arouquesa DOP se obtiene de animales de raza Arouquesa, criados según métodos tradicionales de aprovechamiento de los pastos. Cuando hace falta alimento suplementario solo se usan productos
+      naturales, y el crecimiento no debe ser excesivamente rápido. Se admiten las categorías vitela, novilho, boi y vaca. La DGADR indica pesos adultos en vivo de unos 750 a 900 kg en los machos y de 360
+      a 430 kg en las hembras.
+    sources:
+    - label: DGADR — Carne Arouquesa DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/74-carne-arouquesa-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_CARNE_AROUQUESA_analise.pdf
 - id: certificacao
   title: Certificación
   summary: Certificación y reconocimientos.
   blocks:
-  - title: Certificación
+  - title: Carne DOP
     paras:
-    - 'Estado de DOP/IGP y otros reconocimientos de esta raza: pendiente de confirmar en la lista oficial de la DGADR y en eAmbrosia.'
-    status: en investigación
+    - 'Carne Arouquesa DOP (eAmbrosia EUGI00000013245). Zona de unos 3.240 km², en los distritos de Aveiro (Arouca, Castelo de Paiva, Sever do Vouga, Vale de Cambra y partes de otros municipios), Braga
+      (parte de Celorico de Basto), Oporto (Baião y partes de Amarante y Marco de Canaveses) y Viseu (Castro Daire, Cinfães, Oliveira de Frades, São Pedro do Sul, Vouzela y partes de otros municipios).
+      Organismo certificador: CERTIS — Controlo e Certificação, Lda.'
+    - 'La DOP certifica la carne que cumple el pliego de condiciones, no la raza en sí: animales de la raza fuera de ese pliego, o carne sin certificar, no son DOP.'
+    sources:
+    - label: DGADR — Carne Arouquesa DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/74-carne-arouquesa-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_CARNE_AROUQUESA_analise.pdf
 - id: onde
-  title: Dónde encontrar
-  summary: Dónde encontrar.
+  title: Dónde encontrarla
+  summary: Dónde encontrarla.
   blocks:
-  - title: Dónde encontrar
+  - title: Agrupación de productores
     paras:
-    - 'Puntos de venta, productores y asociación de criadores: pendiente de investigar. No indicamos puntos de venta ni precios que no hayamos verificado.'
-    status: en investigación
+    - La agrupación de productores de la DOP es ANCRA — Associação Nacional dos Criadores da Raça Arouquesa. La ficha de la DGADR no publica contactos.
+    sources:
+    - label: DGADR — Carne Arouquesa DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/74-carne-arouquesa-dop
+    - label: Caderno de especificações (DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_CARNE_AROUQUESA_analise.pdf

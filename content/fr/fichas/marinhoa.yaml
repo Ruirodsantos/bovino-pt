@@ -12,7 +12,10 @@ sections:
   blocks:
   - title: L’histoire
     paras:
-    - La Marinhoa est liée aux « marinhas » de la Beira Litoral, les terres basses et fertiles de l’estuaire du Vouga, du Cértima et de l’Antuã. C’était un animal puissant, haut sur pattes, idéal pour la culture du riz, pour la récolte du moliço dans la ria et pour l’Arte Xávega. Elle était présente dans presque toutes les maisons et a aidé à fixer les populations dans les villages d’une région de petites parcelles. La mécanisation a réduit le travail des animaux, et le bassin laitier qui s’est développé dans la région a remplacé de nombreuses Marinhoas par des vaches laitières. Elle a survécu parce que beaucoup de familles ont gardé quelques exemplaires comme complément économique.
+    - La Marinhoa est liée aux « marinhas » de la Beira Litoral, les terres basses et fertiles de l’estuaire du Vouga, du Cértima et de l’Antuã. C’était un animal puissant, haut sur pattes, idéal pour la
+      culture du riz, pour la récolte du moliço dans la ria et pour l’Arte Xávega. Elle était présente dans presque toutes les maisons et a aidé à fixer les populations dans les villages d’une région de
+      petites parcelles. La mécanisation a réduit le travail des animaux, et le bassin laitier qui s’est développé dans la région a remplacé de nombreuses Marinhoas par des vaches laitières. Elle a survécu
+      parce que beaucoup de familles ont gardé quelques exemplaires comme complément économique.
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 38
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -24,14 +27,17 @@ sections:
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: État du texte
     paras:
-    - Texte original du projet, réécrit à partir du Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 38. Aucun paragraphe n’est une copie du catalogue. Les faits ont été confrontés au catalogue ; la relecture indépendante (ChatGPT/spécialiste) est en attente. Tous les chiffres et statuts de conservation sont ceux du catalogue de 2019, et non des effectifs actuels ; des données officielles plus récentes restent à trouver.
+    - Texte original du projet, réécrit à partir du Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 38. Aucun paragraphe n’est une copie du catalogue. Les faits ont été confrontés
+      au catalogue ; la relecture indépendante (ChatGPT/spécialiste) est en attente. Tous les chiffres et statuts de conservation sont ceux du catalogue de 2019, et non des effectifs actuels ; des données
+      officielles plus récentes restent à trouver.
 - id: caracteristicas
   title: Caractéristiques
   summary: Comment reconnaître l’animal.
   blocks:
   - title: Comment la reconnaître
     paras:
-    - 'C’est un animal de grand gabarit : environ 135 cm de hauteur au garrot, et 600 à 700 kg chez les femelles adultes, 900 à 1000 kg chez les mâles. La robe est jaune, dans des tons de paille, parfois tirant davantage sur le cerise, avec des poils plus foncés sur le bord des oreilles, au fanon, autour des yeux et au bout de la queue. Elle est docile et facile à manier.'
+    - 'C’est un animal de grand gabarit : environ 135 cm de hauteur au garrot, et 600 à 700 kg chez les femelles adultes, 900 à 1000 kg chez les mâles. La robe est jaune, dans des tons de paille, parfois
+      tirant davantage sur le cerise, avec des poils plus foncés sur le bord des oreilles, au fanon, autour des yeux et au bout de la queue. Elle est docile et facile à manier.'
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 38
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -51,13 +57,24 @@ sections:
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 38
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Autres séries officielles
+    paras:
+    - 'Femelles de plus de 2 ans (continent) : 1 402 en 2015 et 1 024 en 2024.'
+    - 'Animaux inscrits dans les livres de la race : 1 343 en 2017 et 1 133 en 2023.'
+    - Univers et sources différents — non comparables entre eux, ni avec l'effectif du recensement de 2019 ci-dessus.
+    sources:
+    - label: Présentation DGAV, 10/03/2026 (diapositive 17 ; données IFAP/Ruralbit)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Évolution des races autochtones 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Élevage
   summary: Comment et où on l’élève.
   blocks:
   - title: Comment on l’élève
     paras:
-    - 'Le système le plus traditionnel est l’élevage intensif en plein air : pâturage quelques mois par an et retour quotidien à l’étable. L’alimentation repose sur des pâturages naturels ou semés, complétés par des céréales, des pailles et des légumineuses.'
+    - 'Le système le plus traditionnel est l’élevage intensif en plein air : pâturage quelques mois par an et retour quotidien à l’étable. L’alimentation repose sur des pâturages naturels ou semés, complétés
+      par des céréales, des pailles et des légumineuses.'
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 38
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf

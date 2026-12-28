@@ -12,20 +12,27 @@ sections:
   blocks:
   - title: La historia
     paras:
-    - 'El nombre viene de Miranda do Douro y de las Terras de Miranda, el centro desde donde la raza se extendió. Su origen remoto se discute: hay quien la hace descender del bovino salvaje, quien la vincula a un tronco centroeuropeo de cabeza cóncava, y quien habla de una mezcla. En los siglos XIX y XX se distinguieron tres tipos: la Mirandesa propiamente dicha (municipios de Miranda do Douro, Mogadouro y Vimioso), la Bragancesa, más oscura y lechera (Bragança y Vinhais), y la Beiroa, más clara (Beiras). Hoy ya ni siquiera se ve el pelaje más oscuro de la Bragancesa. A partir de la década de 1970, la mecanización y las razas exóticas hicieron retroceder a la Mirandesa, hasta quedar, a comienzos de los años 90, casi solo en su solar. Después, el efectivo fue disminuyendo en el solar y creciendo fuera de él, sobre todo en el Alentejo y en las Beiras.'
+    - 'El nombre viene de Miranda do Douro y de las Terras de Miranda, el centro desde donde la raza se extendió. Su origen remoto se discute: hay quien la hace descender del bovino salvaje, quien la vincula
+      a un tronco centroeuropeo de cabeza cóncava, y quien habla de una mezcla. En los siglos XIX y XX se distinguieron tres tipos: la Mirandesa propiamente dicha (municipios de Miranda do Douro, Mogadouro
+      y Vimioso), la Bragancesa, más oscura y lechera (Bragança y Vinhais), y la Beiroa, más clara (Beiras). Hoy ya ni siquiera se ve el pelaje más oscuro de la Bragancesa. A partir de la década de 1970,
+      la mecanización y las razas exóticas hicieron retroceder a la Mirandesa, hasta quedar, a comienzos de los años 90, casi solo en su solar. Después, el efectivo fue disminuyendo en el solar y creciendo
+      fuera de él, sobre todo en el Alentejo y en las Beiras.'
     sources:
     - label: Catálogo Oficial de Razas Autóctonas Portuguesas (DGAV/CAP, 2019), p. 54
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Estado del texto
     paras:
-    - Texto original del proyecto, reescrito a partir del Catálogo Oficial de Razas Autóctonas Portuguesas (DGAV/CAP, 2019), p. 54. Ningún párrafo es copia del catálogo. Los hechos se contrastaron con el catálogo; la revisión independiente (ChatGPT/especialista) está pendiente. Todas las cifras y estados de conservación son los del catálogo de 2019, no efectivos actuales; datos oficiales más recientes por buscar.
+    - Texto original del proyecto, reescrito a partir del Catálogo Oficial de Razas Autóctonas Portuguesas (DGAV/CAP, 2019), p. 54. Ningún párrafo es copia del catálogo. Los hechos se contrastaron con el
+      catálogo; la revisión independiente (ChatGPT/especialista) está pendiente. Todas las cifras y estados de conservación son los del catálogo de 2019, no efectivos actuales; datos oficiales más recientes
+      por buscar.
 - id: caracteristicas
   title: Características
   summary: Cómo se reconoce al animal.
   blocks:
   - title: Cómo se reconoce
     paras:
-    - 'Es un animal grande: las vacas pesan unos 500 kg y los toros 900 kg. El pelaje es rubio en el dorso y en la marrafa y se oscurece hasta el negro en las extremidades. Los machos son más oscuros; las crías, uniformemente rubias. Los cuernos son blanquecinos, oscurecidos en la punta.'
+    - 'Es un animal grande: las vacas pesan unos 500 kg y los toros 900 kg. El pelaje es rubio en el dorso y en la marrafa y se oscurece hasta el negro en las extremidades. Los machos son más oscuros; las
+      crías, uniformemente rubias. Los cuernos son blanquecinos, oscurecidos en la punta.'
     sources:
     - label: Catálogo Oficial de Razas Autóctonas Portuguesas (DGAV/CAP, 2019), p. 54
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -45,13 +52,25 @@ sections:
     sources:
     - label: Catálogo Oficial de Razas Autóctonas Portuguesas (DGAV/CAP, 2019), p. 54
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Otras series oficiales
+    paras:
+    - 'Hembras de más de 2 años (continente): 5493 en 2015 y 4528 en 2024.'
+    - 'Animales registrados en los libros de la raza: 5622 en 2017 y 4715 en 2023.'
+    - Universos y fuentes distintos — no son comparables entre sí, ni con el efectivo del censo de 2019 anterior.
+    sources:
+    - label: Presentación DGAV, 10/03/2026 (diapositiva 17; datos IFAP/Ruralbit)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Evolución de las razas autóctonas 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Cría
   summary: Cómo y dónde se cría.
   blocks:
   - title: Cómo se cría
     paras:
-    - 'Coexisten dos sistemas: la semiestabulación tradicional y el sistema extensivo, que es el único fuera del solar y está creciendo dentro de él. En el extensivo, los terneros andan con las madres en pastoreo hasta los 5 a 7 meses; después se destetan y se ceban con henos y cereales de la propia explotación. El catálogo menciona la Denominación de Origen Protegida «Carne Mirandesa», que se confirmará en eAmbrosia.'
+    - 'Coexisten dos sistemas: la semiestabulación tradicional y el sistema extensivo, que es el único fuera del solar y está creciendo dentro de él. En el extensivo, los terneros andan con las madres en
+      pastoreo hasta los 5 a 7 meses; después se destetan y se ceban con henos y cereales de la propia explotación. El catálogo menciona la Denominación de Origen Protegida «Carne Mirandesa», que se confirmará
+      en eAmbrosia.'
     sources:
     - label: Catálogo Oficial de Razas Autóctonas Portuguesas (DGAV/CAP, 2019), p. 54
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -61,21 +80,38 @@ sections:
   blocks:
   - title: La carne
     paras:
-    - La descripción de la carne de esta raza (color, grasa, maduración, cortes) aún no se ha confirmado en fuente. No la publicamos hasta que haya referencia.
-    status: en investigación
+    - 'La Carne Mirandesa DOP procede de animales de raza Mirandesa inscritos en el Libro de Nacimientos de la raza y nacidos, criados, sacrificados y despiezados en la zona delimitada. La alimentación
+      se basa en el pasto y todo el alimento debe ser de la zona; el importado solo se admite en caso de escasez y nunca por encima del 50 % de la materia seca anual. El pliego, en su versión modificada
+      en 2024, fija cinco categorías: mamona (5 a 9 meses), vitelo (10 a 12 meses), novilho (13 a 30 meses), vaca (31 a 120 meses) y toro (31 a 96 meses). La maduración es de 2 días en los cuartos delanteros
+      y 4 en los traseros.'
+    sources:
+    - label: DGADR — Carne Mirandesa DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/235-carne-mirandesa-dop
+    - label: Caderno de especificações (alteração 2024, DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carne_Mirandesa_171024.pdf
 - id: certificacao
   title: Certificación
   summary: Certificación y reconocimientos.
   blocks:
-  - title: Certificación
+  - title: Carne DOP
     paras:
-    - 'Estado de DOP/IGP y otros reconocimientos de esta raza: por confirmar en la lista oficial de la DGADR y en eAmbrosia.'
-    status: en investigación
+    - 'Carne Mirandesa DOP, registrada en la UE (eAmbrosia EUGI00000013078). Zona delimitada: Bragança, Macedo de Cavaleiros, Miranda do Douro, Mogadouro, Vimioso y Vinhais. Organismo certificador: Tradição
+      e Qualidade — Associação Interprofissional para Produtores Agro-Alimentares de Trás-os-Montes.'
+    - 'La DOP certifica la carne que cumple el pliego de condiciones, no la raza en sí: animales de la raza fuera de ese pliego, o carne sin certificar, no son DOP.'
+    sources:
+    - label: DGADR — Carne Mirandesa DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/235-carne-mirandesa-dop
+    - label: Caderno de especificações (alteração 2024, DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carne_Mirandesa_171024.pdf
 - id: onde
-  title: Dónde encontrar
-  summary: Dónde encontrar.
+  title: Dónde encontrarla
+  summary: Dónde encontrarla.
   blocks:
-  - title: Dónde encontrar
+  - title: Agrupación de productores
     paras:
-    - 'Puntos de venta, productores y asociación de criadores: por investigar. No indicamos puntos de venta ni precios que no hayamos verificado.'
-    status: en investigación
+    - La agrupación de productores de la DOP es AGROPEMA — Cooperativa Agro-Pecuária Mirandesa, S.C.R.L. La ficha de la DGADR no publica contactos.
+    sources:
+    - label: DGADR — Carne Mirandesa DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/235-carne-mirandesa-dop
+    - label: Caderno de especificações (alteração 2024, DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carne_Mirandesa_171024.pdf

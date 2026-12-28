@@ -19,8 +19,10 @@ sections:
   blocks:
   - title: Origin of the breed
     paras:
-    - During the settlement of the Azores in the 15th century, cattle arrived from several regions of the mainland. On Terceira, the first settlers came from the Minho and the Algarve and brought the animals they knew. Isolation and island life gradually shaped a reddish type, the «raça da terra» (local breed), from which the Ramo Grande emerged.
-    - The sources do not name exactly the same founding breeds. The official catalogue mentions the Alentejana, Mirandesa, Minhota and Algarvia. The specification document cites a 1943 study (Leitão and others) naming the Minhota, Alentejana, Mirandesa and Flamenga, with the main role for the Alentejana. The name comes from an area of Terceira.
+    - During the settlement of the Azores in the 15th century, cattle arrived from several regions of the mainland. On Terceira, the first settlers came from the Minho and the Algarve and brought the animals
+      they knew. Isolation and island life gradually shaped a reddish type, the «raça da terra» (local breed), from which the Ramo Grande emerged.
+    - The sources do not name exactly the same founding breeds. The official catalogue mentions the Alentejana, Mirandesa, Minhota and Algarvia. The specification document cites a 1943 study (Leitão and
+      others) naming the Minhota, Alentejana, Mirandesa and Flamenga, with the main role for the Alentejana. The name comes from an area of Terceira.
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP), p. 62
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -34,7 +36,8 @@ sections:
       url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/1080-carne-ramo-grande-dop
   - title: Cultural importance
     paras:
-    - The animals were treated almost as members of the family and are tied to the Holy Spirit (Espírito Santo) festivals and the ethnographic parades of the islands. Ramo Grande beef was traditionally the preferred meat for the dishes served at the «funções» of the Holy Spirit, and each island and locality has its own recipes.
+    - The animals were treated almost as members of the family and are tied to the Holy Spirit (Espírito Santo) festivals and the ethnographic parades of the islands. Ramo Grande beef was traditionally
+      the preferred meat for the dishes served at the «funções» of the Holy Spirit, and each island and locality has its own recipes.
     sources:
     - label: Carne Ramo Grande DOP (DGADR)
       url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/1080-carne-ramo-grande-dop
@@ -48,7 +51,8 @@ sections:
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Historical documentation
     paras:
-    - The bibliography of the specification document cites texts by Gaspar Frutuoso (16th century), Bettencourt (1887) and Bruges (1915), who records oxen sent to the Lisbon abattoir at four to five years old.
+    - The bibliography of the specification document cites texts by Gaspar Frutuoso (16th century), Bettencourt (1887) and Bruges (1915), who records oxen sent to the Lisbon abattoir at four to five years
+      old.
     - 'Under research: read the original works before quoting them directly.'
     status: under research
     sources:
@@ -60,7 +64,8 @@ sections:
   blocks:
   - title: How to recognise it
     paras:
-    - 'The catalogue describes animals of very large stature, with a strong skeleton and broad joints and a more developed forequarter, which is tied to the breed''s exceptional working qualities. The coat is red, more or less intense: on Terceira «vermelho flavo» (yellowish red) dominates, on São Jorge «vermelho cereja» (cherry red).'
+    - 'The catalogue describes animals of very large stature, with a strong skeleton and broad joints and a more developed forequarter, which is tied to the breed''s exceptional working qualities. The coat
+      is red, more or less intense: on Terceira «vermelho flavo» (yellowish red) dominates, on São Jorge «vermelho cereja» (cherry red).'
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP), p. 62
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -74,29 +79,40 @@ sections:
   blocks:
   - title: Where it is raised
     paras:
-    - 'The homeland of the breed is Terceira island, in Praia da Vitória. The specification document says that São Jorge has the largest population. The PDO area covers the nine islands: Santa Maria, São Miguel, Terceira, Graciosa, São Jorge, Pico, Faial, Flores and Corvo.'
+    - 'The homeland of the breed is Terceira island, in Praia da Vitória. The specification document says that São Jorge has the largest population. The PDO area covers the nine islands: Santa Maria, São
+      Miguel, Terceira, Graciosa, São Jorge, Pico, Faial, Flores and Corvo.'
     sources:
     - label: Caderno de especificações (DGADR)
       url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Ramo_Grande_DOP.pdf
   - title: Climate and soil
     paras:
-    - The document describes a temperate maritime climate with small temperature ranges, high humidity and rainfall, and volcanic soils of loam, sandy-loam or clay-loam texture, rich in organic matter and potassium. Pasture is available all 365 days of the year.
+    - The document describes a temperate maritime climate with small temperature ranges, high humidity and rainfall, and volcanic soils of loam, sandy-loam or clay-loam texture, rich in organic matter and
+      potassium. Pasture is available all 365 days of the year.
     sources:
     - label: Caderno de especificações (DGADR)
       url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Ramo_Grande_DOP.pdf
+  - title: Other official series
+    paras:
+    - 'Animals registered in the breed''s books: 1,467 in 2017 and 1,440 in 2023.'
+    - Different universes and sources — not comparable with each other, nor with the 2019 census herd above.
+    sources:
+    - label: DGAV — Evolution of native breeds 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Rearing and feeding
   summary: Grazing almost all year, with supplements when the grass is not enough.
   blocks:
   - title: Pasture
     paras:
-    - The basis is direct grazing on permanent or improved grass and legume pastures, including perennial ryegrass (Lolium perenne), Italian ryegrass (Lolium multiflorum), white clover (Trifolium repens), red clover (Trifolium pratense) and cock's-foot (Dactylis glomerata).
+    - The basis is direct grazing on permanent or improved grass and legume pastures, including perennial ryegrass (Lolium perenne), Italian ryegrass (Lolium multiflorum), white clover (Trifolium repens),
+      red clover (Trifolium pratense) and cock's-foot (Dactylis glomerata).
     sources:
     - label: Caderno de especificações (DGADR)
       url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Ramo_Grande_DOP.pdf
   - title: Calves
     paras:
-    - They suckle their mothers' milk for at least three months, graze with their mothers and are weaned at 6–7 months. Breeders try to match the spring grass peaks to the animals' needs, so calving is concentrated from February to May.
+    - They suckle their mothers' milk for at least three months, graze with their mothers and are weaned at 6–7 months. Breeders try to match the spring grass peaks to the animals' needs, so calving is
+      concentrated from February to May.
     sources:
     - label: Caderno de especificações (DGADR)
       url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Ramo_Grande_DOP.pdf
@@ -121,7 +137,9 @@ sections:
   blocks:
   - title: What the meat is like
     paras:
-    - The colour is bright red and darkens with air exposure and with the animal's age. The texture is firm, because of the connective tissue between fibre bundles, and the smell is aromatic. The fat is well distributed (under the skin, in the cavity, between and within the muscles), pearly white, firm once the carcass has chilled and not greasy to the touch. The document describes it as tender, juicy and flavourful, and considers vitelão and novilho the most tender.
+    - The colour is bright red and darkens with air exposure and with the animal's age. The texture is firm, because of the connective tissue between fibre bundles, and the smell is aromatic. The fat is
+      well distributed (under the skin, in the cavity, between and within the muscles), pearly white, firm once the carcass has chilled and not greasy to the touch. The document describes it as tender,
+      juicy and flavourful, and considers vitelão and novilho the most tender.
     sources:
     - label: Caderno de especificações (DGADR)
       url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Ramo_Grande_DOP.pdf
@@ -162,13 +180,15 @@ sections:
       url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Ramo_Grande_DOP.pdf
   - title: Carcass classification
     paras:
-    - For novilho, touro and castrado, conformation classes S, E, U, R and O are accepted; for the other categories class P is also accepted, taking the breed's morphology and husbandry into account. Carcasses with fat cover class 1 are not admitted.
+    - For novilho, touro and castrado, conformation classes S, E, U, R and O are accepted; for the other categories class P is also accepted, taking the breed's morphology and husbandry into account. Carcasses
+      with fat cover class 1 are not admitted.
     sources:
     - label: Caderno de especificações (DGADR)
       url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Ramo_Grande_DOP.pdf
   - title: Cutting and presentation
     paras:
-    - Deboning may only take place between 48 and 144 hours after slaughter, to ensure the necessary chilling. The meat may be presented as carcasses, half-carcasses, quarters, whole or sliced cuts and packaged minced meat, always bearing «CARNE RAMO GRANDE – DENOMINAÇÃO DE ORIGEM PROTEGIDA» or «CARNE RAMO GRANDE DOP».
+    - Deboning may only take place between 48 and 144 hours after slaughter, to ensure the necessary chilling. The meat may be presented as carcasses, half-carcasses, quarters, whole or sliced cuts and
+      packaged minced meat, always bearing «CARNE RAMO GRANDE – DENOMINAÇÃO DE ORIGEM PROTEGIDA» or «CARNE RAMO GRANDE DOP».
     sources:
     - label: Caderno de especificações (DGADR)
       url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Ramo_Grande_DOP.pdf
@@ -182,7 +202,8 @@ sections:
   blocks:
   - title: What a PDO is
     paras:
-    - 'A Protected Designation of Origin is the European scheme with the strongest link to place: according to the European Commission, every part of production, processing and preparation must take place in the region. For a PGI, one stage is enough.'
+    - 'A Protected Designation of Origin is the European scheme with the strongest link to place: according to the European Commission, every part of production, processing and preparation must take place
+      in the region. For a PGI, one stage is enough.'
     sources:
     - label: Comissão Europeia — Geographical indications and quality schemes explained
       url: https://agriculture.ec.europa.eu/farming/geographical-indications-and-quality-schemes/geographical-indications-and-quality-schemes-explained_en
@@ -203,20 +224,23 @@ sections:
       url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/1080-carne-ramo-grande-dop
   - title: Specification document (caderno de especificações)
     paras:
-    - The official document describes the product, the area, proof of origin, production method, slaughter, labelling and the link to the environment. It classifies the product in class 1.1 (fresh meat and offal) under Annex XI of Implementing Regulation (EU) No 668/2014. The document we read does not state its own version or date.
+    - The official document describes the product, the area, proof of origin, production method, slaughter, labelling and the link to the environment. It classifies the product in class 1.1 (fresh meat
+      and offal) under Annex XI of Implementing Regulation (EU) No 668/2014. The document we read does not state its own version or date.
     sources:
     - label: Caderno de especificações Carne Ramo Grande DOP (PDF, DGADR)
       url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Ramo_Grande_DOP.pdf
   - title: Responsible bodies
     list:
     - 'Producer group: Associação de Criadores de Bovinos da Raça Ramo Grande (Ramo Grande Cattle Breeders'' Association).'
-    - 'Control and certification: IAMA, IPR (Institute for Food and Agricultural Markets), according to DGADR. The specification document speaks of a body to which the competent authority delegates these functions, without naming it.'
+    - 'Control and certification: IAMA, IPR (Institute for Food and Agricultural Markets), according to DGADR. The specification document speaks of a body to which the competent authority delegates these
+      functions, without naming it.'
     sources:
     - label: Carne Ramo Grande DOP (DGADR)
       url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/1080-carne-ramo-grande-dop
   - title: Control and traceability
     paras:
-    - Producers commit in writing to the managing group to follow the specification and to place the whole holding under control. Registration in the herd book and slaughter in abattoirs within the area make it possible to trace the origin.
+    - Producers commit in writing to the managing group to follow the specification and to place the whole holding under control. Registration in the herd book and slaughter in abattoirs within the area
+      make it possible to trace the origin.
     sources:
     - label: Caderno de especificações (DGADR)
       url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Ramo_Grande_DOP.pdf

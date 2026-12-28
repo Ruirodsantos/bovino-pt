@@ -12,27 +12,34 @@ sections:
   blocks:
   - title: L’histoire
     paras:
-    - 'L’Algarvia est un cas rare : en 2004, le rapport national sur les ressources génétiques animales l’a classée parmi les races disparues au Portugal au XXe siècle. La raison tenait à la pratique des éleveurs : croiser les vaches avec des races comme la Limousine et la Charolaise pour obtenir des veaux à croissance rapide, appelés « chamuscos ». Au fil des générations, les animaux de race pure ont disparu.'
-    - En 2005, un projet de récupération a commencé. Il a retrouvé 43 femelles et 4 mâles, avec une variabilité suffisante pour représenter une population génétiquement distincte des autres races autochtones du sud.
+    - 'L’Algarvia est un cas rare : en 2004, le rapport national sur les ressources génétiques animales l’a classée parmi les races disparues au Portugal au XXe siècle. La raison tenait à la pratique des
+      éleveurs : croiser les vaches avec des races comme la Limousine et la Charolaise pour obtenir des veaux à croissance rapide, appelés « chamuscos ». Au fil des générations, les animaux de race pure
+      ont disparu.'
+    - En 2005, un projet de récupération a commencé. Il a retrouvé 43 femelles et 4 mâles, avec une variabilité suffisante pour représenter une population génétiquement distincte des autres races autochtones
+      du sud.
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 10
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Aujourd’hui
     paras:
-    - Le livre généalogique des adultes ne comptait, en 2019, que 2 mâles et 2 femelles en lignée pure, chez 3 éleveurs. C’est le plus petit effectif de toutes les races bovines autochtones enregistrées, ce qui justifie son classement parmi les races gravement menacées.
+    - Le livre généalogique des adultes ne comptait, en 2019, que 2 mâles et 2 femelles en lignée pure, chez 3 éleveurs. C’est le plus petit effectif de toutes les races bovines autochtones enregistrées,
+      ce qui justifie son classement parmi les races gravement menacées.
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 10
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: État du texte
     paras:
-    - Texte original du projet, réécrit à partir du Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 10. Aucun paragraphe n’est une copie du catalogue. Les faits ont été vérifiés avec le catalogue ; la relecture indépendante (ChatGPT/spécialiste) est en attente. Tous les chiffres et statuts de conservation sont ceux du catalogue de 2019, et non des effectifs actuels ; des données officielles plus récentes restent à rechercher.
+    - Texte original du projet, réécrit à partir du Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 10. Aucun paragraphe n’est une copie du catalogue. Les faits ont été vérifiés
+      avec le catalogue ; la relecture indépendante (ChatGPT/spécialiste) est en attente. Tous les chiffres et statuts de conservation sont ceux du catalogue de 2019, et non des effectifs actuels ; des
+      données officielles plus récentes restent à rechercher.
 - id: caracteristicas
   title: Caractéristiques
   summary: Comment reconnaître l’animal.
   blocks:
   - title: Comment la reconnaître
     paras:
-    - Robe uniforme, rouge ou brune, à poil court. La tête est grande et de forme pyramidale ; les cornes, peu développées, poussent vers l’arrière et sur les côtés, en spirale. Les membres sont courts et solides.
+    - Robe uniforme, rouge ou brune, à poil court. La tête est grande et de forme pyramidale ; les cornes, peu développées, poussent vers l’arrière et sur les côtés, en spirale. Les membres sont courts
+      et solides.
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 10
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -52,13 +59,24 @@ sections:
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 10
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Autres séries officielles
+    paras:
+    - 'Femelles de plus de 2 ans (continent) : 4 en 2015 et 29 en 2024.'
+    - 'Animaux inscrits dans les livres de la race : 8 en 2017 et 42 en 2023.'
+    - Univers et sources différents — non comparables entre eux, ni avec l'effectif du recensement de 2019 ci-dessus.
+    sources:
+    - label: Présentation DGAV, 10/03/2026 (diapositive 17 ; données IFAP/Ruralbit)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Évolution des races autochtones 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Élevage
   summary: Comment et où elle est élevée.
   blocks:
   - title: Comment elle est élevée
     paras:
-    - Le berceau traditionnel s’étend d’Aljezur et du plateau de Monchique, en passant par le Barrocal, jusqu’à la commune de Castro Marim et à la rive droite du Guadiana. C’est une race rustique, élevée en pâturage continu sur végétation spontanée, adaptée aux sols pauvres.
+    - Le berceau traditionnel s’étend d’Aljezur et du plateau de Monchique, en passant par le Barrocal, jusqu’à la commune de Castro Marim et à la rive droite du Guadiana. C’est une race rustique, élevée
+      en pâturage continu sur végétation spontanée, adaptée aux sols pauvres.
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 10
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf

@@ -12,26 +12,33 @@ sections:
   blocks:
   - title: L’histoire
     paras:
-    - 'La Cachena a vécu pendant des siècles isolée en haute montagne, en petits effectifs, et n’a reçu un nom dans la littérature officielle qu’en 1981, dans une monographie sur les bovins portugais. Elle aurait évolué à partir des mêmes animaux que ceux qui ont donné la Barrosã, mais sélectionnés par le froid et la rareté : seuls survivaient les plus rustiques, capables de passer des hivers rudes dans la montagne sans aide humaine. L’enregistrement zootechnique a commencé en 1994 et le livre généalogique, qui l’a reconnue comme race autochtone, en 1998. En 2010, l’effectif dépassait à peine 2500 femelles et 140 mâles.'
+    - 'La Cachena a vécu pendant des siècles isolée en haute montagne, en petits effectifs, et n’a reçu un nom dans la littérature officielle qu’en 1981, dans une monographie sur les bovins portugais. Elle
+      aurait évolué à partir des mêmes animaux que ceux qui ont donné la Barrosã, mais sélectionnés par le froid et la rareté : seuls survivaient les plus rustiques, capables de passer des hivers rudes
+      dans la montagne sans aide humaine. L’enregistrement zootechnique a commencé en 1994 et le livre généalogique, qui l’a reconnue comme race autochtone, en 1998. En 2010, l’effectif dépassait à peine
+      2500 femelles et 140 mâles.'
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 26
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Aujourd’hui
     paras:
-    - Le catalogue la considère comme en danger d’extinction. Les animaux sont répartis sur 10 districts et 26 communes, avec une prédominance de Viana do Castelo (Arcos de Valdevez en est le centre), mais aussi un effectif nombreux dans le Sud (Beja et Évora).
+    - Le catalogue la considère comme en danger d’extinction. Les animaux sont répartis sur 10 districts et 26 communes, avec une prédominance de Viana do Castelo (Arcos de Valdevez en est le centre), mais
+      aussi un effectif nombreux dans le Sud (Beja et Évora).
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 26
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: État du texte
     paras:
-    - Texte original du projet, réécrit à partir du Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 26. Aucun paragraphe n’est une copie du catalogue. Les faits ont été vérifiés avec le catalogue ; la relecture indépendante (ChatGPT/spécialiste) est en attente. Tous les chiffres et statuts de conservation sont ceux du catalogue de 2019, et non des effectifs actuels ; des données officielles plus récentes restent à rechercher.
+    - Texte original du projet, réécrit à partir du Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 26. Aucun paragraphe n’est une copie du catalogue. Les faits ont été vérifiés
+      avec le catalogue ; la relecture indépendante (ChatGPT/spécialiste) est en attente. Tous les chiffres et statuts de conservation sont ceux du catalogue de 2019, et non des effectifs actuels ; des
+      données officielles plus récentes restent à rechercher.
 - id: caracteristicas
   title: Caractéristiques
   summary: Comment reconnaître l’animal.
   blocks:
   - title: Comment la reconnaître
     paras:
-    - 'Elle est petite : la hauteur au garrot peut être inférieure à 1,10 m. Les cornes, de section ronde, poussent vers le haut et sur les côtés comme une vis, à l’inverse de la lyre de la Barrosã. La tête est longue, de profil droit. Le poil est brun clair, et en hiver elle se couvre d’un pelage épais.'
+    - 'Elle est petite : la hauteur au garrot peut être inférieure à 1,10 m. Les cornes, de section ronde, poussent vers le haut et sur les côtés comme une vis, à l’inverse de la lyre de la Barrosã. La
+      tête est longue, de profil droit. Le poil est brun clair, et en hiver elle se couvre d’un pelage épais.'
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 26
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -51,6 +58,16 @@ sections:
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 26
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Autres séries officielles
+    paras:
+    - 'Femelles de plus de 2 ans (continent) : 7 015 en 2015 et 8 253 en 2024.'
+    - 'Animaux inscrits dans les livres de la race : 5 623 en 2017 et 7 194 en 2023.'
+    - Univers et sources différents — non comparables entre eux, ni avec l'effectif du recensement de 2019 ci-dessus.
+    sources:
+    - label: Présentation DGAV, 10/03/2026 (diapositive 17 ; données IFAP/Ruralbit)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Évolution des races autochtones 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Élevage
   summary: Comment et où elle est élevée.

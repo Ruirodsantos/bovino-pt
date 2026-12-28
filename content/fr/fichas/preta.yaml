@@ -12,20 +12,26 @@ sections:
   blocks:
   - title: L’histoire
     paras:
-    - À partir du milieu du XIXe siècle, on recense des bovins noirs sous des noms comme « Gado Charnequeiro do Sul do Tejo » et « Gado da Terra ». C’étaient surtout des animaux de trait, appréciés pour leur force, pour leur tolérance à une alimentation pauvre et à un climat extrême, et pour leur fumier, qui fertilisait la terre ; la viande comptait peu. Avec la modernisation agricole, ils ont perdu leur fonction, et dans les années 80 l’arrivée de races exotiques a encore réduit l’effectif, au point que la race a été considérée en voie d’extinction. Elle a survécu grâce à des éleveurs qui ont conservé des noyaux de femelles pures pour produire des croisés.
+    - À partir du milieu du XIXe siècle, on recense des bovins noirs sous des noms comme « Gado Charnequeiro do Sul do Tejo » et « Gado da Terra ». C’étaient surtout des animaux de trait, appréciés pour
+      leur force, pour leur tolérance à une alimentation pauvre et à un climat extrême, et pour leur fumier, qui fertilisait la terre ; la viande comptait peu. Avec la modernisation agricole, ils ont perdu
+      leur fonction, et dans les années 80 l’arrivée de races exotiques a encore réduit l’effectif, au point que la race a été considérée en voie d’extinction. Elle a survécu grâce à des éleveurs qui ont
+      conservé des noyaux de femelles pures pour produire des croisés.
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 58
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: État du texte
     paras:
-    - Texte original du projet, réécrit à partir du Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 58. Aucun paragraphe n’est une copie du catalogue. Les faits ont été confrontés au catalogue ; la relecture indépendante (ChatGPT/spécialiste) est en attente. Tous les chiffres et statuts de conservation sont ceux du catalogue de 2019, et non des effectifs actuels ; des données officielles plus récentes restent à trouver.
+    - Texte original du projet, réécrit à partir du Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 58. Aucun paragraphe n’est une copie du catalogue. Les faits ont été confrontés
+      au catalogue ; la relecture indépendante (ChatGPT/spécialiste) est en attente. Tous les chiffres et statuts de conservation sont ceux du catalogue de 2019, et non des effectifs actuels ; des données
+      officielles plus récentes restent à trouver.
 - id: caracteristicas
   title: Caractéristiques
   summary: Comment reconnaître l’animal.
   blocks:
   - title: Comment la reconnaître
     paras:
-    - 'Robe tendant vers le noir uniforme, parfois brune ou tigrée. C’est un animal de grande corpulence : vaches de 400 à 600 kg et taureaux de 700 à 1000 kg. Les cornes sont en crochet haut. Les mâles ont un gros morrillo.'
+    - 'Robe tendant vers le noir uniforme, parfois brune ou tigrée. C’est un animal de grande corpulence : vaches de 400 à 600 kg et taureaux de 700 à 1000 kg. Les cornes sont en crochet haut. Les mâles
+      ont un gros morrillo.'
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 58
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -45,13 +51,24 @@ sections:
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 58
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Autres séries officielles
+    paras:
+    - 'Femelles de plus de 2 ans (continent) : 4 540 en 2015 et 2 959 en 2024.'
+    - 'Animaux inscrits dans les livres de la race : 3 459 en 2017 et 2 599 en 2023.'
+    - Univers et sources différents — non comparables entre eux, ni avec l'effectif du recensement de 2019 ci-dessus.
+    sources:
+    - label: Présentation DGAV, 10/03/2026 (diapositive 17 ; données IFAP/Ruralbit)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Évolution des races autochtones 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Élevage
   summary: Comment et où on l’élève.
   blocks:
   - title: Comment on l’élève
     paras:
-    - Aujourd’hui, l’objectif est presque uniquement la viande, en régime extensif. L’alimentation repose sur des pâturages naturels, en général sous couvert de montado, des chaumes, du gland et des produits d’éclaircie du montado. Les éleveurs citent l’adaptation aux zones défavorisées comme principal avantage.
+    - Aujourd’hui, l’objectif est presque uniquement la viande, en régime extensif. L’alimentation repose sur des pâturages naturels, en général sous couvert de montado, des chaumes, du gland et des produits
+      d’éclaircie du montado. Les éleveurs citent l’adaptation aux zones défavorisées comme principal avantage.
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 58
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf

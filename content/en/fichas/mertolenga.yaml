@@ -12,13 +12,18 @@ sections:
   blocks:
   - title: The history
     paras:
-    - 'The Mertolenga comes from the Baixo Alentejo, from the lands of Mértola, Alcoutim and Martim Longo. It was known as the «boi de cabresto» (halter ox): the tame animal that accompanied the fighting cattle in the Ribatejo. Around 1900, when the border was opened to livestock from the two Iberian countries, spotted cattle came from Spain, with a reputation for hardiness. In the first decades of the twentieth century, the rice-growing areas of the Tejo, the Sado and the Sorraia needed an energetic animal that the other breeds did not supply, and the red bragado type emerged, linked to Coruche. The blending of several lines, with a roan type («mil-flores»), consolidated the breed, and the Herdade da Abóboda served as the site of standardisation.'
+    - 'The Mertolenga comes from the Baixo Alentejo, from the lands of Mértola, Alcoutim and Martim Longo. It was known as the «boi de cabresto» (halter ox): the tame animal that accompanied the fighting
+      cattle in the Ribatejo. Around 1900, when the border was opened to livestock from the two Iberian countries, spotted cattle came from Spain, with a reputation for hardiness. In the first decades of
+      the twentieth century, the rice-growing areas of the Tejo, the Sado and the Sorraia needed an energetic animal that the other breeds did not supply, and the red bragado type emerged, linked to Coruche.
+      The blending of several lines, with a roan type («mil-flores»), consolidated the breed, and the Herdade da Abóboda served as the site of standardisation.'
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 46
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Status of the text
     paras:
-    - Original projeto text, rewritten from the Official Catalogue of Portuguese Native Breeds (Catálogo Oficial de Raças Autóctones Portuguesas, DGAV/CAP, 2019), p. 46. No paragraph is copied from the catalogue. The facts have been checked against the catalogue; independent review (ChatGPT/specialist) is pending. All figures and conservation statuses are those of the 2019 catalogue, not current herd numbers; more recent official data is still to be found.
+    - Original projeto text, rewritten from the Official Catalogue of Portuguese Native Breeds (Catálogo Oficial de Raças Autóctones Portuguesas, DGAV/CAP, 2019), p. 46. No paragraph is copied from the
+      catalogue. The facts have been checked against the catalogue; independent review (ChatGPT/specialist) is pending. All figures and conservation statuses are those of the 2019 catalogue, not current
+      herd numbers; more recent official data is still to be found.
 - id: caracteristicas
   title: Characteristics
   summary: How to recognise the animal.
@@ -45,6 +50,16 @@ sections:
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 46
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Other official series
+    paras:
+    - 'Females over 2 years old (mainland): 30,844 in 2015 and 18,260 in 2024.'
+    - 'Animals registered in the breed''s books: 20,417 in 2017 and 13,403 in 2023.'
+    - Different universes and sources — not comparable with each other, nor with the 2019 census herd above.
+    sources:
+    - label: DGAV presentation, 10/03/2026 (slide 17; IFAP/Ruralbit data)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Evolution of native breeds 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Rearing
   summary: How and where it is raised.

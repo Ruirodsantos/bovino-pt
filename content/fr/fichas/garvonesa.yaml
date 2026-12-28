@@ -12,20 +12,25 @@ sections:
   blocks:
   - title: L’histoire
     paras:
-    - La Garvonesa vient des zones de transition entre les plaines de l’Alentejo et les montagnes de l’Algarve. Son nom vient de la foire de Garvão. Elle était connue comme « gado chamusco » ou « farrusco », en raison de son poil sombre à la répartition caractéristique. Elle valait par sa rusticité et son bon tempérament au travail des champs, et, quand la mécanisation est arrivée, elle a peu à peu été remplacée par des races plus productrices de viande. Elle a failli s’éteindre.
+    - La Garvonesa vient des zones de transition entre les plaines de l’Alentejo et les montagnes de l’Algarve. Son nom vient de la foire de Garvão. Elle était connue comme « gado chamusco » ou « farrusco »,
+      en raison de son poil sombre à la répartition caractéristique. Elle valait par sa rusticité et son bon tempérament au travail des champs, et, quand la mécanisation est arrivée, elle a peu à peu été
+      remplacée par des races plus productrices de viande. Elle a failli s’éteindre.
     - Depuis 1994, l’Associação de Agricultores do Campo Branco et le Parque Natural do Sudoeste Alentejano e Costa Vicentina œuvrent à sa conservation, et l’effectif augmente lentement.
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 30
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Aujourd’hui
     paras:
-    - Les troupeaux se trouvent surtout à Santiago do Cacém, Odemira, Ourique, Castro Verde, Almodôvar, Barrancos, Vila Nova de São Bento et Alcáçovas. Le catalogue indique que le nombre d’animaux est encore insuffisant pour lancer un programme d’amélioration, et que la race reste parmi les très menacées.
+    - Les troupeaux se trouvent surtout à Santiago do Cacém, Odemira, Ourique, Castro Verde, Almodôvar, Barrancos, Vila Nova de São Bento et Alcáçovas. Le catalogue indique que le nombre d’animaux est encore
+      insuffisant pour lancer un programme d’amélioration, et que la race reste parmi les très menacées.
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 30
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: État du texte
     paras:
-    - Texte original du projet, réécrit à partir du Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 30. Aucun paragraphe n’est une copie du catalogue. Les faits ont été vérifiés avec le catalogue ; la relecture indépendante (ChatGPT/spécialiste) est en attente. Tous les chiffres et statuts de conservation sont ceux du catalogue de 2019, et non des effectifs actuels ; des données officielles plus récentes restent à rechercher.
+    - Texte original du projet, réécrit à partir du Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 30. Aucun paragraphe n’est une copie du catalogue. Les faits ont été vérifiés
+      avec le catalogue ; la relecture indépendante (ChatGPT/spécialiste) est en attente. Tous les chiffres et statuts de conservation sont ceux du catalogue de 2019, et non des effectifs actuels ; des
+      données officielles plus récentes restent à rechercher.
 - id: caracteristicas
   title: Caractéristiques
   summary: Comment reconnaître l’animal.
@@ -52,13 +57,24 @@ sections:
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 30
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Autres séries officielles
+    paras:
+    - 'Femelles de plus de 2 ans (continent) : 737 en 2015 et 764 en 2024.'
+    - 'Animaux inscrits dans les livres de la race : 865 en 2017 et 704 en 2023.'
+    - Univers et sources différents — non comparables entre eux, ni avec l'effectif du recensement de 2019 ci-dessus.
+    sources:
+    - label: Présentation DGAV, 10/03/2026 (diapositive 17 ; données IFAP/Ruralbit)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Évolution des races autochtones 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Élevage
   summary: Comment et où elle est élevée.
   blocks:
   - title: Comment elle est élevée
     paras:
-    - En régime extensif, de pâturage des ressources naturelles. La plupart des éleveurs recourent aussi à des pâturages semés, ainsi qu’à du foin, des céréales et des concentrés quand le pâturage vient à manquer.
+    - En régime extensif, de pâturage des ressources naturelles. La plupart des éleveurs recourent aussi à des pâturages semés, ainsi qu’à du foin, des céréales et des concentrés quand le pâturage vient
+      à manquer.
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 30
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf

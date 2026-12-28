@@ -1,0 +1,87 @@
+{
+ "fonte": "DGAV — apresentação no Colóquio de Paredes de Coura, 10/03/2026, slides 16–18",
+ "url": "https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf",
+ "origem_dados": "Dados do IFAP compilados pela Ruralbit no portal pecuária.pt (indicado nos slides); slide 17 cita também AG PDR2020/PEPAC",
+ "universo": "Fêmeas com mais de 2 anos, raças bovinas autóctones (slide 17: continente, 14 raças)",
+ "obtido_em": "2026-12-28",
+ "slide16_autoctones": {
+  "2015": 120188,
+  "2024": 88518,
+  "nao_autoctones": {
+   "2015": 419065,
+   "2024": 428719
+  },
+  "total": {
+   "2015": 539253,
+   "2024": 517237
+  },
+  "quota_autoctones_pct": {
+   "2015": 23.7,
+   "2024": 17.1
+  },
+  "universo": "Fêmeas com mais de 2 anos (2015-2024), raças de aptidão carne e lide"
+ },
+ "slide17_por_raca": {
+  "alentejana": {
+   "2015": 25684,
+   "2024": 14864
+  },
+  "algarvia": {
+   "2015": 4,
+   "2024": 29
+  },
+  "arouquesa": {
+   "2015": 5377,
+   "2024": 4281
+  },
+  "barrosa": {
+   "2015": 9283,
+   "2024": 8648
+  },
+  "brava-de-lide": {
+   "2015": 12891,
+   "2024": 10533
+  },
+  "cachena": {
+   "2015": 7015,
+   "2024": 8253
+  },
+  "garvonesa": {
+   "2015": 737,
+   "2024": 764
+  },
+  "jarmelista": {
+   "2015": 161,
+   "2024": 358
+  },
+  "marinhoa": {
+   "2015": 1402,
+   "2024": 1024
+  },
+  "maronesa": {
+   "2015": 5427,
+   "2024": 4734
+  },
+  "mertolenga": {
+   "2015": 30844,
+   "2024": 18260
+  },
+  "minhota": {
+   "2015": 9323,
+   "2024": 7067
+  },
+  "mirandesa": {
+   "2015": 5493,
+   "2024": 4528
+  },
+  "preta": {
+   "2015": 4540,
+   "2024": 2959
+  }
+ },
+ "slide17_totais": {
+  "2015": 118181,
+  "2024": 86302
+ },
+ "nota": "Os totais do slide 16 (120 188 → 88 518) não coincidem com a soma por raça dos slides 17–18 (118 181 → 86 302); os slides não explicam a diferença. Não comparar com os 4 797 animais (machos+fêmeas) do catálogo de 2019 como se fossem a mesma série."
+}

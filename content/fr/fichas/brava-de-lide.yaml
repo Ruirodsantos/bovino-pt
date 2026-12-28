@@ -12,26 +12,32 @@ sections:
   blocks:
   - title: L’histoire
     paras:
-    - 'La Brava de Lide est différente de toutes les autres races autochtones : elle a été sélectionnée non pour son corps, mais pour son caractère. Le catalogue associe son origine à l’aurochs, le bovin sauvage qui a survécu en Europe jusqu’au XVIIe siècle ; il s’agit d’une thèse sur l’origine, et non d’une filiation directe démontrée dans ce texte. Au Portugal, les animaux les plus agressifs apparus parmi les bovins locaux ont fini par donner naissance à une lignée propre, cultivée pour sa bravoure, et la lide est devenue la raison d’être de la race.'
+    - 'La Brava de Lide est différente de toutes les autres races autochtones : elle a été sélectionnée non pour son corps, mais pour son caractère. Le catalogue associe son origine à l’aurochs, le bovin
+      sauvage qui a survécu en Europe jusqu’au XVIIe siècle ; il s’agit d’une thèse sur l’origine, et non d’une filiation directe démontrée dans ce texte. Au Portugal, les animaux les plus agressifs apparus
+      parmi les bovins locaux ont fini par donner naissance à une lignée propre, cultivée pour sa bravoure, et la lide est devenue la raison d’être de la race.'
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 22
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Aujourd’hui
     paras:
-    - Les régions d’élevage sont l’Alentejo, le Ribatejo e Oeste, la Beira Interior et la Beira Litoral, ainsi que les Açores. Cette race a une fonction culturelle et écologique propre ; le projet ne traite pas sa viande.
+    - Les régions d’élevage sont l’Alentejo, le Ribatejo e Oeste, la Beira Interior et la Beira Litoral, ainsi que les Açores. Cette race a une fonction culturelle et écologique propre ; le projet ne traite
+      pas sa viande.
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 22
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: État du texte
     paras:
-    - Texte original du projet, réécrit à partir du Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 22. Aucun paragraphe n’est une copie du catalogue. Les faits ont été vérifiés avec le catalogue ; la relecture indépendante (ChatGPT/spécialiste) est en attente. Tous les chiffres et statuts de conservation sont ceux du catalogue de 2019, et non des effectifs actuels ; des données officielles plus récentes restent à rechercher.
+    - Texte original du projet, réécrit à partir du Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 22. Aucun paragraphe n’est une copie du catalogue. Les faits ont été vérifiés
+      avec le catalogue ; la relecture indépendante (ChatGPT/spécialiste) est en attente. Tous les chiffres et statuts de conservation sont ceux du catalogue de 2019, et non des effectifs actuels ; des
+      données officielles plus récentes restent à rechercher.
 - id: caracteristicas
   title: Caractéristiques
   summary: Comment reconnaître l’animal.
   blocks:
   - title: Comment la reconnaître
     paras:
-    - Elle a un squelette fin, une peau fine, un tronc bien musclé, peu de fanon et des cornes fines, en forme de crochet. Les robes sont très variées et font partie du vocabulaire de l’élevage. Les poids moyens indiqués dans le catalogue sont d’environ 500 kg chez les mâles et 280 kg chez les femelles.
+    - Elle a un squelette fin, une peau fine, un tronc bien musclé, peu de fanon et des cornes fines, en forme de crochet. Les robes sont très variées et font partie du vocabulaire de l’élevage. Les poids
+      moyens indiqués dans le catalogue sont d’environ 500 kg chez les mâles et 280 kg chez les femelles.
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 22
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -51,13 +57,24 @@ sections:
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 22
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Autres séries officielles
+    paras:
+    - 'Femelles de plus de 2 ans (continent) : 12 891 en 2015 et 10 533 en 2024.'
+    - 'Animaux inscrits dans les livres de la race : 6 205 en 2017 et 6 382 en 2023.'
+    - Univers et sources différents — non comparables entre eux, ni avec l'effectif du recensement de 2019 ci-dessus.
+    sources:
+    - label: Présentation DGAV, 10/03/2026 (diapositive 17 ; données IFAP/Ruralbit)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Évolution des races autochtones 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Élevage
   summary: Comment et où elle est élevée.
   blocks:
   - title: Comment elle est élevée
     paras:
-    - Elle vit dans de vastes exploitations, dans des plaines et des vallées pourvues d’eau et de pâturage. L’élevage se fait par lignées de sang, les « encastes », et la sélection repose sur des épreuves de comportement.
+    - Elle vit dans de vastes exploitations, dans des plaines et des vallées pourvues d’eau et de pâturage. L’élevage se fait par lignées de sang, les « encastes », et la sélection repose sur des épreuves
+      de comportement.
     sources:
     - label: Catalogue officiel des races autochtones portugaises (DGAV/CAP, 2019), p. 22
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf

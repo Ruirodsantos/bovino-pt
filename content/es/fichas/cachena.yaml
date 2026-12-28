@@ -12,26 +12,33 @@ sections:
   blocks:
   - title: La historia
     paras:
-    - 'La Cachena vivió durante siglos aislada en la alta montaña, en efectivos pequeños, y solo recibió un nombre en la literatura oficial en 1981, en una monografía sobre los bovinos portugueses. Habría evolucionado a partir de los mismos animales que dieron origen a la Barrosã, pero seleccionados por el frío y la escasez: solo sobrevivían los más rústicos, capaces de pasar inviernos duros en la sierra sin ayuda humana. El registro zootécnico comenzó en 1994 y el libro genealógico, que la reconoció como raza autóctona, en 1998. En 2010 el efectivo apenas superaba las 2500 hembras y los 140 machos.'
+    - 'La Cachena vivió durante siglos aislada en la alta montaña, en efectivos pequeños, y solo recibió un nombre en la literatura oficial en 1981, en una monografía sobre los bovinos portugueses. Habría
+      evolucionado a partir de los mismos animales que dieron origen a la Barrosã, pero seleccionados por el frío y la escasez: solo sobrevivían los más rústicos, capaces de pasar inviernos duros en la
+      sierra sin ayuda humana. El registro zootécnico comenzó en 1994 y el libro genealógico, que la reconoció como raza autóctona, en 1998. En 2010 el efectivo apenas superaba las 2500 hembras y los 140
+      machos.'
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 26
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Hoy
     paras:
-    - El catálogo la considera en riesgo de extinción. Los animales están repartidos por 10 distritos y 26 municipios, con predominio de Viana do Castelo (Arcos de Valdevez es el centro), pero también con un efectivo numeroso en el Sur (Beja y Évora).
+    - El catálogo la considera en riesgo de extinción. Los animales están repartidos por 10 distritos y 26 municipios, con predominio de Viana do Castelo (Arcos de Valdevez es el centro), pero también con
+      un efectivo numeroso en el Sur (Beja y Évora).
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 26
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Estado del texto
     paras:
-    - Texto original del proyecto, reescrito a partir del Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 26. Ningún párrafo es copia del catálogo. Los hechos se han contrastado con el catálogo; la revisión independiente (ChatGPT/especialista) está pendiente. Todas las cifras y estados de conservación son los del catálogo de 2019, no efectivos actuales; faltan por localizar datos oficiales más recientes.
+    - Texto original del proyecto, reescrito a partir del Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 26. Ningún párrafo es copia del catálogo. Los hechos se han contrastado con
+      el catálogo; la revisión independiente (ChatGPT/especialista) está pendiente. Todas las cifras y estados de conservación son los del catálogo de 2019, no efectivos actuales; faltan por localizar datos
+      oficiales más recientes.
 - id: caracteristicas
   title: Características
   summary: Cómo se reconoce al animal.
   blocks:
   - title: Cómo se reconoce
     paras:
-    - 'Es pequeña: la alzada a la cruz puede quedar por debajo de 1,10 m. Los cuernos, de sección redonda, crecen hacia arriba y hacia los lados como un tornillo, al contrario que la lira de la Barrosã. La cabeza es larga y de perfil recto. El pelo es castaño claro y en invierno se cubre de una capa gruesa.'
+    - 'Es pequeña: la alzada a la cruz puede quedar por debajo de 1,10 m. Los cuernos, de sección redonda, crecen hacia arriba y hacia los lados como un tornillo, al contrario que la lira de la Barrosã.
+      La cabeza es larga y de perfil recto. El pelo es castaño claro y en invierno se cubre de una capa gruesa.'
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 26
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -51,6 +58,16 @@ sections:
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 26
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Otras series oficiales
+    paras:
+    - 'Hembras de más de 2 años (continente): 7015 en 2015 y 8253 en 2024.'
+    - 'Animales registrados en los libros de la raza: 5623 en 2017 y 7194 en 2023.'
+    - Universos y fuentes distintos — no son comparables entre sí, ni con el efectivo del censo de 2019 anterior.
+    sources:
+    - label: Presentación DGAV, 10/03/2026 (diapositiva 17; datos IFAP/Ruralbit)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Evolución de las razas autóctonas 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Cría
   summary: Cómo y dónde se cría.

@@ -12,7 +12,10 @@ sections:
   blocks:
   - title: A história
     paras:
-    - A Marinhoa liga-se às «marinhas» da Beira Litoral, as terras baixas e férteis do estuário do Vouga, do Cértima e do Antuã. Era um animal possante e de pernas altas, ideal para a cultura do arroz, para a apanha do moliço na ria e para a Arte Xávega. Estava presente em quase todas as casas, e ajudou a fixar as populações às aldeias de uma região de pequenas parcelas. A mecanização reduziu o trabalho dos animais, e a bacia leiteira que se desenvolveu na região substituiu muitas Marinhoas por vacas leiteiras. Sobreviveu porque muitas famílias mantiveram alguns exemplares como complemento económico.
+    - A Marinhoa liga-se às «marinhas» da Beira Litoral, as terras baixas e férteis do estuário do Vouga, do Cértima e do Antuã. Era um animal possante e de pernas altas, ideal para a cultura do arroz,
+      para a apanha do moliço na ria e para a Arte Xávega. Estava presente em quase todas as casas, e ajudou a fixar as populações às aldeias de uma região de pequenas parcelas. A mecanização reduziu o
+      trabalho dos animais, e a bacia leiteira que se desenvolveu na região substituiu muitas Marinhoas por vacas leiteiras. Sobreviveu porque muitas famílias mantiveram alguns exemplares como complemento
+      económico.
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 38
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -24,14 +27,16 @@ sections:
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Estado do texto
     paras:
-    - Texto original do projeto, reescrito a partir do Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 38. Nenhum parágrafo é cópia do catálogo. Os factos foram conferidos com o catálogo; a revisão independente (ChatGPT/especialista) está pendente. Todos os números e estados de conservação são os do catálogo de 2019, não efetivos atuais; dados oficiais mais recentes por procurar.
+    - Texto original do projeto, reescrito a partir do Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 38. Nenhum parágrafo é cópia do catálogo. Os factos foram conferidos com o catálogo;
+      a revisão independente (ChatGPT/especialista) está pendente. Todos os números e estados de conservação são os do catálogo de 2019, não efetivos atuais; dados oficiais mais recentes por procurar.
 - id: caracteristicas
   title: Características
   summary: Como se reconhece o animal.
   blocks:
   - title: Como se reconhece
     paras:
-    - 'É um animal de grande porte: cerca de 135 cm de altura à cernelha, e 600 a 700 kg nas fêmeas adultas, 900 a 1000 kg nos machos. O pelo é amarelo, em tons de palha, por vezes mais acerejado, com pelos mais escuros na orla das orelhas, na barbela, à volta dos olhos e na ponta da cauda. É dócil e de fácil maneio.'
+    - 'É um animal de grande porte: cerca de 135 cm de altura à cernelha, e 600 a 700 kg nas fêmeas adultas, 900 a 1000 kg nos machos. O pelo é amarelo, em tons de palha, por vezes mais acerejado, com pelos
+      mais escuros na orla das orelhas, na barbela, à volta dos olhos e na ponta da cauda. É dócil e de fácil maneio.'
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 38
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -51,13 +56,24 @@ sections:
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 38
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Outras séries oficiais
+    paras:
+    - 'Fêmeas com mais de 2 anos (continente): 1 402 em 2015 e 1 024 em 2024.'
+    - 'Animais registados nos livros da raça: 1 343 em 2017 e 1 133 em 2023.'
+    - Universos e fontes diferentes — não são comparáveis entre si, nem com o efetivo do censo de 2019 acima.
+    sources:
+    - label: Apresentação DGAV, 10/03/2026 (slide 17; dados IFAP/Ruralbit)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Evolução das raças autóctones 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Criação
   summary: Como e onde se cria.
   blocks:
   - title: Como se cria
     paras:
-    - 'O sistema mais tradicional é o intensivo ao ar livre: pastagem alguns meses por ano e regresso diário ao estábulo. A alimentação baseia-se em pastagens naturais ou semeadas, complementadas com cereais, palhas e leguminosas.'
+    - 'O sistema mais tradicional é o intensivo ao ar livre: pastagem alguns meses por ano e regresso diário ao estábulo. A alimentação baseia-se em pastagens naturais ou semeadas, complementadas com cereais,
+      palhas e leguminosas.'
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 38
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf

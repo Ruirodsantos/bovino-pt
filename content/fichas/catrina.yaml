@@ -12,8 +12,11 @@ sections:
   blocks:
   - title: Uma raça da ilha
     paras:
-    - A Catrina tem o seu solar na Terceira e distingue-se das outras populações bovinas da ilha, em particular do gado bravo. Embora tenha sido usada em manifestações taurinas, o temperamento arisco, formado em liberdade e relativo abandono, separa-a tanto da raça brava como dos bois mansos da Terceira. A ficha estima que as raças portuguesas levadas para as ilhas por volta de 1427 estejam na base genética do gado açoriano.
-    - O nome só aparece no início do século XX, mas já era conhecido no mundo rural da ilha como sinónimo de gado da terra, de curral ou "de cima", por viver nas zonas altas e ser recolhido todos os dias em currais para a ordenha. Há várias teorias sobre a origem do nome; uma liga-o a um touro chamado "Catrina Velho", cujas crias tinham uma mancha branca junto à virilha.
+    - A Catrina tem o seu solar na Terceira e distingue-se das outras populações bovinas da ilha, em particular do gado bravo. Embora tenha sido usada em manifestações taurinas, o temperamento arisco, formado
+      em liberdade e relativo abandono, separa-a tanto da raça brava como dos bois mansos da Terceira. A ficha estima que as raças portuguesas levadas para as ilhas por volta de 1427 estejam na base genética
+      do gado açoriano.
+    - O nome só aparece no início do século XX, mas já era conhecido no mundo rural da ilha como sinónimo de gado da terra, de curral ou "de cima", por viver nas zonas altas e ser recolhido todos os dias
+      em currais para a ordenha. Há várias teorias sobre a origem do nome; uma liga-o a um touro chamado "Catrina Velho", cujas crias tinham uma mancha branca junto à virilha.
     sources: &id001
     - label: Ficha da raça Catrina (DGAV, Livros Genealógicos)
       url: https://www.dgav.pt/wp-content/uploads/2022/11/Catrina.pdf
@@ -23,7 +26,9 @@ sections:
   blocks:
   - title: Como se reconhece
     paras:
-    - 'É um animal pequeno, de perfil longilíneo, ágil, bem musculado mas sem muita gordura, de cascos rijos. A pelagem varia: vermelha ou preta bragada, preta, rosilha de mil-flores, malhada de vermelho ou preto e castanha riscada, muitas vezes com uma malha branca bem definida na testa e, por vezes, na virilha. A cabeça é grande e piramidal, com cornos de secção elíptica, brancos-sujos de pontas pretas. O temperamento é nervoso e a rusticidade, muito grande.'
+    - 'É um animal pequeno, de perfil longilíneo, ágil, bem musculado mas sem muita gordura, de cascos rijos. A pelagem varia: vermelha ou preta bragada, preta, rosilha de mil-flores, malhada de vermelho
+      ou preto e castanha riscada, muitas vezes com uma malha branca bem definida na testa e, por vezes, na virilha. A cabeça é grande e piramidal, com cornos de secção elíptica, brancos-sujos de pontas
+      pretas. O temperamento é nervoso e a rusticidade, muito grande.'
     sources: *id001
 - id: territorio
   title: Território
@@ -37,13 +42,21 @@ sections:
     paras:
     - Cerca de 39 fêmeas em linha pura e 12 machos registados. A ficha não indica o ano de referência, por isso não o assumimos; é uma raça com um efetivo muito reduzido.
     sources: *id001
+  - title: Outras séries oficiais
+    paras:
+    - 'Animais registados nos livros da raça: 36 em 2021 e 46 em 2023.'
+    - Universos e fontes diferentes — não são comparáveis entre si, nem com o efetivo do censo de 2019 acima.
+    sources:
+    - label: DGAV — Evolução das raças autóctones 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Criação
   summary: Como e onde se cria.
   blocks:
   - title: Como se cria
     paras:
-    - Vive em pastagens seminaturais de baixo valor nutritivo, em sistemas de baixo impacto ambiental. Tradicionalmente foi um gado de aptidão múltipla (leite, trabalho e lazer), recolhido em currais de manhã e de tarde para a ordenha.
+    - Vive em pastagens seminaturais de baixo valor nutritivo, em sistemas de baixo impacto ambiental. Tradicionalmente foi um gado de aptidão múltipla (leite, trabalho e lazer), recolhido em currais de
+      manhã e de tarde para a ordenha.
     sources: *id001
 - id: carne
   title: Carne

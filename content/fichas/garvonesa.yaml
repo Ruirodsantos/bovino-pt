@@ -12,20 +12,24 @@ sections:
   blocks:
   - title: A história
     paras:
-    - A Garvonesa vem das zonas de transição entre as planícies do Alentejo e as serras do Algarve. O nome vem da feira de Garvão. Foi conhecida como «gado chamusco» ou «farrusco», por causa do pelo escuro com a distribuição característica. Valia pela rusticidade e pelo bom temperamento no trabalho do campo, e quando a mecanização chegou foi sendo substituída por raças mais produtoras de carne. Ficou quase extinta.
+    - A Garvonesa vem das zonas de transição entre as planícies do Alentejo e as serras do Algarve. O nome vem da feira de Garvão. Foi conhecida como «gado chamusco» ou «farrusco», por causa do pelo escuro
+      com a distribuição característica. Valia pela rusticidade e pelo bom temperamento no trabalho do campo, e quando a mecanização chegou foi sendo substituída por raças mais produtoras de carne. Ficou
+      quase extinta.
     - Desde 1994, a Associação de Agricultores do Campo Branco e o Parque Natural do Sudoeste Alentejano e Costa Vicentina trabalham na sua conservação, e o efetivo tem vindo a crescer devagar.
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 30
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Hoje
     paras:
-    - Os rebanhos estão sobretudo em Santiago do Cacém, Odemira, Ourique, Castro Verde, Almodôvar, Barrancos, Vila Nova de São Bento e Alcáçovas. O catálogo diz que o número de animais ainda é insuficiente para lançar um programa de melhoramento, e que a raça continua entre as muito ameaçadas.
+    - Os rebanhos estão sobretudo em Santiago do Cacém, Odemira, Ourique, Castro Verde, Almodôvar, Barrancos, Vila Nova de São Bento e Alcáçovas. O catálogo diz que o número de animais ainda é insuficiente
+      para lançar um programa de melhoramento, e que a raça continua entre as muito ameaçadas.
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 30
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Estado do texto
     paras:
-    - Texto original do projeto, reescrito a partir do Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 30. Nenhum parágrafo é cópia do catálogo. Os factos foram conferidos com o catálogo; a revisão independente (ChatGPT/especialista) está pendente. Todos os números e estados de conservação são os do catálogo de 2019, não efetivos atuais; dados oficiais mais recentes por procurar.
+    - Texto original do projeto, reescrito a partir do Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 30. Nenhum parágrafo é cópia do catálogo. Os factos foram conferidos com o catálogo;
+      a revisão independente (ChatGPT/especialista) está pendente. Todos os números e estados de conservação são os do catálogo de 2019, não efetivos atuais; dados oficiais mais recentes por procurar.
 - id: caracteristicas
   title: Características
   summary: Como se reconhece o animal.
@@ -52,6 +56,16 @@ sections:
     sources:
     - label: Catálogo Oficial de Raças Autóctones Portuguesas (DGAV/CAP, 2019), p. 30
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Outras séries oficiais
+    paras:
+    - 'Fêmeas com mais de 2 anos (continente): 737 em 2015 e 764 em 2024.'
+    - 'Animais registados nos livros da raça: 865 em 2017 e 704 em 2023.'
+    - Universos e fontes diferentes — não são comparáveis entre si, nem com o efetivo do censo de 2019 acima.
+    sources:
+    - label: Apresentação DGAV, 10/03/2026 (slide 17; dados IFAP/Ruralbit)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Evolução das raças autóctones 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Criação
   summary: Como e onde se cria.

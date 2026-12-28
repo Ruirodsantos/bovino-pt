@@ -12,7 +12,10 @@ sections:
   blocks:
   - title: The history
     paras:
-    - The Marinhoa is tied to the «marinhas» of the Beira Litoral, the low, fertile lands of the estuary of the Vouga, the Cértima and the Antuã. It was a powerful, long-legged animal, ideal for rice growing, for gathering moliço (seaweed) in the lagoon and for the Arte Xávega (beach seine fishing). It was present in almost every household, and helped to keep people in the villages of a region of small plots. Mechanisation reduced the animals' work, and the dairy basin that developed in the region replaced many Marinhoas with dairy cows. It survived because many families kept a few animals as an economic supplement.
+    - The Marinhoa is tied to the «marinhas» of the Beira Litoral, the low, fertile lands of the estuary of the Vouga, the Cértima and the Antuã. It was a powerful, long-legged animal, ideal for rice growing,
+      for gathering moliço (seaweed) in the lagoon and for the Arte Xávega (beach seine fishing). It was present in almost every household, and helped to keep people in the villages of a region of small
+      plots. Mechanisation reduced the animals' work, and the dairy basin that developed in the region replaced many Marinhoas with dairy cows. It survived because many families kept a few animals as an
+      economic supplement.
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 38
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -24,14 +27,17 @@ sections:
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Status of the text
     paras:
-    - Original projeto text, rewritten from the Official Catalogue of Portuguese Native Breeds (Catálogo Oficial de Raças Autóctones Portuguesas, DGAV/CAP, 2019), p. 38. No paragraph is copied from the catalogue. The facts have been checked against the catalogue; independent review (ChatGPT/specialist) is pending. All figures and conservation statuses are those of the 2019 catalogue, not current herd numbers; more recent official data is still to be found.
+    - Original projeto text, rewritten from the Official Catalogue of Portuguese Native Breeds (Catálogo Oficial de Raças Autóctones Portuguesas, DGAV/CAP, 2019), p. 38. No paragraph is copied from the
+      catalogue. The facts have been checked against the catalogue; independent review (ChatGPT/specialist) is pending. All figures and conservation statuses are those of the 2019 catalogue, not current
+      herd numbers; more recent official data is still to be found.
 - id: caracteristicas
   title: Characteristics
   summary: How to recognise the animal.
   blocks:
   - title: How to recognise it
     paras:
-    - 'It is a large animal: about 135 cm tall at the withers, and 600 to 700 kg in adult females, 900 to 1,000 kg in males. The coat is yellow, in straw shades, sometimes more cherry-red, with darker hairs on the edge of the ears, on the dewlap, around the eyes and at the tip of the tail. It is docile and easy to handle.'
+    - 'It is a large animal: about 135 cm tall at the withers, and 600 to 700 kg in adult females, 900 to 1,000 kg in males. The coat is yellow, in straw shades, sometimes more cherry-red, with darker hairs
+      on the edge of the ears, on the dewlap, around the eyes and at the tip of the tail. It is docile and easy to handle.'
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 38
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -51,13 +57,24 @@ sections:
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 38
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Other official series
+    paras:
+    - 'Females over 2 years old (mainland): 1,402 in 2015 and 1,024 in 2024.'
+    - 'Animals registered in the breed''s books: 1,343 in 2017 and 1,133 in 2023.'
+    - Different universes and sources — not comparable with each other, nor with the 2019 census herd above.
+    sources:
+    - label: DGAV presentation, 10/03/2026 (slide 17; IFAP/Ruralbit data)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Evolution of native breeds 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Rearing
   summary: How and where it is raised.
   blocks:
   - title: How it is raised
     paras:
-    - 'The most traditional system is intensive outdoor rearing: grazing for some months of the year and a daily return to the byre. Feeding is based on natural or sown pastures, supplemented with cereals, straw and legumes.'
+    - 'The most traditional system is intensive outdoor rearing: grazing for some months of the year and a daily return to the byre. Feeding is based on natural or sown pastures, supplemented with cereals,
+      straw and legumes.'
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 38
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf

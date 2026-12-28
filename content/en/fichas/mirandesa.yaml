@@ -12,20 +12,27 @@ sections:
   blocks:
   - title: The history
     paras:
-    - 'The name comes from Miranda do Douro and the Terras de Miranda, the centre from which the breed spread. Its remote origin is debated: some derive it from wild cattle, others link it to a central European stock with a concave head, and others speak of a mixture. In the nineteenth and twentieth centuries three types were distinguished: the Mirandesa proper (municipalities of Miranda do Douro, Mogadouro and Vimioso), the Bragancesa, darker and a better milker (Bragança and Vinhais), and the Beiroa, paler (Beiras). Today even the Bragancesa''s darker coat is no longer seen. From the 1970s onwards, mechanisation and exotic breeds drove the Mirandesa back, until by the early 1990s it was found almost only in its homeland. Afterwards, the herd declined in the homeland and grew outside it, mainly in the Alentejo and the Beiras.'
+    - 'The name comes from Miranda do Douro and the Terras de Miranda, the centre from which the breed spread. Its remote origin is debated: some derive it from wild cattle, others link it to a central
+      European stock with a concave head, and others speak of a mixture. In the nineteenth and twentieth centuries three types were distinguished: the Mirandesa proper (municipalities of Miranda do Douro,
+      Mogadouro and Vimioso), the Bragancesa, darker and a better milker (Bragança and Vinhais), and the Beiroa, paler (Beiras). Today even the Bragancesa''s darker coat is no longer seen. From the 1970s
+      onwards, mechanisation and exotic breeds drove the Mirandesa back, until by the early 1990s it was found almost only in its homeland. Afterwards, the herd declined in the homeland and grew outside
+      it, mainly in the Alentejo and the Beiras.'
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 54
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Status of the text
     paras:
-    - Original projeto text, rewritten from the Official Catalogue of Portuguese Native Breeds (Catálogo Oficial de Raças Autóctones Portuguesas, DGAV/CAP, 2019), p. 54. No paragraph is copied from the catalogue. The facts have been checked against the catalogue; independent review (ChatGPT/specialist) is pending. All figures and conservation statuses are those of the 2019 catalogue, not current herd numbers; more recent official data is still to be found.
+    - Original projeto text, rewritten from the Official Catalogue of Portuguese Native Breeds (Catálogo Oficial de Raças Autóctones Portuguesas, DGAV/CAP, 2019), p. 54. No paragraph is copied from the
+      catalogue. The facts have been checked against the catalogue; independent review (ChatGPT/specialist) is pending. All figures and conservation statuses are those of the 2019 catalogue, not current
+      herd numbers; more recent official data is still to be found.
 - id: caracteristicas
   title: Characteristics
   summary: How to recognise the animal.
   blocks:
   - title: How to recognise it
     paras:
-    - 'It is a large animal: cows weigh about 500 kg and bulls 900 kg. The coat is fair on the back and on the marrafa (forelock) and darkens to black at the extremities. Males are darker; calves are uniformly fair. The horns are whitish, darkened at the tip.'
+    - 'It is a large animal: cows weigh about 500 kg and bulls 900 kg. The coat is fair on the back and on the marrafa (forelock) and darkens to black at the extremities. Males are darker; calves are uniformly
+      fair. The horns are whitish, darkened at the tip.'
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 54
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -45,13 +52,25 @@ sections:
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 54
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Other official series
+    paras:
+    - 'Females over 2 years old (mainland): 5,493 in 2015 and 4,528 in 2024.'
+    - 'Animals registered in the breed''s books: 5,622 in 2017 and 4,715 in 2023.'
+    - Different universes and sources — not comparable with each other, nor with the 2019 census herd above.
+    sources:
+    - label: DGAV presentation, 10/03/2026 (slide 17; IFAP/Ruralbit data)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Evolution of native breeds 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Rearing
   summary: How and where it is raised.
   blocks:
   - title: How it is raised
     paras:
-    - 'Two systems coexist: traditional semi-housing and the extensive system, which is the only one outside the homeland and is growing within it. In the extensive system, calves stay with their mothers at pasture until 5 to 7 months; they are then weaned and fattened on hay and cereals from the farm itself. The catalogue mentions the Protected Designation of Origin (PDO) «Carne Mirandesa», which will be confirmed in eAmbrosia.'
+    - 'Two systems coexist: traditional semi-housing and the extensive system, which is the only one outside the homeland and is growing within it. In the extensive system, calves stay with their mothers
+      at pasture until 5 to 7 months; they are then weaned and fattened on hay and cereals from the farm itself. The catalogue mentions the Protected Designation of Origin (PDO) «Carne Mirandesa», which
+      will be confirmed in eAmbrosia.'
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 54
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -61,21 +80,37 @@ sections:
   blocks:
   - title: The meat
     paras:
-    - The description of this breed’s meat (colour, fat, ageing, cuts) has not yet been confirmed in a source. We do not publish it until there is a reference.
-    status: em investigação
+    - 'Carne Mirandesa PDO comes from Mirandesa cattle registered in the breed''s birth register and born, raised, slaughtered and cut within the demarcated area. The diet is based on pasture and all feed
+      must come from the area; imported feed is allowed only in shortages and never above 50% of annual dry matter. The specification, as amended in 2024, sets five categories: mamona (5 to 9 months), vitelo
+      (10 to 12 months), novilho (13 to 30 months), vaca (31 to 120 months) and touro (31 to 96 months). Maturation is 2 days for forequarters and 4 days for hindquarters.'
+    sources:
+    - label: DGADR — Carne Mirandesa DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/235-carne-mirandesa-dop
+    - label: Caderno de especificações (alteração 2024, DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carne_Mirandesa_171024.pdf
 - id: certificacao
   title: Certification
-  summary: Certification and recognitions.
+  summary: Certification and recognition.
   blocks:
-  - title: Certification
+  - title: Meat DOP
     paras:
-    - 'PDO/PGI status and other recognitions for this breed: to be confirmed in the official DGADR list and in eAmbrosia.'
-    status: em investigação
+    - 'Carne Mirandesa PDO, registered in the EU (eAmbrosia EUGI00000013078). Demarcated area: Bragança, Macedo de Cavaleiros, Miranda do Douro, Mogadouro, Vimioso and Vinhais. Certifying body: Tradição
+      e Qualidade — Associação Interprofissional para Produtores Agro-Alimentares de Trás-os-Montes.'
+    - 'The PDO certifies meat that meets the specification, not the breed itself: animals of the breed outside that specification, or uncertified meat, are not PDO.'
+    sources:
+    - label: DGADR — Carne Mirandesa DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/235-carne-mirandesa-dop
+    - label: Caderno de especificações (alteração 2024, DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carne_Mirandesa_171024.pdf
 - id: onde
   title: Where to find it
   summary: Where to find it.
   blocks:
-  - title: Where to find it
+  - title: Producer group
     paras:
-    - 'Points of sale, producers and breeders’ association: still to research. We do not list points of sale or prices we have not verified.'
-    status: em investigação
+    - The PDO producer group is AGROPEMA — Cooperativa Agro-Pecuária Mirandesa, S.C.R.L. The DGADR sheet does not publish contact details.
+    sources:
+    - label: DGADR — Carne Mirandesa DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/235-carne-mirandesa-dop
+    - label: Caderno de especificações (alteração 2024, DGADR)
+      url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carne_Mirandesa_171024.pdf

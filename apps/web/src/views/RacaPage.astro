@@ -203,6 +203,7 @@ const srcLine = (s?: { label: string; url: string }[]) => s && s.length > 0 ? s 
                     </div>
                   </article>
                 )}
+                {id === "onde" && <p class="srcs"><a href={`${href(lang)}mercado/?raca=${b.slug}`}>{T("Procura ou tem animais desta raça? Ver o Mercado →", "Looking for or have animals of this breed? See the Market →", "¿Busca o tiene animales de esta raza? Ver el Mercado →", "Vous cherchez ou avez des animaux de cette race ? Voir le Marché →")}</a></p>}
                 {id === "onde" && <p class="srcs">{T("Não indicamos pontos de venda nem preços que não tenhamos verificado.", "We do not list points of sale or prices we have not verified.", "No indicamos puntos de venta ni precios que no hayamos verificado.", "Nous n'indiquons ni points de vente ni prix que nous n'avons pas vérifiés.")}</p>}
               </div>
               {id === "territorio" && az && (

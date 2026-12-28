@@ -12,26 +12,32 @@ sections:
   blocks:
   - title: The history
     paras:
-    - 'The Brava de Lide is unlike every other native breed: it was selected not for its body but for its character. The catalogue associates its origin with the aurochs (uro), the wild cattle that survived in Europe until the seventeenth century; this is a thesis about origin, not a direct lineage demonstrated in this text. In Portugal, the most aggressive animals that turned up among local cattle eventually gave rise to a line of their own, cultivated for courage, and the bullfight (lide) became the breed''s reason for being.'
+    - 'The Brava de Lide is unlike every other native breed: it was selected not for its body but for its character. The catalogue associates its origin with the aurochs (uro), the wild cattle that survived
+      in Europe until the seventeenth century; this is a thesis about origin, not a direct lineage demonstrated in this text. In Portugal, the most aggressive animals that turned up among local cattle eventually
+      gave rise to a line of their own, cultivated for courage, and the bullfight (lide) became the breed''s reason for being.'
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 22
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Today
     paras:
-    - The breeding regions are the Alentejo, the Ribatejo and Oeste, the Beira Interior and the Beira Litoral, and the Azores. This breed has a cultural and ecological function of its own; the projeto does not deal with its meat.
+    - The breeding regions are the Alentejo, the Ribatejo and Oeste, the Beira Interior and the Beira Litoral, and the Azores. This breed has a cultural and ecological function of its own; the projeto does
+      not deal with its meat.
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 22
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Status of the text
     paras:
-    - Original projeto text, rewritten from the Official Catalogue of Portuguese Native Breeds (Catálogo Oficial de Raças Autóctones Portuguesas, DGAV/CAP, 2019), p. 22. No paragraph is copied from the catalogue. The facts have been checked against the catalogue; independent review (ChatGPT/specialist) is pending. All figures and conservation statuses are those of the 2019 catalogue, not current herd numbers; more recent official data is still to be found.
+    - Original projeto text, rewritten from the Official Catalogue of Portuguese Native Breeds (Catálogo Oficial de Raças Autóctones Portuguesas, DGAV/CAP, 2019), p. 22. No paragraph is copied from the
+      catalogue. The facts have been checked against the catalogue; independent review (ChatGPT/specialist) is pending. All figures and conservation statuses are those of the 2019 catalogue, not current
+      herd numbers; more recent official data is still to be found.
 - id: caracteristicas
   title: Characteristics
   summary: How to recognise the animal.
   blocks:
   - title: How to recognise it
     paras:
-    - It has a fine skeleton, thin skin, a well-muscled trunk, little dewlap and fine, hook-shaped horns. The coat colours are highly varied and are part of the vocabulary of the breeding trade. The average weights given in the catalogue are about 500 kg for males and 280 kg for females.
+    - It has a fine skeleton, thin skin, a well-muscled trunk, little dewlap and fine, hook-shaped horns. The coat colours are highly varied and are part of the vocabulary of the breeding trade. The average
+      weights given in the catalogue are about 500 kg for males and 280 kg for females.
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 22
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -51,6 +57,16 @@ sections:
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 22
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Other official series
+    paras:
+    - 'Females over 2 years old (mainland): 12,891 in 2015 and 10,533 in 2024.'
+    - 'Animals registered in the breed''s books: 6,205 in 2017 and 6,382 in 2023.'
+    - Different universes and sources — not comparable with each other, nor with the 2019 census herd above.
+    sources:
+    - label: DGAV presentation, 10/03/2026 (slide 17; IFAP/Ruralbit data)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Evolution of native breeds 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Rearing
   summary: How and where it is raised.

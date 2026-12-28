@@ -12,7 +12,10 @@ sections:
   blocks:
   - title: The history
     paras:
-    - In 1870, the livestock census described the Jarmelista breed, concentrated in the former municipality of Jarmelo (now part of Guarda), as the best in the district, perhaps in the country. Then, over about fifty years, it declined so sharply that in 1954 one author gave it up as extinct. What saved it was the persistence of the people of the region and of the breeders' association (Acriguarda), who identified the animals with the characteristics of the breed. In 2006, a study of 185 morphological traits in females and 170 in males showed that they form a distinct group, independent of all the other native breeds.
+    - In 1870, the livestock census described the Jarmelista breed, concentrated in the former municipality of Jarmelo (now part of Guarda), as the best in the district, perhaps in the country. Then, over
+      about fifty years, it declined so sharply that in 1954 one author gave it up as extinct. What saved it was the persistence of the people of the region and of the breeders' association (Acriguarda),
+      who identified the animals with the characteristics of the breed. In 2006, a study of 185 morphological traits in females and 170 in males showed that they form a distinct group, independent of all
+      the other native breeds.
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 34
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -24,14 +27,17 @@ sections:
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
   - title: Status of the text
     paras:
-    - Original projeto text, rewritten from the Official Catalogue of Portuguese Native Breeds (Catálogo Oficial de Raças Autóctones Portuguesas, DGAV/CAP, 2019), p. 34. No paragraph is copied from the catalogue. The facts have been checked against the catalogue; independent review (ChatGPT/specialist) is pending. All figures and conservation statuses are those of the 2019 catalogue, not current herd numbers; more recent official data is still to be found.
+    - Original projeto text, rewritten from the Official Catalogue of Portuguese Native Breeds (Catálogo Oficial de Raças Autóctones Portuguesas, DGAV/CAP, 2019), p. 34. No paragraph is copied from the
+      catalogue. The facts have been checked against the catalogue; independent review (ChatGPT/specialist) is pending. All figures and conservation statuses are those of the 2019 catalogue, not current
+      herd numbers; more recent official data is still to be found.
 - id: caracteristicas
   title: Characteristics
   summary: How to recognise the animal.
   blocks:
   - title: How to recognise it
     paras:
-    - It is a long-bodied bovine, of large stature and fine skeleton, with a pale yellow coat and darker extremities. Males are usually darker. The horns are medium-sized, pale and dark-tipped. The legs are tall.
+    - It is a long-bodied bovine, of large stature and fine skeleton, with a pale yellow coat and darker extremities. Males are usually darker. The horns are medium-sized, pale and dark-tipped. The legs
+      are tall.
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 34
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
@@ -51,13 +57,24 @@ sections:
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 34
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
+  - title: Other official series
+    paras:
+    - 'Females over 2 years old (mainland): 161 in 2015 and 358 in 2024.'
+    - 'Animals registered in the breed''s books: 112 in 2017 and 383 in 2023.'
+    - Different universes and sources — not comparable with each other, nor with the 2019 census herd above.
+    sources:
+    - label: DGAV presentation, 10/03/2026 (slide 17; IFAP/Ruralbit data)
+      url: https://www.dgav.pt/wp-content/uploads/2026/03/Coloquio_Paredes-de-Coura10-marco-MJ_compressed.pdf
+    - label: DGAV — Evolution of native breeds 2017–2023
+      url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
 - id: criacao
   title: Rearing
   summary: How and where it is raised.
   blocks:
   - title: How it is raised
     paras:
-    - In an extensive system, in the mountains, with high-altitude pastures, wide temperature swings and many small farms with few animals. It is very hardy and docile, and withstands better than other breeds raised in the same system, according to the catalogue.
+    - In an extensive system, in the mountains, with high-altitude pastures, wide temperature swings and many small farms with few animals. It is very hardy and docile, and withstands better than other
+      breeds raised in the same system, according to the catalogue.
     sources:
     - label: Official Catalogue of Portuguese Native Breeds (DGAV/CAP, 2019), p. 34
       url: https://www.dgav.pt/wp-content/uploads/2021/04/Catalogo-Oficial-Racas-Autoctones-Portuguesas.pdf
