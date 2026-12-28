@@ -258,11 +258,13 @@ sections:
   title: Où la trouver
   summary: En cours de recherche.
   blocks:
-  - title: Points de vente
+  - title: Gestionnaire du livre généalogique
     paras:
-    - 'En cours de recherche : la page de la DGADR ne liste pas de points de vente et ne vend rien. Les boucheries, l’abattoir et la commercialisation entre les îles et vers le continent ne seront publiés
-      qu’avec une source.'
-    status: en cours de recherche
+    - 'Organisme que la DGAV indique comme gestionnaire du livre généalogique : Direção Regional de Agricultura e Desenvolvimento Rural (DRADR). Liste complète et sources dans le guide de l''éleveur. Nous
+      n''indiquons ni points de vente ni prix que nous n''avons pas vérifiés.'
+    sources:
+    - label: DGAV — diretório de associações (17/12/2026)
+      url: https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf
 - id: curiosidades
   title: Curiosités
   summary: Un nom de lieu, un bœuf de travail et une fête.

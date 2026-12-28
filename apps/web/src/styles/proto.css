@@ -182,3 +182,4 @@ body.p .reveal.in{opacity:1;transform:none}
 .vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
 .vid{margin:0}.vid iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:var(--r);background:#000}
 .vid figcaption{font-size:.85rem;opacity:.8;margin-top:.4em}
+#viagem{scroll-margin-top:-48px}

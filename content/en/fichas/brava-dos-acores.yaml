@@ -91,7 +91,10 @@ sections:
   title: Where to find it
   summary: Where to find it.
   blocks:
-  - title: Herd book
-    status: under research
+  - title: Herd book manager
     paras:
-    - The body that manages the herd book is not identified in the sources consulted. It will be listed here once confirmed in an official source.
+    - 'Body listed by the DGAV as manager of the herd book: Direção Regional da Agricultura e Veterinária e Alimentação (DRAVA). Full list and sources in the breeder''s guide. We do not list points of sale
+      or prices we have not verified.'
+    sources:
+    - label: DGAV — diretório de associações (17/12/2026)
+      url: https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf

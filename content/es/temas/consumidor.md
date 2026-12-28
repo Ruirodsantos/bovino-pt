@@ -20,7 +20,7 @@ scenes:
     *Por documentar:* los puntos de venta actuales de las carnes DOP.
 
 
-    [Conocer las 15 razas →](../../racas/)'
+    [Conocer las razas →](../../racas/)'
 note: Texto de marco general, señalado como tal y vinculado a la legislación. Confirme las versiones de las normas en la fuente oficial antes de cualquier uso profesional.
 chapter: 5
 ---

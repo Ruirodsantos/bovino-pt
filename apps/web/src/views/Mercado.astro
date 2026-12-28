@@ -82,6 +82,7 @@ const cfg = { UI, DEMO, native, DISTRICTS, OTHERS, loc: T("pt-PT", "en-GB", "es-
     <div id="mk-bar" style="display:flex;gap:.8em;flex-wrap:wrap;align-items:center;margin:1.2em 0">
       <button class="btn" id="mk-publish" type="button">{UI.publish}</button>
       <a href={`${href(lang)}criadores/`}>{UI.guide} →</a>
+      <a href={`${href(lang)}mercado-em-portugal/`}>{({pt:"Como ler os preços dos bovinos →",en:"How to read cattle prices →",es:"Cómo leer los precios de los bovinos →",fr:"Comment lire les prix des bovins →"} as Record<string,string>)[lang]}</a>
       {DEMO && <button type="button" id="mk-reset" class="chip-btn">{UI.resetDemo}</button>}
     </div>
     <div id="mk-filters" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.7em;margin:1em 0"></div>

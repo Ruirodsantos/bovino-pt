@@ -257,10 +257,13 @@ sections:
   title: Dónde encontrar
   summary: En investigación.
   blocks:
-  - title: Puntos de venta
+  - title: Entidad gestora del libro genealógico
     paras:
-    - 'En investigación: la página de la DGADR no lista puntos de venta ni hace ventas. Las carnicerías, el matadero y la comercialización entre islas y hacia el continente solo se publicarán con fuente.'
-    status: en investigación
+    - 'Entidad que la DGAV indica como gestora del libro genealógico: Direção Regional de Agricultura e Desenvolvimento Rural (DRADR). Lista completa y fuentes en la guía del criador. No indicamos puntos
+      de venta ni precios que no hayamos verificado.'
+    sources:
+    - label: DGAV — diretório de associações (17/12/2026)
+      url: https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf
 - id: curiosidades
   title: Curiosidades
   summary: Un nombre de lugar, un buey de trabajo y una fiesta.

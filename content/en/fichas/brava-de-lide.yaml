@@ -91,13 +91,21 @@ sections:
   blocks:
   - title: Certification
     paras:
-    - 'PDO/PGI status and other recognitions for this breed: to be confirmed in the official DGADR list and in eAmbrosia.'
-    status: em investigação
+    - 'Carne de Bravo do Ribatejo PDO: registered in the EU in 2013 (Implementing Regulation (EU) No 1107/2013), for meat of Brava de Lide cattle registered in the herd book. Current status of the name
+      and marketing rules: not verified (the press mentions proposals to declassify it); we do not present it as an available product. Not to be confused with Brava dos Açores, which is a different breed.'
+    sources:
+    - label: Reg. de Execução (UE) n.º 1107/2013
+      url: https://www.boe.es/doue/2013/298/L00017-00018.pdf
+    - label: Agroportal — registo da DOP (2013)
+      url: https://www.agroportal.pt/comissao-europeia-aprova-carne-de-bravo-do-ribatejo-como-produto-dop/
 - id: onde
   title: Where to find it
   summary: Where to find it.
   blocks:
-  - title: Where to find it
+  - title: Herd book manager
     paras:
-    - 'Points of sale, producers and breeders’ association: still to research. We do not list points of sale or prices we have not verified.'
-    status: em investigação
+    - 'Body listed by the DGAV as manager of the herd book: Associação Portuguesa de Criadores de Toiros de Lide (APCTL). Full list and sources in the breeder''s guide. We do not list points of sale or
+      prices we have not verified.'
+    sources:
+    - label: DGAV — diretório de associações (17/12/2026)
+      url: https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf

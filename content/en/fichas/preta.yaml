@@ -86,13 +86,24 @@ sections:
   blocks:
   - title: Certification
     paras:
-    - 'PDO/PGI status and other recognitions for this breed: to be confirmed in the official DGADR list and in eAmbrosia.'
-    status: em investigação
+    - 'Carne da Charneca PDO (DGADR: Preta breed, also called «Gado da Terra»). The specification filed on eAmbrosia defines the meat as coming from Preta cattle registered in the birth register, with parents
+      in the herd book, with veal carcasses between 120 and 200 kg. Current status: Despacho n.º 5512/2020 revoked the management of the PDO from the Agrupamento de Produtores de Bovinos de Raça Brava for
+      lack of promotion activity; who manages the PDO today and whether certified meat is on the market has not been verified.'
+    sources:
+    - label: DGADR — Carne da Charneca DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/228-carne-da-charneca-dop
+    - label: eAmbrosia — caderno Carne da Charneca
+      url: https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/59497
+    - label: Despacho n.º 5512/2020 (Diário da República)
+      url: https://diariodarepublica.pt/dr/detalhe/despacho/5512-2020-133614824
 - id: onde
   title: Where to find it
   summary: Where to find it.
   blocks:
-  - title: Where to find it
+  - title: Herd book manager
     paras:
-    - 'Points of sale, producers and breeders’ association: still to research. We do not list points of sale or prices we have not verified.'
-    status: em investigação
+    - 'Body listed by the DGAV as manager of the herd book: Associação de Criadores de Bovinos da Raça Preta (ACBRP). Full list and sources in the breeder''s guide. We do not list points of sale or prices
+      we have not verified.'
+    sources:
+    - label: DGAV — diretório de associações (17/12/2026)
+      url: https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf

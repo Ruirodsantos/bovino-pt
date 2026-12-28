@@ -91,6 +91,10 @@ sections:
       url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/231-carne-marinhoa-dop
     - label: Caderno de especificações (DGADR)
       url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carne_Marinhoa.pdf
+    - label: eAmbrosia — caderno Carne Marinhoa DOP
+      url: https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/59504
+    - label: Aviso n.º 239/2005 (Diário da República)
+      url: https://diariodarepublica.pt/dr/detalhe/aviso/239-2005-3420094
 - id: certificacao
   title: Certificação
   summary: Certificação e reconhecimentos.
@@ -98,7 +102,9 @@ sections:
   - title: Carne Marinhoa DOP
     paras:
     - 'Carne Marinhoa DOP (eAmbrosia EUGI00000013243). Concelhos (distritos de Aveiro e Coimbra), tal como impressos na página da DGADR: Ovar, Murtosa, Estarreja, Albergaria-a-Velha, Águeda, Oliveira do
-      Bairro, Sever do Vouga, Oliveira de Azeméis, Anadia, «Mealhada Mira», Cantanhede, Montemor-o-Velho, Soure e Figueira da Foz.'
+      Bairro, Sever do Vouga, Oliveira de Azeméis, Anadia, Mealhada, Mira, Cantanhede, Montemor-o-Velho, Soure e Figueira da Foz. Nota: a página da DGADR imprime «Mealhada Mira» sem vírgula; o caderno depositado
+      no eAmbrosia refere Mealhada e Mira como concelhos distintos, pelo que aqui aparecem separados. Um aviso de 2005 (Aviso n.º 239/2005) refere pedido de alargamento também ao concelho de Coimbra, que
+      a página da DGADR não lista: por confirmar.'
     - 'Entidade certificadora: CERTIS — Controlo e Certificação, Lda.'
     - 'A DOP certifica a carne que cumpre o caderno de especificações, não a raça em si: animais da raça fora desse caderno, ou carne sem certificação, não são DOP.'
     sources: *id001
@@ -108,5 +114,5 @@ sections:
   blocks:
   - title: Agrupamento de produtores
     paras:
-    - O agrupamento de produtores da DOP é a Associação de Criadores de Bovinos da Raça Marinhoa. A ficha da DGADR não publica contactos.
+    - 'O agrupamento de produtores da DOP é a Associação de Criadores de Bovinos da Raça Marinhoa (sítio institucional indicado pela DGADR: marinhoa.com). A ficha da DGADR não publica contactos.'
     sources: *id001

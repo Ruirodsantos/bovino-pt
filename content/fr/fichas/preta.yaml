@@ -86,13 +86,24 @@ sections:
   blocks:
   - title: Certification
     paras:
-    - 'Statut AOP/IGP et autres reconnaissances de cette race : à confirmer dans la liste officielle de la DGADR et dans eAmbrosia.'
-    status: en cours de recherche
+    - 'Carne da Charneca AOP (DGADR : race Preta, aussi appelée « Gado da Terra »). Le cahier des charges déposé sur eAmbrosia définit la viande comme provenant de bovins de race Preta inscrits au Livre
+      des naissances, de parents inscrits au Livre généalogique, avec des carcasses de veau de 120 à 200 kg. Situation actuelle : le Despacho n.º 5512/2020 a révoqué la gestion de l''AOP à l''Agrupamento
+      de Produtores de Bovinos de Raça Brava pour absence d''activités de valorisation ; qui gère aujourd''hui l''AOP et s''il y a de la viande certifiée sur le marché n''est pas vérifié.'
+    sources:
+    - label: DGADR — Carne da Charneca DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/228-carne-da-charneca-dop
+    - label: eAmbrosia — caderno Carne da Charneca
+      url: https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/59497
+    - label: Despacho n.º 5512/2020 (Diário da República)
+      url: https://diariodarepublica.pt/dr/detalhe/despacho/5512-2020-133614824
 - id: onde
   title: Où la trouver
   summary: Où la trouver.
   blocks:
-  - title: Où la trouver
+  - title: Gestionnaire du livre généalogique
     paras:
-    - 'Points de vente, producteurs et association d’éleveurs : à rechercher. Nous n’indiquons ni points de vente ni prix que nous n’aurions pas vérifiés.'
-    status: en cours de recherche
+    - 'Organisme que la DGAV indique comme gestionnaire du livre généalogique : Associação de Criadores de Bovinos da Raça Preta (ACBRP). Liste complète et sources dans le guide de l''éleveur. Nous n''indiquons
+      ni points de vente ni prix que nous n''avons pas vérifiés.'
+    sources:
+    - label: DGAV — diretório de associações (17/12/2026)
+      url: https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf

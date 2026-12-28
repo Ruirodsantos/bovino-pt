@@ -85,7 +85,10 @@ sections:
   title: Dónde encontrar
   summary: Dónde encontrar.
   blocks:
-  - title: Dónde encontrar
+  - title: Entidad gestora del libro genealógico
     paras:
-    - 'Puntos de venta, productores y asociación de criadores: por investigar. No indicamos puntos de venta ni precios que no hayamos verificado.'
-    status: en investigación
+    - 'Entidad que la DGAV indica como gestora del libro genealógico: Associação Portuguesa de Criadores dos Bovinos da Raça Minhota (APACRA). Lista completa y fuentes en la guía del criador. No indicamos
+      puntos de venta ni precios que no hayamos verificado.'
+    sources:
+    - label: DGAV — diretório de associações (17/12/2026)
+      url: https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf

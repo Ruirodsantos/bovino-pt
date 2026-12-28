@@ -91,7 +91,10 @@ sections:
   title: Où la trouver
   summary: Où la trouver.
   blocks:
-  - title: Livre généalogique
-    status: en cours de recherche
+  - title: Gestionnaire du livre généalogique
     paras:
-    - L'organisme qui gère le livre généalogique n'est pas identifié dans les sources consultées. Il sera indiqué ici une fois confirmé par une source officielle.
+    - 'Organisme que la DGAV indique comme gestionnaire du livre généalogique : Direção Regional da Agricultura e Veterinária e Alimentação (DRAVA). Liste complète et sources dans le guide de l''éleveur.
+      Nous n''indiquons ni points de vente ni prix que nous n''avons pas vérifiés.'
+    sources:
+    - label: DGAV — diretório de associações (17/12/2026)
+      url: https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf

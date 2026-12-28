@@ -162,6 +162,13 @@ def main() -> int:
                    "solar_en": (en.get(b["slug"]) or {}).get("solar") or b.get("solar")})
     (OUT / "breeds.json").write_text(json.dumps(bl, ensure_ascii=False), encoding="utf-8")
 
+    # Downloadable CSVs and revision history served from the site itself (no external hosting links).
+    import shutil
+    for csv in (ROOT / "data/validated").glob("*.csv"):
+        shutil.copyfile(csv, OUT / csv.name)
+    rev = ROOT / "data/history/revisions.csv"
+    if rev.exists():
+        shutil.copyfile(rev, OUT / "revisions.csv")
     last_run = ROOT / "data/history/last_run.json"
     (OUT / "summary.json").write_text(json.dumps({
         "stats": stats, "catalog": catalog,

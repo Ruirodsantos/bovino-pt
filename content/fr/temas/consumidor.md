@@ -20,7 +20,7 @@ scenes:
     *À documenter :* les points de vente actuels des viandes AOP.
 
 
-    [Découvrir les 15 races →](../../racas/)'
+    [Découvrir les races →](../../racas/)'
 note: Texte de cadrage général, signalé comme tel et lié à la législation. Vérifiez les versions des textes sur la source officielle avant tout usage professionnel.
 chapter: 5
 ---

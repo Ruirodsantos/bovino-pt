@@ -26,13 +26,13 @@ const stages: [string, string, string][] = [
 ];
 ---
 <Base lang={lang} home overlay title={T("Início", "Home", "Inicio", "Accueil")} image={`${b}img/home-hero-ia-lg.webp`}
-  description={T("As 15 raças bovinas autóctones de Portugal, a carne e o caminho da pastagem ao prato, com fontes oficiais.", "Portugal's 15 native cattle breeds, the meat and the path from pasture to plate, with official sources.", "Las 15 razas bovinas autóctonas de Portugal, la carne y el camino del pasto al plato, con fuentes oficiales.", "Les 15 races bovines autochtones du Portugal, la viande et le chemin du pâturage à l'assiette, avec des sources officielles.")}>
+  description={T(`As ${N} raças bovinas autóctones de Portugal, a carne e o caminho da pastagem ao prato, com fontes oficiais.`, `Portugal's ${N} native cattle breeds, the meat and the path from pasture to plate, with official sources.`, `Las ${N} razas bovinas autóctonas de Portugal, la carne y el camino del pasto al plato, con fuentes oficiales.`, `Les ${N} races bovines autochtones du Portugal, la viande et le chemin du pâturage à l'assiette, avec des sources officielles.`)}>
   <section class="hero">
     <img class="bg" src={`${b}img/home-hero-ia-lg.webp`} srcset={`${b}img/home-hero-ia-sm.webp 480w, ${b}img/home-hero-ia-md.webp 900w, ${b}img/home-hero-ia-lg.webp 1672w`} sizes="100vw" alt={T("Vacas castanhas ao nascer do sol sobre um vale com rio e aldeia", "Brown cows at sunrise above a valley with a river and village", "Vacas pardas al amanecer sobre un valle con río y aldea", "Vaches brunes au lever du soleil au-dessus d'une vallée avec rivière et village")} width="1672" height="941" fetchpriority="high" />
     <div class="wrap in">
       <span class="tag">{T("Bovino Português", "Portuguese Cattle", "Ganado bovino portugués", "Bovins portugais")}</span>
       <h1>{T(`${N} raças.`, `${N} breeds.`, `${N} razas.`, `${N} races.`)}<br />{T("Um património extraordinário.", "An extraordinary heritage.", "Un patrimonio extraordinario.", "Un patrimoine extraordinaire.")}</h1>
-      <a class="cue-link" href="#descobrir">{T("Começar a descobrir", "Start exploring", "Empezar a descubrir", "Commencer à découvrir")} <i aria-hidden="true">↓</i></a>
+      <a class="cue-link" href="#viagem">{T("Começar a descobrir", "Start exploring", "Empezar a descubrir", "Commencer à découvrir")} <i aria-hidden="true">↓</i></a>
     </div>
   </section>
 

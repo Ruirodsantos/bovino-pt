@@ -20,7 +20,7 @@ scenes:
     *Por documentar:* os pontos de venda atuais das carnes DOP.
 
 
-    [Conhecer as 15 raças →](../../racas/)'
+    [Conhecer as raças →](../../racas/)'
 note: Texto de enquadramento geral, assinalado como tal e ligado à legislação. Confirme as versões dos diplomas na fonte oficial antes de qualquer uso profissional.
 chapter: 5
 ---

@@ -92,6 +92,10 @@ sections:
       url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/231-carne-marinhoa-dop
     - label: Caderno de especificações (DGADR)
       url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Carne_Marinhoa.pdf
+    - label: eAmbrosia — caderno Carne Marinhoa DOP
+      url: https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/59504
+    - label: Aviso n.º 239/2005 (Diário da República)
+      url: https://diariodarepublica.pt/dr/detalhe/aviso/239-2005-3420094
 - id: certificacao
   title: Certification
   summary: Certification et reconnaissances.
@@ -99,7 +103,9 @@ sections:
   - title: Viande Marinhoa AOP
     paras:
     - 'Carne Marinhoa AOP (eAmbrosia EUGI00000013243). Communes (districts d''Aveiro et de Coimbra), telles qu''imprimées sur la page de la DGADR : Ovar, Murtosa, Estarreja, Albergaria-a-Velha, Águeda,
-      Oliveira do Bairro, Sever do Vouga, Oliveira de Azeméis, Anadia, « Mealhada Mira », Cantanhede, Montemor-o-Velho, Soure et Figueira da Foz.'
+      Oliveira do Bairro, Sever do Vouga, Oliveira de Azeméis, Anadia, Mealhada, Mira, Cantanhede, Montemor-o-Velho, Soure et Figueira da Foz. Note : la page de la DGADR imprime « Mealhada Mira » sans virgule
+      ; le cahier des charges déposé sur eAmbrosia cite Mealhada et Mira comme communes distinctes, elles apparaissent donc séparément ici. Un avis de 2005 (Aviso n.º 239/2005) mentionne une demande d''extension
+      aussi à la commune de Coimbra, que la page de la DGADR ne liste pas : à confirmer.'
     - 'Organisme certificateur : CERTIS — Controlo e Certificação, Lda.'
     - 'L''AOP certifie la viande conforme au cahier des charges, pas la race elle-même : des animaux de la race hors de ce cahier, ou de la viande non certifiée, ne sont pas AOP.'
     sources: *id001

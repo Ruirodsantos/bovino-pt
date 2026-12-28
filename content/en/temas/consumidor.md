@@ -20,7 +20,7 @@ scenes:
     *Still to be documented:* the current points of sale for DOP meats.
 
 
-    [Meet the 15 breeds →](../../racas/)'
+    [Meet the breeds →](../../racas/)'
 note: General background text, flagged as such and tied to the legislation. Check the versions of the legal acts at the official source before any professional use.
 chapter: 5
 ---

@@ -256,10 +256,13 @@ sections:
   title: Where to find it
   summary: Under research.
   blocks:
-  - title: Points of sale
+  - title: Herd book manager
     paras:
-    - 'Under research: the DGADR page lists no points of sale and carries out no sales. Butchers, the abattoir and trade between islands and to the mainland will only be published with a source.'
-    status: under research
+    - 'Body listed by the DGAV as manager of the herd book: Direção Regional de Agricultura e Desenvolvimento Rural (DRADR). Full list and sources in the breeder''s guide. We do not list points of sale
+      or prices we have not verified.'
+    sources:
+    - label: DGAV — diretório de associações (17/12/2026)
+      url: https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf
 - id: curiosidades
   title: Curiosities
   summary: A place name, a working ox and a festival.

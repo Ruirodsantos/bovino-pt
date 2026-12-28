@@ -91,7 +91,10 @@ sections:
   title: Dónde encontrarla
   summary: Dónde encontrarla.
   blocks:
-  - title: Libro genealógico
-    status: en investigación
+  - title: Entidad gestora del libro genealógico
     paras:
-    - La entidad que gestiona el libro genealógico no figura en las fuentes consultadas. Se indicará aquí cuando se confirme en una fuente oficial.
+    - 'Entidad que la DGAV indica como gestora del libro genealógico: Direção Regional da Agricultura e Veterinária e Alimentação (DRAVA). Lista completa y fuentes en la guía del criador. No indicamos puntos
+      de venta ni precios que no hayamos verificado.'
+    sources:
+    - label: DGAV — diretório de associações (17/12/2026)
+      url: https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf

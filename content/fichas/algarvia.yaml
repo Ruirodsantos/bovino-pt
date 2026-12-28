@@ -97,7 +97,10 @@ sections:
   title: Onde encontrar
   summary: Onde encontrar.
   blocks:
-  - title: Onde encontrar
+  - title: Entidade gestora do livro genealógico
     paras:
-    - 'Pontos de venda, produtores e associação de criadores: por pesquisar. Não indicamos pontos de venda nem preços que não tenhamos verificado.'
-    status: em investigação
+    - 'Entidade indicada pela DGAV como gestora do livro genealógico: Associação de Criadores de Gado do Algarve (ASCAL). Lista completa e fontes no guia do criador. Não indicamos pontos de venda nem preços
+      que não tenhamos verificado.'
+    sources:
+    - label: DGAV — diretório de associações (17/12/2026)
+      url: https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf

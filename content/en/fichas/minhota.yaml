@@ -85,7 +85,10 @@ sections:
   title: Where to find it
   summary: Where to find it.
   blocks:
-  - title: Where to find it
+  - title: Herd book manager
     paras:
-    - 'Points of sale, producers and breeders’ association: still to research. We do not list points of sale or prices we have not verified.'
-    status: em investigação
+    - 'Body listed by the DGAV as manager of the herd book: Associação Portuguesa de Criadores dos Bovinos da Raça Minhota (APACRA). Full list and sources in the breeder''s guide. We do not list points
+      of sale or prices we have not verified.'
+    sources:
+    - label: DGAV — diretório de associações (17/12/2026)
+      url: https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf

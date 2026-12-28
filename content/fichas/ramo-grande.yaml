@@ -257,10 +257,13 @@ sections:
   title: Onde encontrar
   summary: Em investigação.
   blocks:
-  - title: Pontos de venda
+  - title: Entidade gestora do livro genealógico
     paras:
-    - 'Em investigação: a página da DGADR não lista pontos de venda nem faz vendas. Os talhos, o matadouro e a comercialização entre ilhas e para o continente só serão publicados com fonte.'
-    status: em investigação
+    - 'Entidade indicada pela DGAV como gestora do livro genealógico: Direção Regional de Agricultura e Desenvolvimento Rural (DRADR). Lista completa e fontes no guia do criador. Não indicamos pontos de
+      venda nem preços que não tenhamos verificado.'
+    sources:
+    - label: DGAV — diretório de associações (17/12/2026)
+      url: https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf
 - id: curiosidades
   title: Curiosidades
   summary: Um nome de lugar, um boi de trabalho e uma festa.

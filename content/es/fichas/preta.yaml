@@ -86,13 +86,24 @@ sections:
   blocks:
   - title: Certificación
     paras:
-    - 'Estado de DOP/IGP y otros reconocimientos de esta raza: por confirmar en la lista oficial de la DGADR y en eAmbrosia.'
-    status: en investigación
+    - 'Carne da Charneca DOP (DGADR: raza Preta, también llamada «Gado da Terra»). El pliego depositado en eAmbrosia define la carne como procedente de bovinos de raza Preta inscritos en el Libro de Nacimientos,
+      con padres inscritos en el Libro Genealógico, con canales de ternera de entre 120 y 200 kg. Situación actual: el Despacho n.º 5512/2020 revocó la gestión de la DOP al Agrupamento de Produtores de
+      Bovinos de Raça Brava por ausencia de actividades de promoción; no está verificado quién gestiona hoy la DOP ni si hay carne certificada en el mercado.'
+    sources:
+    - label: DGADR — Carne da Charneca DOP
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/228-carne-da-charneca-dop
+    - label: eAmbrosia — caderno Carne da Charneca
+      url: https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/59497
+    - label: Despacho n.º 5512/2020 (Diário da República)
+      url: https://diariodarepublica.pt/dr/detalhe/despacho/5512-2020-133614824
 - id: onde
   title: Dónde encontrar
   summary: Dónde encontrar.
   blocks:
-  - title: Dónde encontrar
+  - title: Entidad gestora del libro genealógico
     paras:
-    - 'Puntos de venta, productores y asociación de criadores: por investigar. No indicamos puntos de venta ni precios que no hayamos verificado.'
-    status: en investigación
+    - 'Entidad que la DGAV indica como gestora del libro genealógico: Associação de Criadores de Bovinos da Raça Preta (ACBRP). Lista completa y fuentes en la guía del criador. No indicamos puntos de venta
+      ni precios que no hayamos verificado.'
+    sources:
+    - label: DGAV — diretório de associações (17/12/2026)
+      url: https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf

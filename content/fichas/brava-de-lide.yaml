@@ -89,13 +89,21 @@ sections:
   blocks:
   - title: Certificação
     paras:
-    - 'Estado de DOP/IGP e outros reconhecimentos desta raça: por confirmar na lista oficial da DGADR e no eAmbrosia.'
-    status: em investigação
+    - 'Carne de Bravo do Ribatejo DOP: registada na UE em 2013 (Regulamento de Execução (UE) n.º 1107/2013), para carne de bovinos da raça Brava de Lide inscritos no Livro Genealógico. Estado atual da denominação
+      e regras de comercialização: não verificados (a imprensa refere propostas de desclassificação); não a apresentamos como produto disponível. Não confundir com a Brava dos Açores, que é outra raça.'
+    sources:
+    - label: Reg. de Execução (UE) n.º 1107/2013
+      url: https://www.boe.es/doue/2013/298/L00017-00018.pdf
+    - label: Agroportal — registo da DOP (2013)
+      url: https://www.agroportal.pt/comissao-europeia-aprova-carne-de-bravo-do-ribatejo-como-produto-dop/
 - id: onde
   title: Onde encontrar
   summary: Onde encontrar.
   blocks:
-  - title: Onde encontrar
+  - title: Entidade gestora do livro genealógico
     paras:
-    - 'Pontos de venda, produtores e associação de criadores: por pesquisar. Não indicamos pontos de venda nem preços que não tenhamos verificado.'
-    status: em investigação
+    - 'Entidade indicada pela DGAV como gestora do livro genealógico: Associação Portuguesa de Criadores de Toiros de Lide (APCTL). Lista completa e fontes no guia do criador. Não indicamos pontos de venda
+      nem preços que não tenhamos verificado.'
+    sources:
+    - label: DGAV — diretório de associações (17/12/2026)
+      url: https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf

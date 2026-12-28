@@ -1,68 +1,150 @@
 {
  "alentejana": {
-  "nome": "Site da associação de criadores (bovinoalentejano.pt)",
-  "site": "https://bovinoalentejano.pt/",
-  "fonte": "https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/racas-autoctones/bovinos/",
-  "verificado": "2026-11-22"
+  "nome": "Associação dos Criadores de Bovinos da Raça Alentejana",
+  "sigla": "ACBRA",
+  "papel": "entidade indicada pela DGAV como gestora do livro genealógico",
+  "fonte": "https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf",
+  "documento": "DGAV — Moradas e contactos das associações de criadores gestoras de livros genealógicos de raças autóctones; última atualização 17/12/2026",
+  "verificado": "2026-12-28",
+  "site": "https://bovinoalentejano.pt/"
+ },
+ "algarvia": {
+  "nome": "Associação de Criadores de Gado do Algarve",
+  "sigla": "ASCAL",
+  "papel": "entidade indicada pela DGAV como gestora do livro genealógico",
+  "fonte": "https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf",
+  "documento": "DGAV — Moradas e contactos das associações de criadores gestoras de livros genealógicos de raças autóctones; última atualização 17/12/2026",
+  "verificado": "2026-12-28"
  },
  "arouquesa": {
-  "nome": "Site da associação de criadores (ancra.pt)",
-  "site": "https://ancra.pt/",
-  "fonte": "https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/racas-autoctones/bovinos/",
-  "verificado": "2026-11-22"
+  "nome": "Associação Nacional de Criadores da Raça Arouquesa",
+  "sigla": "ANCRA",
+  "papel": "entidade indicada pela DGAV como gestora do livro genealógico",
+  "fonte": "https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf",
+  "documento": "DGAV — Moradas e contactos das associações de criadores gestoras de livros genealógicos de raças autóctones; última atualização 17/12/2026",
+  "verificado": "2026-12-28",
+  "site": "https://ancra.pt/"
  },
  "barrosa": {
-  "nome": "Site da associação de criadores (amiba.pt)",
-  "site": "https://amiba.pt/",
-  "fonte": "https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/racas-autoctones/bovinos/",
-  "verificado": "2026-11-22"
+  "nome": "Associação dos Criadores de Bovinos da Raça Barrosã",
+  "sigla": "AMIBA",
+  "papel": "entidade indicada pela DGAV como gestora do livro genealógico",
+  "fonte": "https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf",
+  "documento": "DGAV — Moradas e contactos das associações de criadores gestoras de livros genealógicos de raças autóctones; última atualização 17/12/2026",
+  "verificado": "2026-12-28",
+  "site": "https://amiba.pt/"
+ },
+ "brava-de-lide": {
+  "nome": "Associação Portuguesa de Criadores de Toiros de Lide",
+  "sigla": "APCTL",
+  "papel": "entidade indicada pela DGAV como gestora do livro genealógico",
+  "fonte": "https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf",
+  "documento": "DGAV — Moradas e contactos das associações de criadores gestoras de livros genealógicos de raças autóctones; última atualização 17/12/2026",
+  "verificado": "2026-12-28"
  },
  "cachena": {
-  "nome": "Site da associação de criadores (cachena.pt)",
-  "site": "https://cachena.pt/",
-  "fonte": "https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/racas-autoctones/bovinos/",
-  "verificado": "2026-11-22"
+  "nome": "Associação dos Criadores da Raça Cachena",
+  "sigla": "ACRC",
+  "papel": "entidade indicada pela DGAV como gestora do livro genealógico",
+  "fonte": "https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf",
+  "documento": "DGAV — Moradas e contactos das associações de criadores gestoras de livros genealógicos de raças autóctones; última atualização 17/12/2026",
+  "verificado": "2026-12-28",
+  "site": "https://cachena.pt/"
+ },
+ "catrina": {
+  "nome": "Associação de Criadores de Gado Catrina",
+  "sigla": "ACGC",
+  "papel": "entidade indicada pela DGAV como gestora do livro genealógico",
+  "fonte": "https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf",
+  "documento": "DGAV — Moradas e contactos das associações de criadores gestoras de livros genealógicos de raças autóctones; última atualização 17/12/2026",
+  "verificado": "2026-12-28"
+ },
+ "garvonesa": {
+  "nome": "Associação de Agricultores do Campo Branco",
+  "sigla": null,
+  "papel": "entidade indicada pela DGAV como gestora do livro genealógico",
+  "fonte": "https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf",
+  "documento": "DGAV — Moradas e contactos das associações de criadores gestoras de livros genealógicos de raças autóctones; última atualização 17/12/2026",
+  "verificado": "2026-12-28"
+ },
+ "jarmelista": {
+  "nome": "Associação dos Criadores de Ruminantes do Concelho da Guarda",
+  "sigla": "ACRIGUARDA",
+  "papel": "entidade indicada pela DGAV como gestora do livro genealógico",
+  "fonte": "https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf",
+  "documento": "DGAV — Moradas e contactos das associações de criadores gestoras de livros genealógicos de raças autóctones; última atualização 17/12/2026",
+  "verificado": "2026-12-28"
  },
  "marinhoa": {
-  "nome": "Site da associação de criadores (eabl.pt)",
+  "nome": "Associação para o Desenvolvimento da Estação de Apoio à Bovinicultura Leiteira",
+  "sigla": "EABL",
+  "papel": "entidade indicada pela DGAV como gestora do livro genealógico",
+  "fonte": "https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf",
+  "documento": "DGAV — Moradas e contactos das associações de criadores gestoras de livros genealógicos de raças autóctones; última atualização 17/12/2026",
+  "verificado": "2026-12-28",
   "site": "https://eabl.pt/",
-  "fonte": "https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/racas-autoctones/bovinos/",
-  "verificado": "2026-11-22"
+  "nota": "Para a DOP Carne Marinhoa, a DGADR indica outro agrupamento: Associação de Criadores de Bovinos da Raça Marinhoa (ver ficha da raça)."
  },
  "maronesa": {
-  "nome": "Site da associação de criadores (marones.pt)",
-  "site": "https://marones.pt/",
-  "fonte": "https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/racas-autoctones/bovinos/",
-  "verificado": "2026-11-22"
+  "nome": "Associação de Criadores do Maronês",
+  "sigla": "ACM",
+  "papel": "entidade indicada pela DGAV como gestora do livro genealógico",
+  "fonte": "https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf",
+  "documento": "DGAV — Moradas e contactos das associações de criadores gestoras de livros genealógicos de raças autóctones; última atualização 17/12/2026",
+  "verificado": "2026-12-28",
+  "site": "https://marones.pt/"
  },
  "mertolenga": {
-  "nome": "Site da associação de criadores (mertolenga.com)",
-  "site": "https://mertolenga.com/",
-  "fonte": "https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/racas-autoctones/bovinos/",
-  "verificado": "2026-11-22"
+  "nome": "Associação de Criadores de Bovinos Mertolengos",
+  "sigla": "ACBM",
+  "papel": "entidade indicada pela DGAV como gestora do livro genealógico",
+  "fonte": "https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf",
+  "documento": "DGAV — Moradas e contactos das associações de criadores gestoras de livros genealógicos de raças autóctones; última atualização 17/12/2026",
+  "verificado": "2026-12-28",
+  "site": "https://mertolenga.com/"
  },
  "minhota": {
-  "nome": "Site da associação de criadores (apacra.pt)",
-  "site": "https://apacra.pt/",
-  "fonte": "https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/racas-autoctones/bovinos/",
-  "verificado": "2026-11-22"
+  "nome": "Associação Portuguesa de Criadores dos Bovinos da Raça Minhota",
+  "sigla": "APACRA",
+  "papel": "entidade indicada pela DGAV como gestora do livro genealógico",
+  "fonte": "https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf",
+  "documento": "DGAV — Moradas e contactos das associações de criadores gestoras de livros genealógicos de raças autóctones; última atualização 17/12/2026",
+  "verificado": "2026-12-28",
+  "site": "https://apacra.pt/"
  },
  "mirandesa": {
-  "nome": "Associação de Criadores de Bovinos da Raça Mirandesa",
-  "site": "https://mirandesa.pt/",
-  "fonte": "https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/racas-autoctones/bovinos/",
-  "verificado": "2026-11-22"
+  "nome": "Associação dos Criadores de Bovinos de Raça Mirandesa",
+  "sigla": "ACBRM",
+  "papel": "entidade indicada pela DGAV como gestora do livro genealógico",
+  "fonte": "https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf",
+  "documento": "DGAV — Moradas e contactos das associações de criadores gestoras de livros genealógicos de raças autóctones; última atualização 17/12/2026",
+  "verificado": "2026-12-28",
+  "site": "https://mirandesa.pt/"
  },
  "preta": {
-  "nome": "Site da associação de criadores (racapreta.com.pt)",
-  "site": "https://racapreta.com.pt/",
-  "fonte": "https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/racas-autoctones/bovinos/",
-  "verificado": "2026-11-22"
+  "nome": "Associação de Criadores de Bovinos da Raça Preta",
+  "sigla": "ACBRP",
+  "papel": "entidade indicada pela DGAV como gestora do livro genealógico",
+  "fonte": "https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf",
+  "documento": "DGAV — Moradas e contactos das associações de criadores gestoras de livros genealógicos de raças autóctones; última atualização 17/12/2026",
+  "verificado": "2026-12-28",
+  "site": "https://racapreta.com.pt/"
  },
  "ramo-grande": {
-  "nome": "Site da associação de criadores (bovinoramogrande.pt)",
-  "site": "https://bovinoramogrande.pt/",
-  "fonte": "https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/racas-autoctones/bovinos/",
-  "verificado": "2026-11-22"
+  "nome": "Direção Regional de Agricultura e Desenvolvimento Rural",
+  "sigla": "DRADR",
+  "papel": "entidade indicada pela DGAV como gestora do livro genealógico",
+  "fonte": "https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf",
+  "documento": "DGAV — Moradas e contactos das associações de criadores gestoras de livros genealógicos de raças autóctones; última atualização 17/12/2026",
+  "verificado": "2026-12-28",
+  "site": "https://bovinoramogrande.pt/"
+ },
+ "brava-dos-acores": {
+  "nome": "Direção Regional da Agricultura e Veterinária e Alimentação",
+  "sigla": "DRAVA",
+  "papel": "entidade indicada pela DGAV como gestora do livro genealógico",
+  "fonte": "https://www.dgav.pt/wp-content/uploads/2026/12/Contactos-RACAS-AUTOCTONES_17-12-2026.pdf",
+  "documento": "DGAV — Moradas e contactos das associações de criadores gestoras de livros genealógicos de raças autóctones; última atualização 17/12/2026",
+  "verificado": "2026-12-28"
  }
 }
