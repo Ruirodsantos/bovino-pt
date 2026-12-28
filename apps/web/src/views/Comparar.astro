@@ -57,6 +57,8 @@ const D: Record<string, [string, string, string, string]> = {
   region: ["Mostrar só a região", "Show only region", "Mostrar solo la región", "Afficher seulement la région"], allRegions: ["Todas", "All", "Todas", "Toutes"],
   share: ["Copiar ligação", "Copy link", "Copiar enlace", "Copier le lien"], copied: ["Ligação copiada.", "Link copied.", "Enlace copiado.", "Lien copié."],
   clear: ["Limpar", "Clear", "Limpiar", "Effacer"], example: ["Ver um exemplo", "See an example", "Ver un ejemplo", "Voir un exemple"],
+  pick1: ["{n} selecionada: escolha mais uma raça (até três) para comparar.", "{n} selected: choose one more breed (up to three) to compare.", "{n} seleccionada: elija una raza más (hasta tres) para comparar.", "{n} sélectionnée : choisissez au moins une autre race (jusqu’à trois) pour comparer."],
+  badParam: ["Alguns parâmetros da ligação foram ignorados (raça repetida ou desconhecida, ano fora da série 2017–2023 ou região inválida).", "Some link parameters were ignored (repeated or unknown breed, year outside the 2017–2023 series or invalid region).", "Se ignoraron algunos parámetros del enlace (raza repetida o desconocida, año fuera de la serie 2017–2023 o región no válida).", "Certains paramètres du lien ont été ignorés (race répétée ou inconnue, année hors de la série 2017–2023 ou région invalide)."],
   pick: ["Escolha pelo menos duas raças para comparar.", "Choose at least two breeds to compare.", "Elija al menos dos razas para comparar.", "Choisissez au moins deux races à comparer."],
   noJs: ["O comparador precisa de JavaScript. Pode consultar cada raça nas fichas.", "The comparison tool needs JavaScript. You can still read each breed's page.", "El comparador necesita JavaScript. Puede consultar cada raza en sus fichas.", "Le comparateur nécessite JavaScript. Vous pouvez consulter la fiche de chaque race."],
   rowBreed: ["Dado", "Item", "Dato", "Donnée"],
@@ -150,17 +152,38 @@ const title = UI.title;
   ySel.value = years[years.length - 1];
   rSel.innerHTML = `<option value="">${esc(UI.allRegions)}</option>` + cfg.regions.map((r) => `<option value="${esc(r)}">${esc(r)}</option>`).join("");
   fillSlots();
+  let ignored = false;
   function readUrl() {
-    const q = new URLSearchParams(location.search);
-    const r = (q.get("r") || "").split(",").filter((x) => bySlug[x]).slice(0, 3);
-    r.forEach((v, i) => { slots[i].value = v; });
-    if (q.get("y") && years.includes(q.get("y")!)) ySel.value = q.get("y")!;
+    const q = new URLSearchParams(location.search); ignored = false;
+    const raw = (q.get("r") || "").split(",").map((x) => x.trim()).filter(Boolean);
+    const ok: string[] = [];
+    raw.forEach((x) => { if (bySlug[x] && !ok.includes(x) && ok.length < 3) ok.push(x); else ignored = true; });
+    const g = q.get("g"); const gi = g === null ? -1 : Number(g);
+    if (g !== null && !(Number.isInteger(gi) && gi >= 0 && gi < cfg.regions.length)) ignored = true;
+    rSel.value = gi >= 0 && gi < cfg.regions.length ? cfg.regions[gi] : "";
+    ySel.value = years[years.length - 1];
+    if (q.get("y") !== null) { if (years.includes(q.get("y")!)) ySel.value = q.get("y")!; else ignored = true; }
+    slots.forEach((sl) => (sl.value = ""));
+    fillSlotsKeep(ok);
+    ok.forEach((v, i) => { slots[i].value = v; });
+  }
+  function fillSlotsKeep(keep: string[]) {
+    const reg = rSel.value;
+    slots.forEach((s) => {
+      const opts = list.filter((b) => !reg || b.regions.includes(reg) || keep.includes(b.slug));
+      s.innerHTML = `<option value="">${esc(UI.none)}</option>` + opts.map((b) => `<option value="${b.slug}">${esc(b.name)}</option>`).join("");
+    });
   }
   const chosen = () => { const seen = new Set<string>(); return slots.map((s) => s.value).filter((v) => v && !seen.has(v) && seen.add(v)); };
-  function writeUrl() {
+  function urlFor() {
     const c = chosen(); const q = new URLSearchParams();
-    if (c.length) q.set("r", c.join(",")); if (c.length) q.set("y", ySel.value);
-    history.replaceState(null, "", location.pathname + (q.toString() ? "?" + q : ""));
+    if (c.length) { q.set("r", c.join(",")); q.set("y", ySel.value); }
+    const gi = cfg.regions.indexOf(rSel.value); if (gi >= 0) q.set("g", String(gi));
+    return location.pathname + (q.toString() ? "?" + q : "");
+  }
+  function writeUrl(push = true) {
+    const u = urlFor();
+    if (u !== location.pathname + location.search) (push ? history.pushState : history.replaceState).call(history, null, "", u);
   }
   function cell(b: Row, kind: string): string {
     const y = ySel.value;
@@ -186,10 +209,11 @@ const title = UI.title;
     }
     return "";
   }
-  function render() {
+  function render(push = true) {
     const c = chosen().map((s) => bySlug[s]);
     const out = $("cmp-out"), st = $("cmp-status");
-    if (c.length < 2) { out.innerHTML = ""; st.textContent = UI.pick; writeUrl(); return; }
+    const note = ignored ? " " + UI.badParam : "";
+    if (c.length < 2) { out.innerHTML = ""; st.textContent = (c.length === 1 ? UI.pick1.replace("{n}", c[0].name) : UI.pick) + note; if (push) writeUrl(); return; }
     const y = ySel.value;
     const sec = (t: string) => `<tr class="sec"><th scope="colgroup" colspan="${c.length + 1}">${esc(t)}</th></tr>`;
     const row = (label: string, kind: string) => `<tr><th scope="row">${esc(label)}</th>${c.map((b) => `<td>${cell(b, kind)}</td>`).join("")}</tr>`;
@@ -198,19 +222,20 @@ const title = UI.title;
       sec(`${UI.serTitle} · ${y}`) + row(UI.males, "m") + row(UI.females, "f") + row(UI.total, "t") +
       sec(UI.fem2) + row("2015", "f15") + row("2024", "f24") +
       sec(UI.dop) + row(UI.dop, "dop") + row(UI.aptT, "apt") + row(UI.ficha, "ficha") + `</tbody></table>`;
-    st.textContent = c.map((b) => b.name).join(", ") + " · " + y;
-    writeUrl();
+    st.textContent = c.map((b) => b.name).join(", ") + " · " + y + note;
+    if (push) writeUrl();
   }
-  slots.forEach((s) => s.addEventListener("change", render));
-  ySel.addEventListener("change", render);
-  rSel.addEventListener("change", () => { fillSlots(); render(); });
-  $("cmp-clear").addEventListener("click", () => { slots.forEach((s) => (s.value = "")); rSel.value = ""; fillSlots(); render(); slots[0].focus(); });
-  $("cmp-ex").addEventListener("click", () => { rSel.value = ""; fillSlots(); cfg.ex.forEach((v, i) => (slots[i].value = v)); render(); });
+  slots.forEach((s) => s.addEventListener("change", () => { ignored = false; render(); }));
+  ySel.addEventListener("change", () => { ignored = false; render(); });
+  rSel.addEventListener("change", () => { ignored = false; const keep = chosen(); fillSlotsKeep(keep); keep.forEach((v, i) => (slots[i].value = v)); render(); });
+  $("cmp-clear").addEventListener("click", () => { ignored = false; slots.forEach((s) => (s.value = "")); rSel.value = ""; fillSlotsKeep([]); render(); slots[0].focus(); });
+  $("cmp-ex").addEventListener("click", () => { ignored = false; rSel.value = ""; fillSlotsKeep(cfg.ex); cfg.ex.forEach((v, i) => (slots[i].value = v)); render(); });
   $("cmp-share").addEventListener("click", async () => {
-    writeUrl(); const url = location.href; const st = $("cmp-status");
+    const url = location.origin + urlFor(); const st = $("cmp-status");
     try { await navigator.clipboard.writeText(url); st.textContent = UI.copied; } catch { st.textContent = url; }
   });
+  window.addEventListener("popstate", () => { readUrl(); render(false); });
   readUrl();
   $("cmp-ctl").hidden = false;
-  render();
+  render(false);
 </script>

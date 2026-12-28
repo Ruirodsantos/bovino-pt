@@ -218,6 +218,18 @@ sections:
     sources:
     - label: Pliego de condiciones (DGADR)
       url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Ramo_Grande_DOP.pdf
+  - title: Categorías de la DOP (DGADR)
+    list:
+    - En la DOP, los nombres de las categorías siguen la edad y el peso mínimo de canal indicados; no se aplican a la carne en general ni al animal vivo.
+    - 'Vitelão: de 8 a menos de 12 meses, canal mínima 110 kg.'
+    - 'Novilho (macho entero): de 12 a menos de 24 meses, 130 kg.'
+    - 'Novilha (hembra): 12 meses o más, 120 kg.'
+    - 'Touro (macho entero): 24 meses o más, 200 kg.'
+    - 'Castrado: 12 meses o más, 130 kg.'
+    - 'Vaca (ya ha parido): 200 kg.'
+    sources:
+    - label: Carne Ramo Grande DOP (DGADR)
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/1080-carne-ramo-grande-dop
   - title: Área geográfica
     paras:
     - Las nueve islas de las Azores.

@@ -218,6 +218,18 @@ sections:
     sources:
     - label: Caderno de especificações (DGADR)
       url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Ramo_Grande_DOP.pdf
+  - title: Categorias da DOP (DGADR)
+    list:
+    - Na DOP, os nomes das categorias seguem a idade e o peso mínimo de carcaça abaixo; não se aplicam à carne em geral nem ao animal vivo.
+    - 'Vitelão: 8 a menos de 12 meses, carcaça mínima 110 kg.'
+    - 'Novilho (macho inteiro): 12 a menos de 24 meses, 130 kg.'
+    - 'Novilha: 12 meses ou mais, 120 kg.'
+    - 'Touro (macho inteiro): 24 meses ou mais, 200 kg.'
+    - 'Castrado: 12 meses ou mais, 130 kg.'
+    - 'Vaca (já pariu): 200 kg.'
+    sources:
+    - label: Carne Ramo Grande DOP (DGADR)
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/1080-carne-ramo-grande-dop
   - title: Área geográfica
     paras:
     - As nove ilhas dos Açores.

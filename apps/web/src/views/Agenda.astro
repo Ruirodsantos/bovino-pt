@@ -10,13 +10,19 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const T = tr(lang);
 const reg = JSON.parse(fs.readFileSync(path.join(process.cwd(), "../../data/registry/agenda.json"), "utf-8"));
-const need = ["nome", "data_inicio", "data_fim", "municipio", "organizador", "url", "verificado_em"];
+const need = ["id", "tipo", "pecuario", "nome", "data_inicio", "data_fim", "municipio", "organizador", "url", "verificado_em"];
 const events: any[] = [...reg.eventos].sort((a, b) => a.data_inicio.localeCompare(b.data_inicio));
 for (const e of events) {
   for (const k of need) if (!e[k]) throw new Error(`agenda.json: evento sem «${k}»`);
   if (!/^2027-\d\d-\d\d$/.test(e.data_inicio) || !/^2027-\d\d-\d\d$/.test(e.data_fim)) throw new Error(`agenda.json: só são admitidas datas de 2027 (${e.nome})`);
   if (!/^https:\/\//.test(e.url)) throw new Error(`agenda.json: URL inválido (${e.nome})`);
 }
+const TIPO: Record<string, string> = { geral: T("Feira agrícola geral", "General agricultural fair", "Feria agrícola general", "Foire agricole générale"), profissional: T("Feira profissional", "Trade fair", "Feria profesional", "Foire professionnelle") };
+const PEC: Record<string, string> = {
+  confirmado: T("confirmado pelo organizador", "confirmed by the organiser", "confirmado por el organizador", "confirmé par l’organisateur"),
+  referido: T("referido em termos gerais; bovinos e datas por confirmar", "mentioned in general terms; cattle and dates to be confirmed", "mencionado en términos generales; bovinos y fechas por confirmar", "mentionné en termes généraux ; bovins et dates à confirmer"),
+  por_confirmar: T("por confirmar", "to be confirmed", "por confirmar", "à confirmer"),
+};
 const title = T("Agenda e feiras", "Events and fairs", "Agenda y ferias", "Agenda et foires");
 const L = (u: string, t: string) => `<a href="${u}" rel="noopener">${t} ↗</a>`;
 ---
@@ -27,12 +33,20 @@ const L = (u: string, t: string) => `<a href="${u}" rel="noopener">${t} ↗</a>`
     <p class="lede">{T("Só publicamos uma data quando o organizador ou o município a confirma numa página oficial, com a data em que a verificámos. Não usamos datas de edições anteriores nem estimativas.", "We only publish a date when the organiser or municipality confirms it on an official page, with the date we checked it. We do not use dates from earlier editions, nor estimates.", "Solo publicamos una fecha cuando el organizador o el municipio la confirma en una página oficial, con la fecha en que la comprobamos. No usamos fechas de ediciones anteriores ni estimaciones.", "Nous ne publions une date que lorsque l'organisateur ou la commune la confirme sur une page officielle, avec la date de notre vérification. Nous n'utilisons ni dates d'éditions précédentes ni estimations.")}</p>
 
     <h2>{T("Datas confirmadas para 2027", "Confirmed dates for 2027", "Fechas confirmadas para 2027", "Dates confirmées pour 2027")}</h2>
+    <p class="srcs" style="margin-top:0">{T("São feiras agrícolas gerais ou profissionais. Só afirmamos concursos ou exposições de bovinos quando o organizador os confirma; até lá, o programa pecuário aparece como «por confirmar».", "These are general or trade agricultural fairs. We only state cattle shows or exhibitions when the organiser confirms them; until then the livestock programme is shown as “to be confirmed”.", "Son ferias agrícolas generales o profesionales. Solo afirmamos concursos o exposiciones de bovinos cuando el organizador los confirma; hasta entonces el programa ganadero figura «por confirmar».", "Ce sont des foires agricoles générales ou professionnelles. Nous n’affirmons concours ou expositions de bovins que si l’organisateur les confirme ; d’ici là, le programme d’élevage est « à confirmer ».")}</p>
+    {events.length > 0 && <div class="agenda-filter"><label for="ag-tipo">{T("Tipo de feira", "Fair type", "Tipo de feria", "Type de foire")}</label>
+      <select id="ag-tipo"><option value="">{T("Todas", "All", "Todas", "Toutes")}</option><option value="geral">{TIPO.geral}</option><option value="profissional">{TIPO.profissional}</option></select>
+      <span id="ag-count" role="status" aria-live="polite"></span></div>}
     {events.length ? (
-      <ul class="agenda-list">{events.map((e) => <li><strong>{e.nome}</strong><br />{fmtDate(e.data_inicio, lang)}{e.data_fim !== e.data_inicio ? ` → ${fmtDate(e.data_fim, lang)}` : ""} · {e.municipio} · {e.organizador}<br /><small><Fragment set:html={L(e.url, T("Página do organizador", "Organiser's page", "Página del organizador", "Page de l'organisateur"))} /> · {T("verificado em", "checked on", "verificado el", "vérifié le")} {fmtDate(e.verificado_em, lang)}</small></li>)}</ul>
+      <ul class="agenda-list">{events.map((e) => <li id={e.id} data-tipo={e.tipo}><strong>{e.nome}</strong> <span class="ag-chip">{TIPO[e.tipo]}</span><br />{fmtDate(e.data_inicio, lang)}{e.data_fim !== e.data_inicio ? ` → ${fmtDate(e.data_fim, lang)}` : ""} · {e.municipio}<br /><small>{T("Organizador", "Organiser", "Organizador", "Organisateur")}: {e.organizador}</small>
+        <p class="ag-livestock"><strong>{T("Programa pecuário", "Livestock programme", "Programa ganadero", "Programme d’élevage")}:</strong> {PEC[e.pecuario]}</p>
+        <p class="ag-note"><small>{lang === "pt" ? e.nota : (e["nota_" + lang] ?? e.nota)}</small></p>
+        <small><a href={e.url} rel="noopener">{T("Página do organizador", "Organiser’s page", "Página del organizador", "Page de l’organisateur")} ↗</a> · {T("verificado em", "checked on", "verificado el", "vérifié le")} {fmtDate(e.verificado_em, lang)} · <a href={`#${e.id}`}>{T("ligação para esta feira", "link to this fair", "enlace a esta feria", "lien vers cette foire")}</a> · <button type="button" class="ag-ics" data-id={e.id}>{T("Adicionar ao calendário (.ics)", "Add to calendar (.ics)", "Añadir al calendario (.ics)", "Ajouter au calendrier (.ics)")}</button></small></li>)}</ul>
+      <p class="srcs">{T("O ficheiro .ics é criado no seu navegador, não recolhemos dados. As datas devem ser reconfirmadas na página do organizador antes de viajar.", "The .ics file is created in your browser; we collect no data. Re-check dates on the organiser’s page before travelling.", "El archivo .ics se crea en su navegador; no recogemos datos. Vuelva a comprobar las fechas en la página del organizador antes de viajar.", "Le fichier .ics est créé dans votre navigateur ; nous ne collectons aucune donnée. Revérifiez les dates sur la page de l’organisateur avant de vous déplacer.")}</p>
+      <script type="application/json" id="ag-data" set:html={JSON.stringify(events.map((e) => ({ id: e.id, n: e.nome, s: e.data_inicio, e: e.data_fim, l: e.municipio, u: e.url, v: e.verificado_em })))}></script>
     ) : (
       <div class="agenda-empty" style="padding:1.4em 1.2em;border:1px dashed rgba(41,61,48,.35);border-radius:14px;margin:1em 0">
-        <p style="margin:0 0 .5em"><strong>{T("Ainda não há datas de 2027 confirmadas por município ou organizador nas fontes que consultámos.", "There are no 2027 dates confirmed by a municipality or organiser in the sources we checked yet.", "Aún no hay fechas de 2027 confirmadas por un municipio u organizador en las fuentes que consultamos.", "Aucune date de 2027 n'est encore confirmée par une commune ou un organisateur dans les sources consultées.")}</strong></p>
-        <p style="margin:0">{T("Por exemplo, a Feira Nacional de Agricultura (Santarém) decorreu de 6 a 14 de junho em 2026; para 2027 não encontrámos uma data confirmada pelo organizador, por isso não a indicamos. Última verificação:", "For example, the Feira Nacional de Agricultura (Santarém) ran from 6 to 14 June in 2026; for 2027 we found no date confirmed by the organiser, so we do not list one. Last check:", "Por ejemplo, la Feira Nacional de Agricultura (Santarém) se celebró del 6 al 14 de junio de 2026; para 2027 no hemos encontrado una fecha confirmada por el organizador, por lo que no la indicamos. Última comprobación:", "Par exemple, la Feira Nacional de Agricultura (Santarém) s'est tenue du 6 au 14 juin 2026 ; pour 2027 nous n'avons trouvé aucune date confirmée par l'organisateur, nous n'en indiquons donc pas. Dernière vérification :")} {fmtDate(reg.atualizado, lang)}.</p>
+        <p style="margin:0"><strong>{T("Ainda não há datas de 2027 confirmadas nas fontes consultadas.", "No 2027 dates are confirmed in the sources checked yet.", "Aún no hay fechas de 2027 confirmadas en las fuentes consultadas.", "Aucune date de 2027 n’est encore confirmée dans les sources consultées.")}</strong></p>
       </div>
     )}
 
@@ -43,8 +57,35 @@ const L = (u: string, t: string) => `<a href="${u}" rel="noopener">${t} ↗</a>`
       <li><strong>{T("Pelos recintos e feiras nacionais.", "Through venues and national fairs.", "Por los recintos y ferias nacionales.", "Par les sites et foires nationales.")}</strong> {T("A Feira Nacional de Agricultura, em Santarém, inclui exposição de raças autóctones e concursos; confirme as datas no sítio do organizador.", "The Feira Nacional de Agricultura in Santarém includes native-breed exhibitions and shows; confirm the dates on the organiser's site.", "La Feira Nacional de Agricultura, en Santarém, incluye exposición de razas autóctonas y concursos; confirme las fechas en el sitio del organizador.", "La Feira Nacional de Agricultura, à Santarém, comprend exposition de races autochtones et concours ; confirmez les dates sur le site de l'organisateur.")}</li>
       <li><strong>{T("Para comprar ou vender gado.", "To buy or sell cattle.", "Para comprar o vender ganado.", "Pour acheter ou vendre du bétail.")}</strong> {T("Veja primeiro as regras de identificação e circulação no", "First see the identification and movement rules in the", "Vea primero las reglas de identificación y circulación en la", "Consultez d'abord les règles d'identification et de circulation dans le")} <a href={`${href(lang)}criadores/`}>{T("guia do criador", "breeder's guide", "guía del criador", "guide de l'éleveur")}</a> {T("e como ler os preços no", "and how to read prices in the", "y cómo leer los precios en la", "et comment lire les prix dans le")} <a href={`${href(lang)}mercado-em-portugal/`}>{T("guia de mercado", "market guide", "guía de mercado", "guide du marché")}</a>.</li>
     </ol>
-    <p class="srcs">{T("Fontes consultadas a 28/12/2026: notícias da Lusa/Agroportal sobre a FNA 2026 (6 a 14 de junho, CNEMA, Santarém). Os dados desta página ficam em data/registry/agenda.json; um evento sem município, organizador, URL oficial e data de verificação não entra (a build falha).", "Sources checked on 28/12/2026: Lusa/Agroportal reports on FNA 2026 (6 to 14 June, CNEMA, Santarém). This page's data live in data/registry/agenda.json; an event without municipality, organiser, official URL and check date is rejected (the build fails).", "Fuentes consultadas el 28/12/2026: noticias de Lusa/Agroportal sobre la FNA 2026 (6 a 14 de junio, CNEMA, Santarém). Los datos de esta página están en data/registry/agenda.json; un evento sin municipio, organizador, URL oficial y fecha de verificación no entra (la build falla).", "Sources consultées le 28/12/2026 : dépêches Lusa/Agroportal sur la FNA 2026 (6 au 14 juin, CNEMA, Santarém). Les données de cette page sont dans data/registry/agenda.json ; un événement sans commune, organisateur, URL officielle et date de vérification est rejeté (la build échoue).")}</p>
+    <p class="srcs">{T("Fontes verificadas a 28/12/2026: páginas dos organizadores (Ovibeja/ACOS, CNEMA) e comunicados do AgroGlobal. Os dados desta página ficam em data/registry/agenda.json; um evento sem município, organizador, URL oficial e data de verificação é rejeitado (a build falha).", "Sources checked on 28/12/2026: organisers’ pages (Ovibeja/ACOS, CNEMA) and AgroGlobal press releases. This page’s data live in data/registry/agenda.json; an event without municipality, organiser, official URL and check date is rejected (the build fails).", "Fuentes comprobadas el 28/12/2026: páginas de los organizadores (Ovibeja/ACOS, CNEMA) y comunicados de AgroGlobal. Los datos de esta página están en data/registry/agenda.json; un evento sin municipio, organizador, URL oficial y fecha de verificación se rechaza (la build falla).", "Sources vérifiées le 28/12/2026 : pages des organisateurs (Ovibeja/ACOS, CNEMA) et communiqués d’AgroGlobal. Les données de cette page sont dans data/registry/agenda.json ; un événement sans commune, organisateur, URL officielle et date de vérification est rejeté (la build échoue).")}</p>
     <h2>{T("Continuar", "Next", "Continuar", "Continuer")}</h2>
     <ToolCards lang={lang} current="agenda" />
   </div></article>
 </Base>
+<style is:global>
+  .agenda-list{list-style:none;padding:0;display:grid;gap:1rem;margin:1rem 0}
+  .agenda-list li{padding:1rem 1.2rem;border:1px solid rgba(41,61,48,.2);border-radius:14px;background:rgba(255,255,255,.65);scroll-margin-top:90px}
+  .agenda-list li:target{border-color:#183C32;box-shadow:0 0 0 3px rgba(24,60,50,.15)}
+  .ag-chip{display:inline-block;font-size:.75rem;padding:.1em .6em;border-radius:99px;background:#e8ece4;color:#183C32;margin-left:.4em}
+  .ag-livestock{margin:.5em 0 .2em}.ag-note{margin:.2em 0 .5em;color:var(--muted)}
+  .ag-ics{font:inherit;font-size:.85rem;cursor:pointer;border:1px solid #183C32;background:transparent;color:#183C32;border-radius:99px;padding:.35em .9em;min-height:36px}
+  .ag-ics:hover,.ag-ics:focus-visible{background:#183C32;color:#fff;outline:none}.ag-ics:focus-visible{outline:3px solid #b98a2b;outline-offset:2px}
+  .agenda-filter{display:flex;gap:.6em;align-items:center;flex-wrap:wrap;margin:.8rem 0}.agenda-filter select{font:inherit;padding:.4em .6em;border-radius:10px;border:1px solid rgba(41,61,48,.4);min-height:40px}
+</style>
+<script>
+  const data = document.getElementById("ag-data");
+  if (data) {
+    const ev = JSON.parse(data.textContent || "[]") as { id: string; n: string; s: string; e: string; l: string; u: string; v: string }[];
+    const d8 = (iso: string, plus = 0) => { const d = new Date(iso + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + plus); return d.toISOString().slice(0, 10).replace(/-/g, ""); };
+    const esc = (t: string) => t.split("\\").join("\\\\").split(";").join("\\;").split(",").join("\\,").split("\n").join("\\n");
+    document.querySelectorAll<HTMLButtonElement>(".ag-ics").forEach((b) => b.addEventListener("click", () => {
+      const e = ev.find((x) => x.id === b.dataset.id); if (!e) return;
+      const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Bovino Portugues//Agenda//PT", "BEGIN:VEVENT", `UID:${e.id}@bovino-pt`, `DTSTAMP:${d8(e.v)}T000000Z`, `DTSTART;VALUE=DATE:${d8(e.s)}`, `DTEND;VALUE=DATE:${d8(e.e, 1)}`, `SUMMARY:${esc(e.n)}`, `LOCATION:${esc(e.l)}`, `URL:${e.u}`, "DESCRIPTION:" + esc("Confirme as datas em " + e.u), "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+      const url = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
+      const a = document.createElement("a"); a.href = url; a.download = e.id + ".ics"; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }));
+    const sel = document.getElementById("ag-tipo") as HTMLSelectElement, cnt = document.getElementById("ag-count")!;
+    const apply = () => { let n = 0; document.querySelectorAll<HTMLElement>(".agenda-list li").forEach((li) => { const show = !sel.value || li.dataset.tipo === sel.value; li.hidden = !show; if (show) n++; }); cnt.textContent = String(n) + " / " + ev.length; };
+    sel.addEventListener("change", apply); apply();
+  }
+</script>

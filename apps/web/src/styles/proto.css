@@ -37,8 +37,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .ph .burger{display:none;background:none;border:0;color:inherit;font:500 .8rem var(--sans);letter-spacing:.12em;padding:10px}
 @media(max-width:940px){
   .ph .burger{display:block}
-  .ph nav{position:fixed;inset:72px 0 auto;background:var(--ivory);color:var(--green-deep);flex-direction:column;padding:12px 20px 28px;gap:0;transform:translateY(-130%);transition:transform .45s var(--ease);box-shadow:0 20px 40px rgba(0,0,0,.12)}
-  .ph.menu-open nav{transform:none}
+  .ph nav{position:fixed;inset:72px 0 auto;background:var(--ivory);color:var(--green-deep);flex-direction:column;padding:12px 20px 28px;gap:0;transform:translateY(-130%);visibility:hidden;transition:transform .45s var(--ease),visibility 0s linear .45s;box-shadow:0 20px 40px rgba(0,0,0,.12)}
+  .ph.menu-open nav{transform:none;visibility:visible;transition-delay:0s}
+  .ph .burger{min-height:44px;min-width:44px}
+  @media(prefers-reduced-motion:reduce){.ph nav{transition:none}}
   .ph nav a{font:500 1.4rem var(--display);letter-spacing:0;padding:14px 4px;border-bottom:1px solid var(--line);border-radius:0}
 }
 /* hero */
@@ -81,7 +83,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
   .px{animation:px linear both;animation-timeline:view();animation-range:cover}
   @keyframes px{from{transform:translateY(-6%)}to{transform:translateY(6%)}}
 }
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.px,.cue-link i{animation:none}html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}.rv{opacity:1;transform:none;transition:none}.px,.cue-link i{animation:none}html{scroll-behavior:auto}}
 /* strip of breeds */
 .strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 20px 28px;margin:0 calc(50% - 50vw);padding-inline:max(20px,calc(50vw - 620px));scrollbar-width:thin}
 .strip a{flex:0 0 min(78vw,360px);scroll-snap-align:start;text-decoration:none;color:inherit}

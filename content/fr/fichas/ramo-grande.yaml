@@ -218,6 +218,18 @@ sections:
     sources:
     - label: Cahier des charges (DGADR)
       url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Ramo_Grande_DOP.pdf
+  - title: Catégories de l’AOP (DGADR)
+    list:
+    - Dans l’AOP, les noms de catégories suivent l’âge et le poids minimal de carcasse ci-dessous ; ils ne valent ni pour la viande en général ni pour l’animal vivant.
+    - 'Vitelão : 8 à moins de 12 mois, carcasse minimale 110 kg.'
+    - 'Novilho (mâle entier) : 12 à moins de 24 mois, 130 kg.'
+    - 'Novilha (femelle) : 12 mois ou plus, 120 kg.'
+    - 'Touro (mâle entier) : 24 mois ou plus, 200 kg.'
+    - 'Castrado : 12 mois ou plus, 130 kg.'
+    - 'Vaca (a déjà vêlé) : 200 kg.'
+    sources:
+    - label: Carne Ramo Grande DOP (DGADR)
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/1080-carne-ramo-grande-dop
   - title: Aire géographique
     paras:
     - Les neuf îles des Açores.

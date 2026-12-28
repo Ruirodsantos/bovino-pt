@@ -1,5 +1,54 @@
 {
   "atualizado": "2026-12-28",
-  "regra": "Só entram eventos de 2027 com município e organizador identificados, URL da página oficial do organizador/município e data de verificação. Sem datas especulativas nem de edições anteriores.",
-  "eventos": []
+  "regra": "Só entram eventos de 2027 com município e organizador identificados, URL da página oficial do organizador e data de verificação. Sem datas especulativas nem de edições anteriores. 'tipo': geral | profissional. 'pecuario': confirmado | referido | por_confirmar.",
+  "eventos": [
+    {
+      "id": "ovibeja-2027",
+      "nome": "Ovibeja 2027",
+      "tipo": "geral",
+      "data_inicio": "2027-04-21",
+      "data_fim": "2027-04-25",
+      "municipio": "Beja",
+      "organizador": "ACOS — Associação de Agricultores do Sul",
+      "url": "https://www.ovibeja.pt/",
+      "verificado_em": "2026-12-28",
+      "pecuario": "referido",
+      "nota": "A página do organizador refere em termos gerais «leilões e concursos de gado» e um pavilhão da pecuária, sem datas nem espécies ou raças. Presença de bovinos e programa por confirmar. O nome da cidade não consta da página consultada; Beja é a sede da ACOS e da feira.",
+      "nota_en": "The organiser's page mentions “livestock auctions and contests” and a livestock pavilion in general terms, with no dates, species or breeds. Cattle presence and programme to be confirmed. The page does not name the city; Beja is the seat of ACOS and of the fair.",
+      "nota_es": "La página del organizador menciona en términos generales «subastas y concursos de ganado» y un pabellón de ganadería, sin fechas, especies ni razas. Presencia de bovinos y programa por confirmar. La página no nombra la ciudad; Beja es la sede de ACOS y de la feria.",
+      "nota_fr": "La page de l’organisateur mentionne en termes généraux « ventes aux enchères et concours de bétail » et un pavillon d’élevage, sans dates, espèces ni races. Présence de bovins et programme à confirmer. La page ne nomme pas la ville ; Beja est le siège d’ACOS et de la foire."
+    },
+    {
+      "id": "fna-2027",
+      "nome": "FNA 27 — Feira Nacional de Agricultura / Feira do Ribatejo",
+      "tipo": "geral",
+      "data_inicio": "2027-06-05",
+      "data_fim": "2027-06-13",
+      "municipio": "Santarém",
+      "organizador": "CNEMA (página do evento publicada em cnema.pt; o organizador não vem nomeado na página)",
+      "url": "https://www.cnema.pt/events/fna-27-feira-nacional-de-agricultura-feira-do-ribatejo/",
+      "verificado_em": "2026-12-28",
+      "pecuario": "por_confirmar",
+      "nota": "A página do evento não menciona concursos nem exposições de gado; tema central: leite e lacticínios. Programa pecuário por confirmar (em edições anteriores houve concursos de raças autóctones, mas isso não confirma 2027).",
+      "nota_en": "The event page mentions no livestock contests or exhibitions; its central theme is milk and dairy products. Livestock programme to be confirmed (earlier editions had native-breed contests, which does not confirm 2027).",
+      "nota_es": "La página del evento no menciona concursos ni exposiciones de ganado; su tema central es la leche y los lácteos. Programa ganadero por confirmar (ediciones anteriores tuvieron concursos de razas autóctonas, lo que no confirma 2027).",
+      "nota_fr": "La page de l’événement ne mentionne ni concours ni expositions de bétail ; son thème central est le lait et les produits laitiers. Programme d’élevage à confirmer (les éditions précédentes avaient des concours de races autochtones, ce qui ne confirme pas 2027)."
+    },
+    {
+      "id": "agroglobal-2027",
+      "nome": "AgroGlobal 2027",
+      "tipo": "profissional",
+      "data_inicio": "2027-09-07",
+      "data_fim": "2027-09-09",
+      "municipio": "Santarém (CNEMA) e Almeirim (Quinta da Alorna)",
+      "organizador": "AgroGlobal",
+      "url": "https://agroglobal.pt/eventos/agroglobal27/visitantes",
+      "verificado_em": "2026-12-28",
+      "pecuario": "por_confirmar",
+      "nota": "Feira dirigida a profissionais. A página do organizador só mostrou o aviso de cookies na nossa leitura automática; as datas e locais foram confirmados em comunicados do próprio AgroGlobal (publicados no Agroportal). Sem programa pecuário confirmado.",
+      "nota_en": "Trade fair for professionals. In our automated reading the organiser's page showed only a cookie notice; dates and venues were confirmed in AgroGlobal's own press releases (published on Agroportal). No livestock programme confirmed.",
+      "nota_es": "Feria para profesionales. En nuestra lectura automática la página del organizador solo mostró el aviso de cookies; las fechas y sedes se confirmaron en comunicados del propio AgroGlobal (publicados en Agroportal). Sin programa ganadero confirmado.",
+      "nota_fr": "Foire pour professionnels. Lors de notre lecture automatisée, la page de l’organisateur n’affichait que l’avis de cookies ; dates et lieux ont été confirmés par des communiqués d’AgroGlobal (publiés sur Agroportal). Aucun programme d’élevage confirmé."
+    }
+  ]
 }

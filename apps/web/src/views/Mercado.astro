@@ -85,6 +85,7 @@ const cfg = DEMO ? cfgDemo : { UI: { soonTitle: UI.soonTitle, soonBody: UI.soonB
       <button class="btn" id="mk-publish" type="button">{UI.publish}</button>
       <a href={`${href(lang)}criadores/`}>{UI.guide} →</a>
       <a href={`${href(lang)}mercado-em-portugal/`}>{({pt:"Como ler os preços dos bovinos →",en:"How to read cattle prices →",es:"Cómo leer los precios de los bovinos →",fr:"Comment lire les prix des bovins →"} as Record<string,string>)[lang]}</a>
+      <a href={`${href(lang)}glossario/`}>{({pt:"Glossário: vitelo, novilho, carcaça… →",en:"Glossary: calf, novilho, carcass… →",es:"Glosario: ternero, novilho, canal… →",fr:"Glossaire : veau, novilho, carcasse… →"} as Record<string,string>)[lang]}</a>
       {DEMO && <button type="button" id="mk-reset" class="chip-btn">{UI.resetDemo}</button>}
     </div>
     {DEMO && <div id="mk-filters" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.7em;margin:1em 0"></div>}
@@ -230,7 +231,7 @@ const cfg = DEMO ? cfgDemo : { UI: { soonTitle: UI.soonTitle, soonBody: UI.soonB
       "<label>" + esc(UI.f_desc) + "<textarea name=\"desc\" rows=\"3\" maxlength=\"400\">" + esc(e.desc || "") + "</textarea></label>" +
       "<label>" + esc(UI.f_contact) + "<input name=\"contact\" value=\"" + esc(e.contact || "") + "\"></label>" +
       "<p class=\"mk-meta\">" + esc(UI.f_photos) + "</p>" +
-      "<label class=\"chk\"><input type=\"checkbox\" name=\"consent\"><span>" + esc(UI.f_consent) + "</span></label>" +
+      "<label class=\"chk\"><input type=\"checkbox\" name=\"consent\"" + (l ? " checked" : "") + "><span>" + esc(UI.f_consent) + "</span></label>" +
       "<p class=\"err\" id=\"f-err\" role=\"alert\"></p>" +
       "<div style=\"display:flex;gap:.6em;flex-wrap:wrap\"><button class=\"btn\" type=\"submit\">" + esc(UI.f_save) + "</button><button class=\"chip-btn\" type=\"button\" id=\"f-cancel\">" + esc(UI.f_cancel) + "</button></div></form>");
     $("f-cancel").addEventListener("click", hide);

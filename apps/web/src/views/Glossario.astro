@@ -1,0 +1,77 @@
+---
+import Base from "../layouts/Base.astro";
+import Crumbs from "../components/Crumbs.astro";
+import ToolCards from "../components/ToolCards.astro";
+import { TERMS } from "../lib/glossario";
+import { href, tr, type Lang } from "../i18n";
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const T = tr(lang);
+const li = ["pt", "en", "es", "fr"].indexOf(lang);
+const title = T("Glossário do bovino", "Cattle glossary", "Glosario del bovino", "Glossaire du bovin");
+const BASE: Record<string, string> = { legal: T("regulamento", "regulation", "reglamento", "règlement"), oficial: T("fonte oficial", "official source", "fuente oficial", "source officielle"), corrente: T("uso corrente / editorial", "everyday / editorial", "uso corriente / editorial", "usage courant / éditorial") };
+const terms = [...TERMS].sort((a, b) => a.t[li].localeCompare(b.t[li], lang));
+const UI = {
+  q: T("Pesquisar um termo", "Search a term", "Buscar un término", "Rechercher un terme"),
+  f: T("Tipo de definição", "Definition type", "Tipo de definición", "Type de définition"),
+  all: T("Todos", "All", "Todos", "Tous"),
+  none: T("Nenhum termo corresponde.", "No term matches.", "Ningún término coincide.", "Aucun terme ne correspond."),
+  count: T("termos", "terms", "términos", "termes"),
+  src: T("Fontes", "Sources", "Fuentes", "Sources"),
+  ed: T("Definição editorial, sem fonte normativa.", "Editorial definition, no regulatory source.", "Definición editorial, sin fuente normativa.", "Définition éditoriale, sans source normative."),
+};
+---
+<Base lang={lang} title={title} description={T("Termos de carne e gado bovino em Portugal (vitelo, novilho, boi, solar da raça, DOP, peso de carcaça, cotação SIMA…) com definições curtas e fontes.", "Cattle and beef terms used in Portugal (calf, novilho, ox, breed homeland, PDO, carcass weight, SIMA quote…) with short definitions and sources.", "Términos de carne y ganado bovino usados en Portugal (ternero, novilho, buey, solar de la raza, DOP, peso de canal, cotización SIMA…) con definiciones breves y fuentes.", "Termes de viande et d’élevage bovin utilisés au Portugal (veau, novilho, bœuf, terroir de la race, AOP, poids de carcasse, cotation SIMA…) avec définitions brèves et sources.")}>
+  <article class="block" style="border-top:0;padding-top:clamp(90px,10vw,130px)"><div class="wrap narrow">
+    <Crumbs lang={lang} trail={[{ t: T("Mercado", "Market", "Mercado", "Marché"), p: "mercado-em-portugal/" }, { t: title }]} />
+    <h1>{title}</h1>
+    <p class="lede">{T("Definições curtas e originais, com a fonte quando existe. Os termos são os usados em Portugal; os limites de idade e peso mudam entre o regulamento da UE, o boletim SIMA e cada DOP, por isso indicamos de onde vem cada definição. Um nome de carne (vitelão, novilho…) não é uma certificação do animal vivo.", "Short, original definitions, with the source where one exists. Terms are those used in Portugal; age and weight limits differ between EU regulation, the SIMA bulletin and each PDO, so we say where each definition comes from. A meat name (vitelão, novilho…) is not a certification of the live animal.", "Definiciones breves y originales, con la fuente cuando existe. Los términos son los usados en Portugal; los límites de edad y peso cambian entre el reglamento de la UE, el boletín SIMA y cada DOP, por eso indicamos de dónde viene cada definición. Un nombre de carne (vitelão, novilho…) no es una certificación del animal vivo.", "Définitions brèves et originales, avec la source quand elle existe. Les termes sont ceux utilisés au Portugal ; les limites d’âge et de poids diffèrent entre le règlement de l’UE, le bulletin SIMA et chaque AOP, nous indiquons donc l’origine de chaque définition. Un nom de viande (vitelão, novilho…) n’est pas une certification de l’animal vivant.")}</p>
+    <div class="gl-ctl" id="gl-ctl" hidden>
+      <label for="gl-q">{UI.q}</label><input id="gl-q" type="search" autocomplete="off" />
+      <label for="gl-f">{UI.f}</label>
+      <select id="gl-f"><option value="">{UI.all}</option>{Object.entries(BASE).map(([k, v]) => <option value={k}>{v}</option>)}</select>
+      <span id="gl-count" role="status" aria-live="polite"></span>
+    </div>
+    <dl class="gl-list">{terms.map((x) => (
+      <div class="gl-item" id={x.id} data-base={x.base} data-q={(x.t.join(" ") + " " + x.d[li]).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")}>
+        <dt>{x.t[li]} <span class="ag-chip">{BASE[x.base]}</span> <a class="gl-anchor" href={`#${x.id}`} aria-label={T("Ligação para este termo", "Link to this term", "Enlace a este término", "Lien vers ce terme")}>#</a></dt>
+        <dd><p>{x.d[li]}</p>
+          {x.src.length ? <p class="srcs">{UI.src}: {x.src.map((s, i) => <><a href={s.u} rel="noopener">{s.l} ↗</a>{i < x.src.length - 1 ? " · " : ""}</>)}</p> : <p class="srcs">{UI.ed}</p>}
+        </dd>
+      </div>))}</dl>
+    <p id="gl-none" hidden>{UI.none}</p>
+    <h2>{T("Continuar", "Next", "Continuar", "Continuer")}</h2>
+    <ToolCards lang={lang} current="glossario" />
+  </div></article>
+</Base>
+<style is:global>
+  .gl-ctl{display:flex;flex-wrap:wrap;gap:.6em;align-items:center;margin:1rem 0}
+  .gl-ctl label{flex-basis:100%;font-size:.85rem;color:var(--muted);margin-bottom:-.3em}.gl-ctl label+input,.gl-ctl label+select{flex:1 1 220px;max-width:340px}
+  .ag-chip{display:inline-block;font-size:.72rem;font-weight:500;padding:.1em .6em;border-radius:99px;background:#e8ece4;color:#183C32;margin-left:.4em;vertical-align:middle}
+  .gl-ctl input,.gl-ctl select{font:inherit;padding:.5em .7em;border-radius:10px;border:1px solid rgba(41,61,48,.4);min-height:44px;background:#fff}
+  .gl-ctl input:focus-visible,.gl-ctl select:focus-visible{outline:3px solid #b98a2b;outline-offset:2px}
+  .gl-list{margin:1rem 0}.gl-item{padding:1rem 0;border-top:1px solid rgba(41,61,48,.18);scroll-margin-top:90px}
+  .gl-item dt{font-weight:700;font-size:1.1rem;color:#183C32}.gl-item dd{margin:.4em 0 0}.gl-item p{margin:.2em 0}
+  .gl-item:target{background:rgba(24,60,50,.06);border-radius:8px;padding-left:.6rem}
+  .gl-anchor{font-weight:400;color:var(--muted);text-decoration:none;margin-left:.3em}
+</style>
+<script>
+  const ctl = document.getElementById("gl-ctl") as HTMLElement | null;
+  if (ctl) {
+    const q = document.getElementById("gl-q") as HTMLInputElement, f = document.getElementById("gl-f") as HTMLSelectElement;
+    const cnt = document.getElementById("gl-count")!, none = document.getElementById("gl-none")!;
+    const items = [...document.querySelectorAll<HTMLElement>(".gl-item")];
+    const norm = (s: string) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    const lbl = ctl.dataset.l || "";
+    const apply = () => {
+      const t = norm(q.value.trim()); let n = 0;
+      items.forEach((it) => { const ok = (!t || it.dataset.q!.includes(t)) && (!f.value || it.dataset.base === f.value); it.hidden = !ok; if (ok) n++; });
+      cnt.textContent = n + " / " + items.length; none.hidden = n > 0;
+      const u = new URL(location.href); t ? u.searchParams.set("q", q.value.trim()) : u.searchParams.delete("q"); f.value ? u.searchParams.set("t", f.value) : u.searchParams.delete("t");
+      history.replaceState(null, "", u.pathname + u.search + u.hash);
+    };
+    const p = new URLSearchParams(location.search); q.value = p.get("q") || ""; const tt = p.get("t") || ""; if ([...f.options].some((o) => o.value === tt)) f.value = tt;
+    q.addEventListener("input", apply); f.addEventListener("change", apply);
+    ctl.hidden = false; apply();
+  }
+</script>

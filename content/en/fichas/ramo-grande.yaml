@@ -216,6 +216,18 @@ sections:
     sources:
     - label: Caderno de especificações (DGADR)
       url: https://tradicional.dgadr.gov.pt/images/prod_imagens/carne/docs/CE_Ramo_Grande_DOP.pdf
+  - title: DOP categories (DGADR)
+    list:
+    - Within the DOP, category names follow the age and minimum carcass weight below; they do not apply to beef in general or to the live animal.
+    - 'Vitelão: 8 to under 12 months, minimum carcass 110 kg.'
+    - 'Novilho (entire male): 12 to under 24 months, 130 kg.'
+    - 'Novilha (female): 12 months or older, 120 kg.'
+    - 'Touro (entire male): 24 months or older, 200 kg.'
+    - 'Castrado (castrated male): 12 months or older, 130 kg.'
+    - 'Vaca (has calved): 200 kg.'
+    sources:
+    - label: Carne Ramo Grande DOP (DGADR)
+      url: https://tradicional.dgadr.gov.pt/pt/cat/carne/carne-de-bovino/1080-carne-ramo-grande-dop
   - title: Geographical area
     paras:
     - The nine islands of the Azores.
