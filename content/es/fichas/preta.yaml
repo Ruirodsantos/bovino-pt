@@ -96,6 +96,8 @@ sections:
       url: https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/59497
     - label: Despacho n.º 5512/2020 (Diário da República)
       url: https://diariodarepublica.pt/dr/detalhe/despacho/5512-2020-133614824
+    - label: 'Aviso n.º 11694/2009 (Diário da República): registro de la DOP y gestión inactiva desde 2006'
+      url: https://diariodarepublica.pt/dr/detalhe/aviso/11694-2009-1450750
 - id: onde
   title: Dónde encontrar
   summary: Dónde encontrar.
