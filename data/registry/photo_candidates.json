@@ -1,0 +1,78 @@
+{
+ "_nota": "Referências apenas. Licença de republicação NÃO confirmada: não copiar nem fazer hotlink. Sem contacto externo feito.",
+ "racas": {
+  "catrina": {
+   "galeria_oficial": "https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/racas-autoctones/bovinos/catrina/galeria-catrina/",
+   "entidade": "DGAV",
+   "licenca_republicacao": "não confirmada",
+   "estado": "sem imagem publicada; marcador mantido"
+  },
+  "minhota": {
+   "galeria_oficial": "https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/racas-autoctones/bovinos/minhota/galeria-bovina-minhota/",
+   "entidade": "DGAV",
+   "licenca_republicacao": "não confirmada",
+   "estado": "sem imagem publicada; marcador mantido",
+   "autorizacao_possivel": "Ruralbit #494 – candidata a pedido de autorização; não assumir"
+  },
+  "marinhoa": {
+   "galeria_oficial": "https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/racas-autoctones/bovinos/marinhoa/galeria-bovino-marinhoa/",
+   "entidade": "DGAV",
+   "licenca_republicacao": "não confirmada",
+   "estado": "sem imagem publicada; marcador mantido"
+  },
+  "garvonesa": {
+   "galeria_oficial": "https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/racas-autoctones/bovinos/garvonesa/galeria-bovina-garvonesa/",
+   "entidade": "DGAV",
+   "licenca_republicacao": "não confirmada",
+   "estado": "sem imagem publicada; marcador mantido"
+  },
+  "algarvia": {
+   "galeria_oficial": "https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/racas-autoctones/bovinos/algarvia/galeria-bovina-algarvia/",
+   "entidade": "DGAV",
+   "licenca_republicacao": "não confirmada",
+   "estado": "sem imagem publicada; marcador mantido"
+  },
+  "preta": {
+   "galeria_oficial": "https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/racas-autoctones/bovinos/preta/galeria-bovina-preta/",
+   "entidade": "DGAV",
+   "licenca_republicacao": "não confirmada",
+   "estado": "sem imagem publicada; marcador mantido"
+  },
+  "jarmelista": {
+   "galeria_oficial": "https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/racas-autoctones/bovinos/jarmelista/galeria-bovino-jarmelista/",
+   "entidade": "DGAV",
+   "licenca_republicacao": "não confirmada",
+   "estado": "sem imagem publicada; marcador mantido"
+  },
+  "brava-de-lide": {
+   "galeria_oficial": "https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/racas-autoctones/bovinos/brava-de-lide/galeria-bovina-brava-de-lide/",
+   "entidade": "DGAV",
+   "licenca_republicacao": "não confirmada",
+   "estado": "sem imagem publicada; marcador mantido",
+   "candidata_aberta": {
+    "ficheiro": "https://commons.wikimedia.org/wiki/File:20220717_-_C%C3%A9ret_de_toros_-_2_-_Lumbrero_-_S%C3%A1nchez_Vara_05_(cropped).jpg",
+    "autor": "Fabricio Cardenas",
+    "licenca": "CC BY-SA 4.0 (por confirmar na página)",
+    "identificacao": "touro Lumbrero, ganadaria Palha (portuguesa) – por confirmar visualmente",
+    "estado": "NÃO adotada: host upload.wikimedia.org bloqueado nesta sessão; página não verificável; preferir imagem em campo, sem sangue"
+   }
+  },
+  "brava-dos-acores": {
+   "galeria_oficial": "https://agricultura.azores.gov.pt/apresentacao-e-organica/direcao-regional-da-agricultura/direcao-de-servicos-de-veterinaria-e-alimentacao/melhoramento-animal-e-recursos-geneticos/planos/populacao-brava-dos-acores/",
+   "entidade": "Direção Regional da Agricultura (Açores)",
+   "licenca_republicacao": "não confirmada",
+   "estado": "sem imagem publicada; marcador mantido"
+  }
+ },
+ "detentores_de_direitos_para_pedido_futuro": [
+  "DGAV (galerias das raças autóctones)",
+  "Direção Regional da Agricultura dos Açores",
+  "Ruralbit (Minhota #494)",
+  "Fabricio Cardenas (Commons, CC BY-SA 4.0)"
+ ],
+ "nao_usar": [
+  "Bovino Minhoto.JPG (identificação ambígua)",
+  "Vaca gallega.JPG (identificação ambígua)",
+  "fotografias do artigo doi 10.1007/s11250-025-04701-3 (acesso fechado)"
+ ]
+}

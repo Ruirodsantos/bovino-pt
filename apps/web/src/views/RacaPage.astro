@@ -5,6 +5,7 @@ import Base from "../layouts/Base.astro";
 import ToolCards from "../components/ToolCards.astro";
 import Img from "../components/proto/Img.astro";
 import credits from "../data/images.json";
+import photoCand from "../../../../data/registry/photo_candidates.json";
 import { breeds, breedL, cardPhoto, fmtDate, num, type Breed } from "../lib/data";
 import { TERRA, frase } from "../lib/proto";
 import { render } from "astro:content";
@@ -17,6 +18,8 @@ const N = breeds().length;
 const base = import.meta.env.BASE_URL;
 const bd = breedL(b.slug, lang);
 const own = cardPhoto(b.slug);
+const gal = (photoCand as any).racas?.[b.slug]?.galeria_oficial as string | undefined;
+const needsPhoto = !own || own.kind !== "raça";
 const heroC0 = own ? (credits as any)[own.id] : null;
 const heroC = locImg(heroC0, lang);
 const FRAMED = new Set(["ramo-grande-feira", "arouquesa-touro", "barrosa-festa"]);
@@ -129,6 +132,7 @@ const srcLine = (s?: { label: string; url: string }[]) => s && s.length > 0 ? s 
         <dl class="breed-facts">{facts.slice(0, 4).map((f) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}</dl>
       </div>
       {own && <figure class="breed-intro-photo rv"><Img id={own.id} sizes="(max-width:850px) 100vw, 640px" credit lang={lang} /><figcaption>{T("Fotografia documental identificada da raça", "Documentary photograph identified as this breed", "Fotografía documental identificada de la raza", "Photographie documentaire identifiée de la race")}{own.kind !== "raça" ? T(" · imagem do território, não do animal", " · landscape, not the animal", " · imagen del territorio, no del animal", " · image du territoire, pas de l'animal") : ""}</figcaption></figure>}
+      {needsPhoto && gal && <p class="photo-src rv"><a href={gal} rel="noopener noreferrer" target="_blank">{T("Ver fotografias da raça na fonte oficial", "See photographs of the breed at the official source", "Ver fotografías de la raza en la fuente oficial", "Voir les photographies de la race à la source officielle")} ↗</a></p>}
     </div>
   </section>
 
@@ -310,6 +314,6 @@ const srcLine = (s?: { label: string; url: string }[]) => s && s.length > 0 ? s 
 .breed-intro-copy h2{font-size:clamp(2.7rem,5vw,5rem);margin:.2em 0 .4em}.breed-intro-copy .lead{line-height:1.75;max-width:56ch}
 .breed-facts{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:38px;padding-top:24px;border-top:1px solid #d9d6ca}
 .breed-facts dt{font-size:.72rem;text-transform:uppercase;letter-spacing:.12em;color:#677468;margin-bottom:8px}.breed-facts dd{margin:0;font-size:1.15rem}
-.breed-intro-photo{margin:0}.breed-intro-photo img{display:block;width:100%;height:auto;max-height:680px;object-fit:cover;border-radius:3px}.breed-intro-photo figcaption{font-size:.75rem;color:#637267;margin-top:12px}
+.breed-intro-photo{margin:0}.breed-intro-photo img{display:block;width:100%;height:auto;max-height:680px;object-fit:cover;border-radius:3px}.photo-src{grid-column:1/-1;margin:0;font-size:.85rem}.photo-src a{border-bottom:1px solid currentColor}.breed-intro-photo figcaption{font-size:.75rem;color:#637267;margin-top:12px}
 @media(max-width:850px){.breed-intro-grid{grid-template-columns:1fr}.rg.breed-quiet-hero .breed-hero-content{width:calc(100% - 40px);padding:130px 0 85px!important}.breed-hero-bottom{right:20px;font-size:.6rem}.breed-quiet-hero h1{font-size:clamp(2.8rem,12vw,5rem)!important}}
 </style>
