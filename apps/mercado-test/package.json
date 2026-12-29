@@ -1,0 +1,21 @@
+{
+  "name": "mercado-test",
+  "version": "1.0.0",
+  "description": "Ambiente de teste privado do Mercado (dados sint\u00e9ticos)",
+  "scripts": {
+    "test": "node --test --disable-warning=ExperimentalWarning test/api.test.mjs",
+    "seed": "node --disable-warning=ExperimentalWarning seed.mjs",
+    "start": "MERCADO_TEST=1 node --disable-warning=ExperimentalWarning server.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "sharp": "^0.35.6"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.5"
+  }
+}

@@ -36,3 +36,19 @@ def test_no_trackers_or_collection_anywhere():
         if m:
             hits.append((f.relative_to(DIST).as_posix(), m.group(0)))
     assert not hits, hits[:5]
+
+
+def test_dist_has_no_private_market():
+    """O Mercado privado de teste (apps/mercado-test) nunca pode estar no build público."""
+    import pathlib
+    dist = pathlib.Path(__file__).resolve().parents[2] / "apps" / "web" / "dist"
+    if not dist.exists():
+        import pytest
+        pytest.skip("dist não existe")
+    bad = ["mercado-test", "X-Mercado", "/api/listings", "/api/register", "EXEMPLO FICTÍCIO"]
+    hits = []
+    for f in dist.rglob("*"):
+        if f.is_file() and f.suffix in {".html", ".js", ".json", ".css", ".txt", ".xml"}:
+            t = f.read_text(errors="ignore")
+            hits += [(str(f.relative_to(dist)), b) for b in bad if b in t]
+    assert not hits, hits[:5]
