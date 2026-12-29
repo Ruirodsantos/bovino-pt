@@ -30,6 +30,7 @@ export const chain = (lang: Lang): Lang[] => (lang === "pt" ? ["pt"] : lang === 
 const LICENSES: Record<string, [string, string, string]> = {
   "Licença Pexels": ["Pexels licence", "Licencia Pexels", "Licence Pexels"],
   "Licença Unsplash": ["Unsplash licence", "Licencia Unsplash", "Licence Unsplash"],
+  "Ruralbit — uso editorial não comercial, com crédito": ["Ruralbit — non-commercial editorial use, with credit", "Ruralbit — uso editorial no comercial, con crédito", "Ruralbit — usage éditorial non commercial, avec crédit"],
   "Domínio público": ["Public domain", "Dominio público", "Domaine public"],
 };
 export const licenseLabel = (lang: Lang, s: string): string => {

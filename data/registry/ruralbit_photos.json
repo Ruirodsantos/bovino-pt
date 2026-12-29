@@ -1,0 +1,154 @@
+{
+ "fonte": "Ruralbit — Base de dados das raças autóctones",
+ "termos_url": "https://autoctones.ruralbit.com/index.php?var=1",
+ "termos_resumo": "Fotografias «podem ser livremente utilizadas»; deve referir-se origem e autor; proibida venda, licenciamento, aluguer ou distribuição para fins comerciais (digital ou impresso); o gestor do livro genealógico pode pedir a retirada de imagens não representativas; uso ofensivo proibido. Edição/recorte não mencionados. (WebFetch em 29/12/2026.)",
+ "uso_permitido": "Apenas Atlas editorial gratuito e não comercial. NUNCA no Mercado/classificados, cartões comerciais, publicidade ou materiais pagos. Se houver monetização, rever direitos antes.",
+ "indicado_por": "Ambrósia (seleção visual e verificação de URLs/dimensões, 29/12/2026)",
+ "data_registo": "2026-12-29",
+ "descarregado": false,
+ "estado": "POR IMPORTAR: o download falhou na sessão de desenvolvimento (autoctones.ruralbit.com bloqueado pelo proxy, HTTP 403). Importar com pipeline/import_ruralbit.py a partir dos originais.",
+ "fotografias": [
+  {
+   "id": 1004,
+   "slug": "brava-de-lide",
+   "role": "principal",
+   "url": "https://autoctones.ruralbit.com/imagens/1004.jpg",
+   "width": 5184,
+   "height": 3456,
+   "author": "Pedro Correia",
+   "ficha": null
+  },
+  {
+   "id": 982,
+   "slug": "brava-de-lide",
+   "role": "alternativa",
+   "url": "https://autoctones.ruralbit.com/imagens/982.jpg",
+   "width": 5184,
+   "height": 3456,
+   "author": "Pedro Correia",
+   "ficha": null
+  },
+  {
+   "id": 1011,
+   "slug": "brava-dos-acores",
+   "role": "principal",
+   "url": "https://autoctones.ruralbit.com/imagens/1011.jpg",
+   "width": 4602,
+   "height": 3165,
+   "author": "Pedro Correia",
+   "ficha": null,
+   "nota": "touro junto ao muro de pedra"
+  },
+  {
+   "id": 1009,
+   "slug": "brava-dos-acores",
+   "role": "alternativa",
+   "url": "https://autoctones.ruralbit.com/imagens/1009.jpg",
+   "width": 5184,
+   "height": 3456,
+   "author": "Pedro Correia",
+   "ficha": null,
+   "nota": "paisagem de pastagem"
+  },
+  {
+   "id": 592,
+   "slug": "garvonesa",
+   "role": "principal",
+   "url": "https://autoctones.ruralbit.com/imagens/592.jpg",
+   "width": 3872,
+   "height": 2592,
+   "author": "Manuel Silveira",
+   "ficha": 596
+  },
+  {
+   "id": 589,
+   "slug": "garvonesa",
+   "role": "alternativa",
+   "url": "https://autoctones.ruralbit.com/imagens/589.jpg",
+   "width": 3872,
+   "height": 2592,
+   "author": "Manuel Silveira",
+   "ficha": 593
+  },
+  {
+   "id": 759,
+   "slug": "jarmelista",
+   "role": "principal",
+   "url": "https://autoctones.ruralbit.com/imagens/759.jpg",
+   "width": 4000,
+   "height": 3000,
+   "author": "ACRIGUARDA",
+   "ficha": 760
+  },
+  {
+   "id": 745,
+   "slug": "jarmelista",
+   "role": "alternativa",
+   "url": "https://autoctones.ruralbit.com/imagens/745.jpg",
+   "width": 4000,
+   "height": 3000,
+   "author": "ACRIGUARDA",
+   "ficha": 746
+  },
+  {
+   "id": 606,
+   "slug": "marinhoa",
+   "role": "principal",
+   "url": "https://autoctones.ruralbit.com/imagens/606.jpg",
+   "width": 3872,
+   "height": 2592,
+   "author": "Manuel Silveira",
+   "ficha": null
+  },
+  {
+   "id": 603,
+   "slug": "marinhoa",
+   "role": "alternativa",
+   "url": "https://autoctones.ruralbit.com/imagens/603.jpg",
+   "width": 3872,
+   "height": 2592,
+   "author": "Manuel Silveira",
+   "ficha": null
+  },
+  {
+   "id": 719,
+   "slug": "minhota",
+   "role": "principal",
+   "url": "https://autoctones.ruralbit.com/imagens/719.jpg",
+   "width": 2048,
+   "height": 1536,
+   "author": "José Pedro Araújo",
+   "ficha": null
+  },
+  {
+   "id": 488,
+   "slug": "minhota",
+   "role": "alternativa",
+   "url": "https://autoctones.ruralbit.com/imagens/488.jpg",
+   "width": 2304,
+   "height": 1728,
+   "author": "APACRA",
+   "ficha": 492
+  },
+  {
+   "id": 569,
+   "slug": "preta",
+   "role": "principal",
+   "url": "https://autoctones.ruralbit.com/imagens/569.jpg",
+   "width": 3264,
+   "height": 2448,
+   "author": "Herdade do Retaxo",
+   "ficha": 573
+  },
+  {
+   "id": 564,
+   "slug": "preta",
+   "role": "alternativa",
+   "url": "https://autoctones.ruralbit.com/imagens/564.jpg",
+   "width": 3264,
+   "height": 2448,
+   "author": "Herdade do Retaxo",
+   "ficha": 568
+  }
+ ]
+}
