@@ -77,10 +77,10 @@
    "url": "https://forumbraga.pt/Feiras/Agro",
    "verificado_em": "2026-12-29",
    "pecuario": "referido",
-   "nota": "A página do organizador indica «De 8 a 11 de abril de 2027» e refere «os tradicionais concursos pecuários, realizados num ringue de 300 m²» e criadores de gado bovino entre os visitantes. Não há calendário nem raças específicas: programa bovino por confirmar.",
-   "nota_en": "The organiser's page states “8 to 11 April 2027” and mentions “the traditional livestock contests, held in a 300 m² ring” and cattle breeders among visitors. No specific schedule or breeds: cattle programme to be confirmed.",
-   "nota_es": "La página del organizador indica «De 8 a 11 de abril de 2027» y menciona «los tradicionales concursos pecuarios, realizados en un ring de 300 m²» y criadores de ganado bovino entre los visitantes. Sin calendario ni razas concretas: programa bovino por confirmar.",
-   "nota_fr": "La page de l’organisateur indique « Du 8 au 11 avril 2027 » et mentionne « les traditionnels concours d’élevage, dans un ring de 300 m² » et des éleveurs de bovins parmi les visiteurs. Ni calendrier ni races précises : programme bovin à confirmer."
+   "nota": "A página do organizador indica a 59.ª edição de 8 a 11 de abril de 2027, apresenta os concursos pecuários tradicionais num ringue de 300 m² como forma de promover as raças autóctones e inclui criadores de gado bovino entre os visitantes. Não publica calendário nem raças concretas: programa bovino por confirmar.",
+   "nota_en": "The organiser's page gives the 59th edition as 8–11 April 2027, presents the traditional livestock contests in a 300 m² ring as a way to promote native breeds, and lists cattle breeders among visitors. It publishes no schedule or specific breeds: cattle programme to be confirmed.",
+   "nota_es": "La página del organizador indica la 59.ª edición del 8 al 11 de abril de 2027, presenta los concursos ganaderos tradicionales en un ring de 300 m² como forma de promover las razas autóctonas e incluye criadores de ganado bovino entre los visitantes. No publica calendario ni razas concretas: programa bovino por confirmar.",
+   "nota_fr": "La page de l’organisateur donne la 59.ᵉ édition du 8 au 11 avril 2027, présente les concours d’élevage traditionnels dans un ring de 300 m² comme moyen de promouvoir les races autochtones et compte des éleveurs de bovins parmi les visiteurs. Elle ne publie ni calendrier ni races précises : programme bovin à confirmer."
   },
   {
    "id": "fatacil-2027",
@@ -148,8 +148,8 @@
    "fonte_lida": "lida",
    "pecuario": "por_confirmar",
    "estado_data": "por_confirmar",
-   "nota": "Em 2026 decorreu em Macedo de Cavaleiros (a partir de 28/08), organizado pelo município e pela Associação dos Criadores de Bovinos de Raça Mirandesa; a notícia refere o esforço conjunto dos municípios do solar da raça, sem afirmar a rotação. Local de 2027 por confirmar: não se atribui a Macedo.",
-   "nota_en": "In 2026 it took place in Macedo de Cavaleiros (from 28 Aug), organised by the municipality and the Mirandesa breeders' association; the article mentions a joint effort of the breed's homeland municipalities without stating rotation outright. 2027 venue to be confirmed: not assigned to Macedo.",
+   "nota": "Em 2026 decorreu em Macedo de Cavaleiros, no Parque Municipal de Exposições (notícia de 28/08/2026: «a partir de hoje» até domingo), em parceria entre o município e a Associação dos Criadores de Bovinos de Raça Mirandesa, no âmbito dos seis municípios do Solar da Raça Mirandesa. A notícia não declara rotação nem indica o local de 2027, por isso não se atribui a Macedo.",
+   "nota_en": "In 2026 it was held in Macedo de Cavaleiros, at the Municipal Exhibition Park (article of 28/08/2026: from that day until Sunday), as a partnership between the municipality and the Mirandesa breeders' association, within the six municipalities of the Mirandesa breed homeland. The article states no rotation and no 2027 venue, so it is not assigned to Macedo.",
    "organizador": null
   },
   {
@@ -395,10 +395,10 @@
   },
   {
    "id": "faceco-odemira",
-   "nome": "FACECO (S. Teotónio, Odemira)",
+   "nome": "FACECO (Odemira) — Concurso Regional das Novilhas da Raça Garvonesa",
    "categoria": "geral",
    "regiao": "Alentejo",
-   "municipio": "São Teotónio, Odemira",
+   "municipio": "Odemira",
    "racas": [
     "garvonesa"
    ],
@@ -410,11 +410,11 @@
    ],
    "url": "https://setubalmais.pt/i-concurso-regional-raca-garvonesa-faceco-2026/",
    "verificado_em": "2026-12-29",
-   "fonte_lida": "indicada",
+   "fonte_lida": "lida",
    "pecuario": "por_confirmar",
    "estado_data": "por_confirmar",
-   "nota": "Em 2026 houve o I Concurso Regional da Raça Garvonesa; não se assume que se repita em 2027.",
-   "nota_en": "In 2026 there was the 1st Regional Garvonesa Contest; repetition in 2027 is not assumed.",
+   "nota": "Em 2026 (34.ª FACECO, 18 de julho) realizou-se o I Concurso Regional das Novilhas da Raça Garvonesa. A fonte não nomeia o organizador do concurso nem menciona São Teotónio. Não se assume que se repita em 2027.",
+   "nota_en": "In 2026 (34th FACECO, 18 July) the 1st Regional Garvonesa Heifer Contest was held. The source names no organiser for the contest and does not mention São Teotónio. Repetition in 2027 is not assumed.",
    "organizador": null
   },
   {
@@ -535,8 +535,8 @@
    "fonte_lida": "lida",
    "pecuario": "por_confirmar",
    "estado_data": "por_confirmar",
-   "nota": "Edição de 2026: 14 a 18 de outubro; a Câmara de Aveiro escreve que «por motivos sanitários» não haveria a habitual presença de animais bovinos. Marinhoa em edições anteriores (fonte indicada, não lida). Aguardar programa e restrições de 2027.",
-   "nota_en": "2026 edition: 14–18 October; Aveiro council wrote that, “for health reasons”, the usual presence of bovine animals would be absent. Marinhoa in earlier editions (source supplied, not read). Await 2027 programme and restrictions.",
+   "nota": "Edição de 2026: 14 a 18 de outubro; a Câmara de Aveiro escreve que, por motivos sanitários, a AgroVouga não teria a habitual presença de animais bovinos. Marinhoa em edições anteriores (fonte indicada, não lida). Aguardar programa e restrições de 2027.",
+   "nota_en": "2026 edition: 14–18 October; Aveiro council wrote that, for health reasons, AgroVouga would not have its usual bovine animals. Marinhoa in earlier editions (source supplied, not read). Await 2027 programme and restrictions.",
    "organizador": null
   }
  ],
