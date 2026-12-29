@@ -1,54 +1,559 @@
 {
-  "atualizado": "2026-12-28",
-  "regra": "Só entram eventos de 2027 com município e organizador identificados, URL da página oficial do organizador e data de verificação. Sem datas especulativas nem de edições anteriores. 'tipo': geral | profissional. 'pecuario': confirmado | referido | por_confirmar.",
-  "eventos": [
-    {
-      "id": "ovibeja-2027",
-      "nome": "Ovibeja 2027",
-      "tipo": "geral",
-      "data_inicio": "2027-04-21",
-      "data_fim": "2027-04-25",
-      "municipio": "Beja",
-      "organizador": "ACOS — Associação de Agricultores do Sul",
-      "url": "https://www.ovibeja.pt/",
-      "verificado_em": "2026-12-28",
-      "pecuario": "referido",
-      "nota": "A página do organizador refere em termos gerais «leilões e concursos de gado» e um pavilhão da pecuária, sem datas nem espécies ou raças. Presença de bovinos e programa por confirmar. O nome da cidade não consta da página consultada; Beja é a sede da ACOS e da feira.",
-      "nota_en": "The organiser's page mentions “livestock auctions and contests” and a livestock pavilion in general terms, with no dates, species or breeds. Cattle presence and programme to be confirmed. The page does not name the city; Beja is the seat of ACOS and of the fair.",
-      "nota_es": "La página del organizador menciona en términos generales «subastas y concursos de ganado» y un pabellón de ganadería, sin fechas, especies ni razas. Presencia de bovinos y programa por confirmar. La página no nombra la ciudad; Beja es la sede de ACOS y de la feria.",
-      "nota_fr": "La page de l’organisateur mentionne en termes généraux « ventes aux enchères et concours de bétail » et un pavillon d’élevage, sans dates, espèces ni races. Présence de bovins et programme à confirmer. La page ne nomme pas la ville ; Beja est le siège d’ACOS et de la foire."
-    },
-    {
-      "id": "fna-2027",
-      "nome": "FNA 27 — Feira Nacional de Agricultura / Feira do Ribatejo",
-      "tipo": "geral",
-      "data_inicio": "2027-06-05",
-      "data_fim": "2027-06-13",
-      "municipio": "Santarém",
-      "organizador": "CNEMA (página do evento publicada em cnema.pt; o organizador não vem nomeado na página)",
-      "url": "https://www.cnema.pt/events/fna-27-feira-nacional-de-agricultura-feira-do-ribatejo/",
-      "verificado_em": "2026-12-28",
-      "pecuario": "por_confirmar",
-      "nota": "A página do evento não menciona concursos nem exposições de gado; tema central: leite e lacticínios. Programa pecuário por confirmar (em edições anteriores houve concursos de raças autóctones, mas isso não confirma 2027).",
-      "nota_en": "The event page mentions no livestock contests or exhibitions; its central theme is milk and dairy products. Livestock programme to be confirmed (earlier editions had native-breed contests, which does not confirm 2027).",
-      "nota_es": "La página del evento no menciona concursos ni exposiciones de ganado; su tema central es la leche y los lácteos. Programa ganadero por confirmar (ediciones anteriores tuvieron concursos de razas autóctonas, lo que no confirma 2027).",
-      "nota_fr": "La page de l’événement ne mentionne ni concours ni expositions de bétail ; son thème central est le lait et les produits laitiers. Programme d’élevage à confirmer (les éditions précédentes avaient des concours de races autochtones, ce qui ne confirme pas 2027)."
-    },
-    {
-      "id": "agroglobal-2027",
-      "nome": "AgroGlobal 2027",
-      "tipo": "profissional",
-      "data_inicio": "2027-09-07",
-      "data_fim": "2027-09-09",
-      "municipio": "Santarém (CNEMA) e Almeirim (Quinta da Alorna)",
-      "organizador": "AgroGlobal",
-      "url": "https://agroglobal.pt/eventos/agroglobal27/visitantes",
-      "verificado_em": "2026-12-28",
-      "pecuario": "por_confirmar",
-      "nota": "Feira dirigida a profissionais. A página do organizador só mostrou o aviso de cookies na nossa leitura automática; as datas e locais foram confirmados em comunicados do próprio AgroGlobal (publicados no Agroportal). Sem programa pecuário confirmado.",
-      "nota_en": "Trade fair for professionals. In our automated reading the organiser's page showed only a cookie notice; dates and venues were confirmed in AgroGlobal's own press releases (published on Agroportal). No livestock programme confirmed.",
-      "nota_es": "Feria para profesionales. En nuestra lectura automática la página del organizador solo mostró el aviso de cookies; las fechas y sedes se confirmaron en comunicados del propio AgroGlobal (publicados en Agroportal). Sin programa ganadero confirmado.",
-      "nota_fr": "Foire pour professionnels. Lors de notre lecture automatisée, la page de l’organisateur n’affichait que l’avis de cookies ; dates et lieux ont été confirmés par des communiqués d’AgroGlobal (publiés sur Agroportal). Aucun programme d’élevage confirmé."
-    }
-  ]
+ "atualizado": "2026-12-29",
+ "regra": "'eventos': só 2027 com data confirmada pela página do organizador/município, município, organizador, URL e data de verificação. 'acompanhar': edições anteriores comprovadas, SEM data de 2027 (só mês indicativo). 'outros': leilões/pistas sem datas. 'fonte_lida': lida = lemos a página em 29/12/2026; indicada = fonte fornecida pela equipa editorial, não lida por nós. Nenhuma data inventada.",
+ "eventos": [
+  {
+   "id": "ovibeja-2027",
+   "nome": "Ovibeja 2027",
+   "tipo": "geral",
+   "data_inicio": "2027-04-21",
+   "data_fim": "2027-04-25",
+   "municipio": "Beja",
+   "organizador": "ACOS — Associação de Agricultores do Sul",
+   "url": "https://www.ovibeja.pt/",
+   "verificado_em": "2026-12-28",
+   "pecuario": "referido",
+   "nota": "A página do organizador refere em termos gerais «leilões e concursos de gado» e um pavilhão da pecuária, sem datas nem espécies ou raças. Presença de bovinos e programa por confirmar. O nome da cidade não consta da página consultada; Beja é a sede da ACOS e da feira.",
+   "nota_en": "The organiser's page mentions “livestock auctions and contests” and a livestock pavilion in general terms, with no dates, species or breeds. Cattle presence and programme to be confirmed. The page does not name the city; Beja is the seat of ACOS and of the fair.",
+   "nota_es": "La página del organizador menciona en términos generales «subastas y concursos de ganado» y un pabellón de ganadería, sin fechas, especies ni razas. Presencia de bovinos y programa por confirmar. La página no nombra la ciudad; Beja es la sede de ACOS y de la feria.",
+   "nota_fr": "La page de l’organisateur mentionne en termes généraux « ventes aux enchères et concours de bétail » et un pavillon d’élevage, sans dates, espèces ni races. Présence de bovins et programme à confirmer. La page ne nomme pas la ville ; Beja est le siège d’ACOS et de la foire.",
+   "regiao": "Alentejo",
+   "categoria": "geral",
+   "racas": [],
+   "estado_data": "confirmada"
+  },
+  {
+   "id": "fna-2027",
+   "nome": "FNA 27 — Feira Nacional de Agricultura / Feira do Ribatejo",
+   "tipo": "geral",
+   "data_inicio": "2027-06-05",
+   "data_fim": "2027-06-13",
+   "municipio": "Santarém",
+   "organizador": "CNEMA (página do evento publicada em cnema.pt; o organizador não vem nomeado na página)",
+   "url": "https://www.cnema.pt/events/fna-27-feira-nacional-de-agricultura-feira-do-ribatejo/",
+   "verificado_em": "2026-12-28",
+   "pecuario": "por_confirmar",
+   "nota": "A página do evento não menciona concursos nem exposições de gado; tema central: leite e lacticínios. Programa pecuário por confirmar (em edições anteriores houve concursos de raças autóctones, mas isso não confirma 2027). O Concurso Nacional de Carnes Tradicionais Portuguesas realiza-se a 8 de junho de 2027 dentro da FNA (indicação da equipa editorial; fonte: concursosnacionais.pt, não lida por nós) — não conta como outra feira.",
+   "nota_en": "The event page mentions no livestock contests or exhibitions; its central theme is milk and dairy products. Livestock programme to be confirmed (earlier editions had native-breed contests, which does not confirm 2027). The national Traditional Portuguese Meats contest is on 8 June 2027, inside FNA (reported by the editorial team; source concursosnacionais.pt, not read by us) — it does not count as another fair.",
+   "nota_es": "La página del evento no menciona concursos ni exposiciones de ganado; su tema central es la leche y los lácteos. Programa ganadero por confirmar (ediciones anteriores tuvieron concursos de razas autóctonas, lo que no confirma 2027). El Concurso Nacional de Carnes Tradicionales Portuguesas es el 8 de junio de 2027, dentro de la FNA (indicado por el equipo editorial; fuente concursosnacionais.pt, no leída por nosotros): no cuenta como otra feria.",
+   "nota_fr": "La page de l’événement ne mentionne ni concours ni expositions de bétail ; son thème central est le lait et les produits laitiers. Programme d’élevage à confirmer (les éditions précédentes avaient des concours de races autochtones, ce qui ne confirme pas 2027). Le Concours national des viandes traditionnelles portugaises a lieu le 8 juin 2027, au sein de la FNA (indiqué par l’équipe éditoriale ; source concursosnacionais.pt, non lue par nous) : il ne compte pas comme une autre foire.",
+   "regiao": "Ribatejo",
+   "categoria": "geral",
+   "racas": [],
+   "estado_data": "confirmada"
+  },
+  {
+   "id": "agroglobal-2027",
+   "nome": "AgroGlobal 2027",
+   "tipo": "profissional",
+   "data_inicio": "2027-09-07",
+   "data_fim": "2027-09-09",
+   "municipio": "Santarém (CNEMA) e Almeirim (Quinta da Alorna)",
+   "organizador": "AgroGlobal",
+   "url": "https://agroglobal.pt/eventos/agroglobal27/visitantes",
+   "verificado_em": "2026-12-28",
+   "pecuario": "por_confirmar",
+   "nota": "Feira dirigida a profissionais. A página do organizador só mostrou o aviso de cookies na nossa leitura automática; as datas e locais foram confirmados em comunicados do próprio AgroGlobal (publicados no Agroportal). Sem programa pecuário confirmado.",
+   "nota_en": "Trade fair for professionals. In our automated reading the organiser's page showed only a cookie notice; dates and venues were confirmed in AgroGlobal's own press releases (published on Agroportal). No livestock programme confirmed.",
+   "nota_es": "Feria para profesionales. En nuestra lectura automática la página del organizador solo mostró el aviso de cookies; las fechas y sedes se confirmaron en comunicados del propio AgroGlobal (publicados en Agroportal). Sin programa ganadero confirmado.",
+   "nota_fr": "Foire pour professionnels. Lors de notre lecture automatisée, la page de l’organisateur n’affichait que l’avis de cookies ; dates et lieux ont été confirmés par des communiqués d’AgroGlobal (publiés sur Agroportal). Aucun programme d’élevage confirmé.",
+   "regiao": "Ribatejo",
+   "categoria": "profissional",
+   "racas": [],
+   "estado_data": "confirmada"
+  },
+  {
+   "id": "agro-braga-2027",
+   "nome": "AGRO Braga 2027 (59.ª edição)",
+   "tipo": "geral",
+   "categoria": "geral",
+   "regiao": "Norte",
+   "racas": [],
+   "estado_data": "confirmada",
+   "data_inicio": "2027-04-08",
+   "data_fim": "2027-04-11",
+   "municipio": "Braga (Forum Braga)",
+   "organizador": "IB – Agência para a Dinamização Económica, E.M. (InvestBraga)",
+   "url": "https://forumbraga.pt/Feiras/Agro",
+   "verificado_em": "2026-12-29",
+   "pecuario": "referido",
+   "nota": "A página do organizador indica «De 8 a 11 de abril de 2027» e refere «os tradicionais concursos pecuários, realizados num ringue de 300 m²» e criadores de gado bovino entre os visitantes. Não há calendário nem raças específicas: programa bovino por confirmar.",
+   "nota_en": "The organiser's page states “8 to 11 April 2027” and mentions “the traditional livestock contests, held in a 300 m² ring” and cattle breeders among visitors. No specific schedule or breeds: cattle programme to be confirmed.",
+   "nota_es": "La página del organizador indica «De 8 a 11 de abril de 2027» y menciona «los tradicionales concursos pecuarios, realizados en un ring de 300 m²» y criadores de ganado bovino entre los visitantes. Sin calendario ni razas concretas: programa bovino por confirmar.",
+   "nota_fr": "La page de l’organisateur indique « Du 8 au 11 avril 2027 » et mentionne « les traditionnels concours d’élevage, dans un ring de 300 m² » et des éleveurs de bovins parmi les visiteurs. Ni calendrier ni races précises : programme bovin à confirmer."
+  },
+  {
+   "id": "fatacil-2027",
+   "nome": "FATACIL 2027 (46.ª edição)",
+   "tipo": "geral",
+   "categoria": "geral",
+   "regiao": "Algarve",
+   "racas": [],
+   "estado_data": "confirmada",
+   "data_inicio": "2027-08-20",
+   "data_fim": "2027-08-29",
+   "municipio": "Lagoa",
+   "organizador": "Município de Lagoa",
+   "url": "https://fatacil.pt/fatacil-2026-terminou-com-uma-edicao-marcada-pela-diversidade-e-pela-qualidade/",
+   "verificado_em": "2026-12-29",
+   "pecuario": "por_confirmar",
+   "nota": "Notícia do organizador sobre a edição de 2026 indica: «A 46.ª FATACIL realiza-se de 20 a 29 de agosto de 2027.» A página não menciona bovinos nem concursos pecuários (refere agricultura e atividades equestres). Programa bovino por confirmar.",
+   "nota_en": "The organiser's news item on the 2026 edition says: “The 46th FATACIL takes place from 20 to 29 August 2027.” The page mentions no cattle or livestock contests (it lists agriculture and equestrian activities). Cattle programme to be confirmed.",
+   "nota_es": "La noticia del organizador sobre la edición de 2026 dice: «La 46.ª FATACIL se celebra del 20 al 29 de agosto de 2027.» La página no menciona bovinos ni concursos ganaderos (cita agricultura y actividades ecuestres). Programa bovino por confirmar.",
+   "nota_fr": "L’actualité de l’organisateur sur l’édition 2026 indique : « La 46.ᵉ FATACIL a lieu du 20 au 29 août 2027. » La page ne mentionne ni bovins ni concours d’élevage (agriculture et activités équestres). Programme bovin à confirmer."
+  }
+ ],
+ "acompanhar": [
+  {
+   "id": "concurso-mirandesa-malhadas",
+   "nome": "Concurso Concelhio de Bovinos de Raça Mirandesa (Malhadas)",
+   "categoria": "concurso_raca",
+   "regiao": "Norte",
+   "municipio": "Malhadas, Miranda do Douro",
+   "racas": [
+    "mirandesa"
+   ],
+   "mes_indicativo": 6,
+   "periodicidade": "junho; 24/6 em 2025 e 2026",
+   "periodicidade_en": "June; 24 June in 2025 and 2026",
+   "urls": [
+    "https://www.mdb.pt/noticia/concurso-concelhio-de-bovinos-de-raca-mirandesa-regressa-malhadas"
+   ],
+   "url": "https://www.mdb.pt/noticia/concurso-concelhio-de-bovinos-de-raca-mirandesa-regressa-malhadas",
+   "verificado_em": "2026-12-29",
+   "fonte_lida": "indicada",
+   "pecuario": "por_confirmar",
+   "estado_data": "por_confirmar",
+   "nota": "Realizado em 2025 e 2026 segundo a fonte indicada. Sem data de 2027.",
+   "nota_en": "Held in 2025 and 2026 according to the source supplied. No 2027 date.",
+   "organizador": null
+  },
+  {
+   "id": "concurso-nacional-mirandesa",
+   "nome": "Concurso Nacional de Bovinos de Raça Mirandesa",
+   "categoria": "concurso_raca",
+   "regiao": "Norte",
+   "municipio": "rotativo (2026: Macedo de Cavaleiros)",
+   "racas": [
+    "mirandesa"
+   ],
+   "mes_indicativo": 8,
+   "periodicidade": "agosto; local rotativo",
+   "periodicidade_en": "August; rotating venue",
+   "urls": [
+    "https://ondalivrefm.net/2026/08/28/macedo-de-cavaleiros-acolhe-concurso-nacional-de-bovinos-de-raca-mirandesa-2/"
+   ],
+   "url": "https://ondalivrefm.net/2026/08/28/macedo-de-cavaleiros-acolhe-concurso-nacional-de-bovinos-de-raca-mirandesa-2/",
+   "verificado_em": "2026-12-29",
+   "fonte_lida": "lida",
+   "pecuario": "por_confirmar",
+   "estado_data": "por_confirmar",
+   "nota": "Em 2026 decorreu em Macedo de Cavaleiros (a partir de 28/08), organizado pelo município e pela Associação dos Criadores de Bovinos de Raça Mirandesa; a notícia refere o esforço conjunto dos municípios do solar da raça, sem afirmar a rotação. Local de 2027 por confirmar: não se atribui a Macedo.",
+   "nota_en": "In 2026 it took place in Macedo de Cavaleiros (from 28 Aug), organised by the municipality and the Mirandesa breeders' association; the article mentions a joint effort of the breed's homeland municipalities without stating rotation outright. 2027 venue to be confirmed: not assigned to Macedo.",
+   "organizador": null
+  },
+  {
+   "id": "feira-s-lourenco-vimioso",
+   "nome": "Feira de S. Lourenço / Concurso Mirandesa (Vimioso)",
+   "categoria": "concurso_raca",
+   "regiao": "Norte",
+   "municipio": "Vimioso",
+   "racas": [
+    "mirandesa"
+   ],
+   "mes_indicativo": 8,
+   "periodicidade": "agosto",
+   "periodicidade_en": "August",
+   "urls": [
+    "https://www.cm-vimioso.pt/cmvimioso/uploads/document/file/1730/agenda_final.pdf#page=3"
+   ],
+   "url": "https://www.cm-vimioso.pt/cmvimioso/uploads/document/file/1730/agenda_final.pdf#page=3",
+   "verificado_em": "2026-12-29",
+   "fonte_lida": "indicada",
+   "pecuario": "por_confirmar",
+   "estado_data": "por_confirmar",
+   "nota": "Constava da agenda municipal indicada. Sem data de 2027.",
+   "nota_en": "Listed in the municipal agenda supplied. No 2027 date.",
+   "organizador": null
+  },
+  {
+   "id": "concurso-maronesa-bilho",
+   "nome": "Concurso Pecuário Maronesa do Bilhó",
+   "categoria": "concurso_raca",
+   "regiao": "Norte",
+   "municipio": "Bilhó, Mondim de Basto",
+   "racas": [
+    "maronesa"
+   ],
+   "mes_indicativo": 8,
+   "periodicidade": "agosto",
+   "periodicidade_en": "August",
+   "urls": [
+    "https://municipio.mondimdebasto.pt/index.php?catid=2&id=3040%3Afreguesia-do-bilho-e-associacao-de-criadores-do-marones-organiza-o-maior-concurso-da-raca-maronesa-da-regiao&view=article"
+   ],
+   "url": "https://municipio.mondimdebasto.pt/index.php?catid=2&id=3040%3Afreguesia-do-bilho-e-associacao-de-criadores-do-marones-organiza-o-maior-concurso-da-raca-maronesa-da-regiao&view=article",
+   "verificado_em": "2026-12-29",
+   "fonte_lida": "indicada",
+   "pecuario": "por_confirmar",
+   "estado_data": "por_confirmar",
+   "nota": "Organizado pela freguesia e pela associação de criadores, segundo a fonte indicada. Sem data de 2027.",
+   "nota_en": "Organised by the parish and the breeders' association, per the source supplied. No 2027 date.",
+   "organizador": null
+  },
+  {
+   "id": "feira-de-ano-mondim",
+   "nome": "Feira de Ano / Concurso Maronesa (Mondim de Basto)",
+   "categoria": "concurso_raca",
+   "regiao": "Norte",
+   "municipio": "Mondim de Basto",
+   "racas": [
+    "maronesa"
+   ],
+   "mes_indicativo": 10,
+   "periodicidade": "outubro",
+   "periodicidade_en": "October",
+   "urls": [
+    "https://municipio.mondimdebasto.pt/index.php?catid=2&id=2877%3Afeira-de-ano-de-mondim-de-basto-para-visitar-a-19-de-outubro&view=article"
+   ],
+   "url": "https://municipio.mondimdebasto.pt/index.php?catid=2&id=2877%3Afeira-de-ano-de-mondim-de-basto-para-visitar-a-19-de-outubro&view=article",
+   "verificado_em": "2026-12-29",
+   "fonte_lida": "indicada",
+   "pecuario": "por_confirmar",
+   "estado_data": "por_confirmar",
+   "nota": "Edição anterior em outubro (fonte indicada). Sem data de 2027.",
+   "nota_en": "Previous edition in October (source supplied). No 2027 date.",
+   "organizador": null
+  },
+  {
+   "id": "feira-colheitas-arouca",
+   "nome": "Feira das Colheitas / Concurso Nacional Arouquesa",
+   "categoria": "concurso_raca",
+   "regiao": "Norte",
+   "municipio": "Arouca",
+   "racas": [
+    "arouquesa"
+   ],
+   "mes_indicativo": 9,
+   "periodicidade": "setembro",
+   "periodicidade_en": "September",
+   "urls": [
+    "https://www.cm-arouca.pt/municipio/areas-de-atuacao/eventos-periodicos/feira-das-colheitas/"
+   ],
+   "url": "https://www.cm-arouca.pt/municipio/areas-de-atuacao/eventos-periodicos/feira-das-colheitas/",
+   "verificado_em": "2026-12-29",
+   "fonte_lida": "indicada",
+   "pecuario": "por_confirmar",
+   "estado_data": "por_confirmar",
+   "nota": "Evento periódico municipal (fonte indicada). Sem data de 2027.",
+   "nota_en": "Periodic municipal event (source supplied). No 2027 date.",
+   "organizador": null
+  },
+  {
+   "id": "feira-concurso-jarmelo",
+   "nome": "Feira Concurso do Jarmelo",
+   "categoria": "concurso_raca",
+   "regiao": "Centro",
+   "municipio": "Jarmelo, Guarda",
+   "racas": [
+    "jarmelista"
+   ],
+   "mes_indicativo": 6,
+   "periodicidade": "primeiro fim de semana de junho (indicativo)",
+   "periodicidade_en": "first weekend of June (indicative)",
+   "urls": [
+    "https://www.visitguarda.pt/ponto_de_interesse/jarmelo-sao-pedro/"
+   ],
+   "url": "https://www.visitguarda.pt/ponto_de_interesse/jarmelo-sao-pedro/",
+   "verificado_em": "2026-12-29",
+   "fonte_lida": "indicada",
+   "pecuario": "por_confirmar",
+   "estado_data": "por_confirmar",
+   "nota": "Data de 2027 por confirmar.",
+   "nota_en": "2027 date to be confirmed.",
+   "organizador": null
+  },
+  {
+   "id": "feira-portela-alvite",
+   "nome": "Feira Tradicional da Portela de Alvite",
+   "categoria": "concurso_raca",
+   "regiao": "Norte",
+   "municipio": "Merufe (Monção) e Sistelo (Arcos de Valdevez)",
+   "racas": [
+    "cachena"
+   ],
+   "mes_indicativo": 8,
+   "periodicidade": "agosto",
+   "periodicidade_en": "August",
+   "urls": [
+    "https://www.altominho.com.pt/2026/08/26/feira-tradicional-da-portela-de-alvite-regressa-este-fim-de-semana-a-sistelo-e-merufe/"
+   ],
+   "url": "https://www.altominho.com.pt/2026/08/26/feira-tradicional-da-portela-de-alvite-regressa-este-fim-de-semana-a-sistelo-e-merufe/",
+   "verificado_em": "2026-12-29",
+   "fonte_lida": "indicada",
+   "pecuario": "por_confirmar",
+   "estado_data": "por_confirmar",
+   "nota": "Feira tradicional com gado Cachena, segundo a fonte indicada. Sem data de 2027.",
+   "nota_en": "Traditional fair with Cachena cattle, per the source supplied. No 2027 date.",
+   "organizador": null
+  },
+  {
+   "id": "feiras-novas-minhota",
+   "nome": "Feiras Novas — Concurso Nacional de Bovinos de Raça Minhota",
+   "categoria": "concurso_raca",
+   "regiao": "Norte",
+   "municipio": "Ponte de Lima",
+   "racas": [
+    "minhota"
+   ],
+   "mes_indicativo": 9,
+   "periodicidade": "setembro",
+   "periodicidade_en": "September",
+   "urls": [
+    "https://auroradolima.com/regional/xxiii-concurso-nacional-de-bovinos-de-raca-minhota-arranca-no-dia-12-em-ponte-de-lima/",
+    "https://www.feirasnovas.pt/"
+   ],
+   "url": "https://auroradolima.com/regional/xxiii-concurso-nacional-de-bovinos-de-raca-minhota-arranca-no-dia-12-em-ponte-de-lima/",
+   "verificado_em": "2026-12-29",
+   "fonte_lida": "indicada",
+   "pecuario": "por_confirmar",
+   "estado_data": "por_confirmar",
+   "nota": "Realizou-se a XXIII edição (fonte indicada). Sem data de 2027.",
+   "nota_en": "The 23rd edition was held (source supplied). No 2027 date.",
+   "organizador": null
+  },
+  {
+   "id": "concurso-venda-nova",
+   "nome": "Concurso Pecuário de Venda Nova",
+   "categoria": "concurso_raca",
+   "regiao": "Norte",
+   "municipio": "Venda Nova, Montalegre",
+   "racas": [
+    "barrosa"
+   ],
+   "mes_indicativo": 6,
+   "periodicidade": "junho",
+   "periodicidade_en": "June",
+   "urls": [
+    "https://www.cm-montalegre.pt/cmmontalegre/uploads/writer_file/document/4730/01___regulamento_venda_nova_2025.pdf#page=1"
+   ],
+   "url": "https://www.cm-montalegre.pt/cmmontalegre/uploads/writer_file/document/4730/01___regulamento_venda_nova_2025.pdf#page=1",
+   "verificado_em": "2026-12-29",
+   "fonte_lida": "indicada",
+   "pecuario": "por_confirmar",
+   "estado_data": "por_confirmar",
+   "nota": "Regulamento de 2025 (fonte indicada). Sem data de 2027.",
+   "nota_en": "2025 regulations (source supplied). No 2027 date.",
+   "organizador": null
+  },
+  {
+   "id": "concurso-ferral",
+   "nome": "Concurso Pecuário do Ferral",
+   "categoria": "concurso_raca",
+   "regiao": "Norte",
+   "municipio": "Ferral, Montalegre",
+   "racas": [
+    "barrosa"
+   ],
+   "mes_indicativo": 9,
+   "periodicidade": "setembro",
+   "periodicidade_en": "September",
+   "urls": [
+    "https://www.cm-montalegre.pt/cmmontalegre/uploads/document/file/4761/ata_n_o_18_20025.pdf#page=5"
+   ],
+   "url": "https://www.cm-montalegre.pt/cmmontalegre/uploads/document/file/4761/ata_n_o_18_20025.pdf#page=5",
+   "verificado_em": "2026-12-29",
+   "fonte_lida": "indicada",
+   "pecuario": "por_confirmar",
+   "estado_data": "por_confirmar",
+   "nota": "Ata municipal (fonte indicada). Sem data de 2027.",
+   "nota_en": "Municipal minutes (source supplied). No 2027 date.",
+   "organizador": null
+  },
+  {
+   "id": "feira-garvao",
+   "nome": "Feira de Garvão",
+   "categoria": "geral",
+   "regiao": "Alentejo",
+   "municipio": "Garvão, Ourique",
+   "racas": [
+    "garvonesa"
+   ],
+   "mes_indicativo": 5,
+   "periodicidade": "maio",
+   "periodicidade_en": "May",
+   "urls": [
+    "https://gazetarural.com/feira-de-garvao-promove-e-divulga-a-pecuaria-do-concelho-de-ourique-de-8-a-10-de-maio/"
+   ],
+   "url": "https://gazetarural.com/feira-de-garvao-promove-e-divulga-a-pecuaria-do-concelho-de-ourique-de-8-a-10-de-maio/",
+   "verificado_em": "2026-12-29",
+   "fonte_lida": "indicada",
+   "pecuario": "por_confirmar",
+   "estado_data": "por_confirmar",
+   "nota": "Feira que promove a pecuária do concelho (fonte indicada). Sem data de 2027.",
+   "nota_en": "Fair promoting the municipality's livestock (source supplied). No 2027 date.",
+   "organizador": null
+  },
+  {
+   "id": "faceco-odemira",
+   "nome": "FACECO (S. Teotónio, Odemira)",
+   "categoria": "geral",
+   "regiao": "Alentejo",
+   "municipio": "São Teotónio, Odemira",
+   "racas": [
+    "garvonesa"
+   ],
+   "mes_indicativo": 7,
+   "periodicidade": "julho",
+   "periodicidade_en": "July",
+   "urls": [
+    "https://setubalmais.pt/i-concurso-regional-raca-garvonesa-faceco-2026/"
+   ],
+   "url": "https://setubalmais.pt/i-concurso-regional-raca-garvonesa-faceco-2026/",
+   "verificado_em": "2026-12-29",
+   "fonte_lida": "indicada",
+   "pecuario": "por_confirmar",
+   "estado_data": "por_confirmar",
+   "nota": "Em 2026 houve o I Concurso Regional da Raça Garvonesa; não se assume que se repita em 2027.",
+   "nota_en": "In 2026 there was the 1st Regional Garvonesa Contest; repetition in 2027 is not assumed.",
+   "organizador": null
+  },
+  {
+   "id": "feira-da-luz-expomor",
+   "nome": "Feira da Luz / EXPOMOR (Montemor-o-Novo)",
+   "categoria": "geral",
+   "regiao": "Alentejo",
+   "municipio": "Montemor-o-Novo",
+   "racas": [
+    "mertolenga"
+   ],
+   "mes_indicativo": 9,
+   "periodicidade": "primeira semana de setembro (indicativo)",
+   "periodicidade_en": "first week of September (indicative)",
+   "urls": [
+    "https://www.apormor.pt/sobre-nos",
+    "https://www.cm-montemornovo.pt/municipe/projetos-municipais/feira-da-luz-expomor-2026-abertura-de-inscricoes/"
+   ],
+   "url": "https://www.apormor.pt/sobre-nos",
+   "verificado_em": "2026-12-29",
+   "fonte_lida": "indicada",
+   "pecuario": "por_confirmar",
+   "estado_data": "por_confirmar",
+   "nota": "Em 2026 incluiu Mertolenga e outras raças (fonte indicada). Sem data de 2027.",
+   "nota_en": "In 2026 it included Mertolenga and other breeds (source supplied). No 2027 date.",
+   "organizador": null
+  },
+  {
+   "id": "feira-agricola-acores",
+   "nome": "Feira Agrícola dos Açores",
+   "categoria": "geral",
+   "regiao": "Açores",
+   "municipio": "rotativa (ilha de 2027 por confirmar)",
+   "racas": [
+    "brava-dos-acores",
+    "ramo-grande"
+   ],
+   "mes_indicativo": 6,
+   "periodicidade": "junho (indicativo); ilha rotativa",
+   "periodicidade_en": "June (indicative); rotating island",
+   "urls": [
+    "https://portal.azores.gov.pt/web/comunicacao/news-detail?id=22887761"
+   ],
+   "url": "https://portal.azores.gov.pt/web/comunicacao/news-detail?id=22887761",
+   "verificado_em": "2026-12-29",
+   "fonte_lida": "indicada",
+   "pecuario": "por_confirmar",
+   "estado_data": "por_confirmar",
+   "nota": "Ilha e data de 2027 por confirmar. Raças indicadas apenas como pista regional, não confirmadas para este evento.",
+   "nota_en": "2027 island and date to be confirmed. Breeds listed only as a regional hint, not confirmed for this event.",
+   "organizador": null
+  },
+  {
+   "id": "feira-franca-baiao",
+   "nome": "Feira Franca e Concurso Pecuário de São Bartolomeu",
+   "categoria": "concurso_raca",
+   "regiao": "Norte",
+   "municipio": "Baião",
+   "racas": [
+    "arouquesa"
+   ],
+   "mes_indicativo": 8,
+   "periodicidade": "agosto",
+   "periodicidade_en": "August",
+   "urls": [
+    "https://cm-baiao.pt/festas-concelhias-e-de-sao-bartolomeu-tradicao-e-modernidade-no-convivio-de-geracoes/"
+   ],
+   "url": "https://cm-baiao.pt/festas-concelhias-e-de-sao-bartolomeu-tradicao-e-modernidade-no-convivio-de-geracoes/",
+   "verificado_em": "2026-12-29",
+   "fonte_lida": "indicada",
+   "pecuario": "por_confirmar",
+   "estado_data": "por_confirmar",
+   "nota": "Festas concelhias (fonte indicada). Sem data de 2027.",
+   "nota_en": "Municipal festivities (source supplied). No 2027 date.",
+   "organizador": null
+  },
+  {
+   "id": "feira-sao-cristovao-resende",
+   "nome": "Feira de S. Cristóvão (Resende)",
+   "categoria": "geral",
+   "regiao": "Norte",
+   "municipio": "Resende",
+   "racas": [
+    "arouquesa"
+   ],
+   "mes_indicativo": 7,
+   "periodicidade": "julho (25 de julho na fonte)",
+   "periodicidade_en": "July (25 July in the source)",
+   "urls": [
+    "https://cm-resende.pt/noticias/feira-de-s-cristovao-25-de-julho/"
+   ],
+   "url": "https://cm-resende.pt/noticias/feira-de-s-cristovao-25-de-julho/",
+   "verificado_em": "2026-12-29",
+   "fonte_lida": "indicada",
+   "pecuario": "por_confirmar",
+   "estado_data": "por_confirmar",
+   "nota": "Sem data de 2027.",
+   "nota_en": "No 2027 date.",
+   "organizador": null
+  },
+  {
+   "id": "agrovouga-aveiro",
+   "nome": "AgroVouga (Aveiro)",
+   "categoria": "geral",
+   "regiao": "Centro",
+   "municipio": "Aveiro (Parque de Exposições)",
+   "racas": [
+    "marinhoa"
+   ],
+   "mes_indicativo": 10,
+   "periodicidade": "outubro",
+   "periodicidade_en": "October",
+   "urls": [
+    "https://www.cm-aveiro.pt/municipio/comunicacao/noticias/noticia/agrovouga-regressa-a-aveiro-com-cinco-dias-dedicados-ao-mundo-rural-a-gastronomia-e-ao-setor-equestre"
+   ],
+   "url": "https://www.cm-aveiro.pt/municipio/comunicacao/noticias/noticia/agrovouga-regressa-a-aveiro-com-cinco-dias-dedicados-ao-mundo-rural-a-gastronomia-e-ao-setor-equestre",
+   "verificado_em": "2026-12-29",
+   "fonte_lida": "lida",
+   "pecuario": "por_confirmar",
+   "estado_data": "por_confirmar",
+   "nota": "Edição de 2026: 14 a 18 de outubro; a Câmara de Aveiro escreve que «por motivos sanitários» não haveria a habitual presença de animais bovinos. Marinhoa em edições anteriores (fonte indicada, não lida). Aguardar programa e restrições de 2027.",
+   "nota_en": "2026 edition: 14–18 October; Aveiro council wrote that, “for health reasons”, the usual presence of bovine animals would be absent. Marinhoa in earlier editions (source supplied, not read). Await 2027 programme and restrictions.",
+   "organizador": null
+  }
+ ],
+ "outros": [
+  {
+   "id": "apormor-leiloes",
+   "nome": "Leilões de bovinos da APORMOR",
+   "categoria": "leilao",
+   "regiao": "Alentejo",
+   "municipio": "Montemor-o-Novo",
+   "racas": [],
+   "url": "https://www.apormor.pt/sobre-nos",
+   "verificado_em": "2026-12-29",
+   "fonte_lida": "indicada",
+   "estado_data": "por_confirmar",
+   "nota": "Leilões bovinos à terça-feira segundo a fonte indicada; calendário individual por confirmar. Não se publicam datas.",
+   "nota_en": "Cattle auctions on Tuesdays per the source supplied; individual calendar to be confirmed. No dates published."
+  }
+ ]
 }
