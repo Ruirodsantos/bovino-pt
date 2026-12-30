@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import ArtTag from "../components/ArtTag.astro";
 import ToolCards from "../components/ToolCards.astro";
 import Crumbs from "../components/Crumbs.astro";
 import Photo from "../components/Photo.astro";
@@ -23,7 +24,7 @@ const gaps = tiles.filter((t) => !t.photo || t.photo.kind !== "raça");
 const gapNames = gaps.map((g) => g.name).join(", ");
 ---
 <Base lang={lang} title={T("As raças", "The breeds", "Las razas", "Les races")} description={T(`As ${N} raças bovinas autóctones de Portugal: fotografias, solar e história.`, `Portugal's ${N} native cattle breeds: photographs, homeland and history.`, `Las ${N} razas bovinas autóctonas de Portugal: fotografías, solar e historia.`, `Les ${N} races bovines autochtones du Portugal : photographies, terroir d'origine et histoire.`)}>
-  <section class="terceira-immersive" aria-label={T("Paisagem inspirada na ilha Terceira", "Landscape inspired by Terceira island", "Paisaje inspirado en la isla Terceira", "Paysage inspiré de l'île de Terceira")}><img src={`${import.meta.env.BASE_URL}img/paisagem-terceira-ia-lg.webp`} alt={T("Paisagem artística de pastagens verdes na ilha Terceira", "Artistic landscape of green pastures on Terceira island", "Paisaje artístico de verdes pastos en la isla Terceira", "Paysage artistique de verts pâturages sur l'île de Terceira")}/><div class="terceira-message"><span>{T("Açores · Portugal", "Azores · Portugal", "Azores · Portugal", "Açores · Portugal")}</span><h2>{T("Há lugares onde a terra ainda dita o ritmo da vida.", "Some places still follow the rhythm of the land.", "Hay lugares donde la tierra aún marca el ritmo de la vida.", "Il est des lieux où la terre dicte encore le rythme de la vie.")}</h2></div></section>
+  <section class="terceira-immersive" aria-label={T("Paisagem inspirada na ilha Terceira", "Landscape inspired by Terceira island", "Paisaje inspirado en la isla Terceira", "Paysage inspiré de l'île de Terceira")}><img src={`${import.meta.env.BASE_URL}img/paisagem-terceira-ia-lg.webp`} alt={T("Paisagem artística de pastagens verdes na ilha Terceira", "Artistic landscape of green pastures on Terceira island", "Paisaje artístico de verdes pastos en la isla Terceira", "Paysage artistique de verts pâturages sur l'île de Terceira")}/><ArtTag lang={lang} pos="tr" /><div class="terceira-message"><span>{T("Açores · Portugal", "Azores · Portugal", "Azores · Portugal", "Açores · Portugal")}</span><h2>{T("Há lugares onde a terra ainda dita o ritmo da vida.", "Some places still follow the rhythm of the land.", "Hay lugares donde la tierra aún marca el ritmo de la vida.", "Il est des lieux où la terre dicte encore le rythme de la vie.")}</h2></div></section>
   <section class="ghead"><div class="wrap">
     <span class="eyebrow">{T(`${N} raças autóctones`, `${N} native breeds`, `${N} razas autóctonas`, `${N} races autochtones`)}</span>
     <h1 style="font-size:clamp(2.2rem,6vw,4.4rem);margin:.15em 0 .3em">{T("As raças", "The breeds", "Las razas", "Les races")}</h1>

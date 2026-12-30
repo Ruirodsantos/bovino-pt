@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import ArtTag from "../components/ArtTag.astro";
 import ToolCards from "../components/ToolCards.astro";
 import Img from "../components/proto/Img.astro";
 import credits from "../data/images.json";
@@ -30,7 +31,7 @@ const stages: [string, string, string][] = [
   description={T(`As ${N} raças bovinas autóctones de Portugal, a carne e o caminho da pastagem ao prato, com fontes oficiais.`, `Portugal's ${N} native cattle breeds, the meat and the path from pasture to plate, with official sources.`, `Las ${N} razas bovinas autóctonas de Portugal, la carne y el camino del pasto al plato, con fuentes oficiales.`, `Les ${N} races bovines autochtones du Portugal, la viande et le chemin du pâturage à l'assiette, avec des sources officielles.`)}>
   <section class="hero">
     <img class="bg" src={`${b}img/home-hero-ia-lg.webp`} srcset={`${b}img/home-hero-ia-sm.webp 480w, ${b}img/home-hero-ia-md.webp 900w, ${b}img/home-hero-ia-lg.webp 1672w`} sizes="100vw" alt={T("Vacas castanhas ao nascer do sol sobre um vale com rio e aldeia", "Brown cows at sunrise above a valley with a river and village", "Vacas pardas al amanecer sobre un valle con río y aldea", "Vaches brunes au lever du soleil au-dessus d'une vallée avec rivière et village")} width="1672" height="941" fetchpriority="high" />
-    <div class="wrap in">
+    <ArtTag lang={lang} pos="br" /><div class="wrap in">
       <span class="tag">{T("Bovino Português", "Portuguese Cattle", "Ganado bovino portugués", "Bovins portugais")}</span>
       <h1>{T(`${N} raças.`, `${N} breeds.`, `${N} razas.`, `${N} races.`)}<br />{T("Um património extraordinário.", "An extraordinary heritage.", "Un patrimonio extraordinario.", "Un patrimoine extraordinaire.")}</h1>
       <a class="cue-link" href="#viagem">{T("Começar a descobrir", "Start exploring", "Empezar a descubrir", "Commencer à découvrir")} <i aria-hidden="true">↓</i></a>
@@ -51,7 +52,7 @@ const stages: [string, string, string][] = [
 
   <section class="journey-welfare">
     <img src={`${b}img/paisagem-alentejo-ia-lg.webp`} alt={T("Bovinos a pastar no Alentejo", "Cattle grazing in Alentejo", "Bovinos pastando en el Alentejo", "Bovins au pâturage dans l'Alentejo")} loading="lazy" />
-    <div class="journey-welfare-copy"><span class="eyebrow">{T("Antes da carne, há uma vida", "Before the meat, there is a life", "Antes de la carne, hay una vida", "Avant la viande, il y a une vie")}</span>
+    <ArtTag lang={lang} pos="br" /><div class="journey-welfare-copy"><span class="eyebrow">{T("Antes da carne, há uma vida", "Before the meat, there is a life", "Antes de la carne, hay una vida", "Avant la viande, il y a une vie")}</span>
       <h2>{T("O respeito começa no campo.", "Respect begins in the field.", "El respeto empieza en el campo.", "Le respect commence aux champs.")}</h2>
       <p>{T("Conhecer as condições de criação, o bem-estar dos animais e o trabalho dos produtores ajuda-nos a compreender o verdadeiro valor daquilo que chega à mesa.", "Understanding rearing conditions, animal welfare and farmers' work helps us appreciate what reaches the table.", "Conocer las condiciones de cría, el bienestar de los animales y el trabajo de los productores nos ayuda a comprender el verdadero valor de lo que llega a la mesa.", "Connaître les conditions d'élevage, le bien-être des animaux et le travail des éleveurs nous aide à comprendre la vraie valeur de ce qui arrive sur la table.")}</p>
       <a class="journey-next" href={href(lang, "viagem/")}>{T("Acompanhar o percurso →", "Follow the journey →", "Seguir el recorrido →", "Suivre le parcours →")}</a>
@@ -63,7 +64,7 @@ const stages: [string, string, string][] = [
     <img class="guardian-img" src={`${b}img/guardiao-ia-lg.webp`} srcset={`${b}img/guardiao-ia-sm.webp 480w, ${b}img/guardiao-ia-md.webp 900w, ${b}img/guardiao-ia-lg.webp 1536w`}
       sizes="(max-aspect-ratio: 3/2) 150vh, 100vw" width="1536" height="1024" loading="lazy" decoding="async"
       alt={T("Ilustração: pastor idoso apoiado numa vara olha para a câmara, com vacas castanhas e serras atrás", "Illustration: an elderly shepherd leaning on a staff looks at the camera, with brown cows and hills behind him", "Ilustración: un pastor anciano apoyado en un bastón mira a la cámara, con vacas pardas y sierras detrás", "Illustration : un vieux berger appuyé sur un bâton regarde la caméra, avec des vaches brunes et des collines derrière lui")} />
-    <div class="guardian-in rv">
+    <ArtTag lang={lang} pos="tr" /><div class="guardian-in rv">
       <p class="guardian-q">«{lang === "fr" ? " " : ""}{T("Há quem passe uma vida inteira a cuidar da terra. E quem cuida deles?", "Some people spend a whole lifetime caring for the land. And who cares for them?", "Hay quien pasa toda una vida cuidando de la tierra. ¿Y quién cuida de ellos?", "Certains passent toute une vie à prendre soin de la terre. Et qui prend soin d'eux ?")}{lang === "fr" ? " " : ""}»</p>
       <a class="guardian-link" href={href(lang, "guardioes-da-terra/")}>{T("Conhecer os Guardiões da Terra →", "Meet the Guardians of the Land →", "Conocer a los Guardianes de la Tierra →", "Découvrir les Gardiens de la Terre →")}</a>
     </div>

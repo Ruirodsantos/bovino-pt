@@ -48,14 +48,29 @@ def test_menu_button_has_aria_expanded():
 
 def test_agenda_watchlist_has_no_2027_dates_and_is_sourced():
     d = json.loads((Path(__file__).resolve().parents[2] / "data/registry/agenda.json").read_text(encoding="utf-8"))
-    assert len(d["eventos"]) == 5 and len(d["acompanhar"]) == 18
+    assert len(d["eventos"]) == 5 and len(d["acompanhar"]) == 19
     for e in d["acompanhar"]:
         assert "data_inicio" not in e and "data_fim" not in e and e["estado_data"] == "por_confirmar"
         assert 1 <= e["mes_indicativo"] <= 12 and e["fonte_lida"] in ("lida", "indicada")
-        assert all(u.startswith("https://") for u in e["urls"]) and e["verificado_em"] == "2026-12-29"
+        assert all(u.startswith("https://") for u in e["urls"]) and e["verificado_em"] in ("2026-12-29", "2026-12-30")
     ids = [e["id"] for e in d["eventos"] + d["acompanhar"] + d["outros"]]
     assert len(ids) == len(set(ids))
-    assert not any(d["acompanhar"][i].get("sintetico") for i in range(18))
+    assert not any(d["acompanhar"][i].get("sintetico") for i in range(19))
     html = (DIST / "agenda" / "index.html").read_text(encoding="utf-8")
-    assert html.count('class="ag-item"') + html.count('class="ag-item" ') >= 24 or html.count("ag-item") >= 24
+    assert html.count('class="ag-item"') + html.count('class="ag-item" ') >= 25 or html.count("ag-item") >= 25
     assert "Mercado privado" not in html and "FICTÍCIO" not in html
+
+
+def test_agenda_round11_mirandesa_no_rotation_and_amarante_and_labels():
+    root = Path(__file__).resolve().parents[2]
+    d = json.loads((root / "data/registry/agenda.json").read_text(encoding="utf-8"))
+    mir = next(e for e in d["acompanhar"] if e["id"] == "concurso-nacional-mirandesa")
+    assert "rotativ" not in json.dumps(mir, ensure_ascii=False).lower() and "2027 por confirmar" in mir["municipio"]
+    am = next(e for e in d["acompanhar"] if e["id"] == "concurso-pecuario-amarante")
+    assert set(am["racas"]) == {"maronesa", "arouquesa", "minhota"} and "data_inicio" not in am
+    assert "freguesia" not in am and all(u.startswith("https://www.cm-amarante.pt/") for u in am["urls"])
+    html = (DIST / "agenda" / "index.html").read_text(encoding="utf-8")
+    assert "Guia de mercado" in html and 'id="ag-none"' in html and "ag-sec" in html
+    assert "ainda não verificada por nós" in html
+    raças = (DIST / "racas" / "index.html").read_text(encoding="utf-8")
+    assert "art-tag" in raças and "Ilustração" in raças

@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import ArtTag from "../components/ArtTag.astro";
 import Img from "../components/proto/Img.astro";
 import credits from "../data/images.json";
 import { breeds } from "../lib/data";
@@ -70,7 +71,7 @@ const quote = T("Há quem passe uma vida inteira a cuidar da terra. E quem cuida
     <img class="gt-cover-img" src={`${b}img/guardiao-ia-lg.webp`} srcset={`${b}img/guardiao-ia-sm.webp 480w, ${b}img/guardiao-ia-md.webp 900w, ${b}img/guardiao-ia-lg.webp 1536w`}
       sizes="(max-aspect-ratio: 3/2) 150vh, 100vw" width="1536" height="1024" fetchpriority="high"
       alt={T("Ilustração: pastor idoso de boné e casaco encerado, apoiado numa vara, olha para a câmara; atrás, vacas castanhas, um muro de pedra e serras", "Illustration: an elderly shepherd in a cap and waxed jacket leans on a staff and looks at the camera; behind him, brown cows, a stone wall and hills", "Ilustración: un pastor anciano con gorra y chaqueta encerada, apoyado en una vara, mira a la cámara; detrás, vacas marrones, un muro de piedra y sierras", "Illustration : un vieux berger en casquette et veste cirée, appuyé sur un bâton, regarde la caméra ; derrière lui, des vaches brunes, un mur de pierre et des montagnes")} />
-    <div class="gt-cover-in">
+    <ArtTag lang={lang} pos="br" /><div class="gt-cover-in">
       <h1 class="gt-kicker">{T("Os Guardiões da Terra", "Guardians of the Land", "Los Guardianes de la Tierra", "Les Gardiens de la Terre")}</h1>
       <p class="gt-quote">{lang === "fr" ? "«\u00a0" + quote + "\u00a0»" : "«" + quote + "»"}</p>
     </div>

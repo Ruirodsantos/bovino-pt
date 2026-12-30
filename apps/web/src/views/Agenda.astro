@@ -4,6 +4,8 @@ import path from "node:path";
 import Base from "../layouts/Base.astro";
 import Crumbs from "../components/Crumbs.astro";
 import ToolCards from "../components/ToolCards.astro";
+import credits from "../data/images.json";
+import { locImg, licenseLabel } from "../i18n";
 import { breeds, fmtDate } from "../lib/data";
 import { href, locale, tr, type Lang } from "../i18n";
 interface Props { lang: Lang }
@@ -36,7 +38,10 @@ const CAT: Record<string, string> = {
   outro: T("Outro", "Other", "Otro", "Autre"),
 };
 const note = (e: any) => (lang === "pt" ? e.nota : (e["nota_" + lang] ?? e.nota_en ?? e.nota));
-const read = (e: any) => e.fonte_lida === "lida" ? T("fonte lida por nós a 29/12/2026", "source read by us on 29/12/2026", "fuente leída por nosotros el 29/12/2026", "source lue par nous le 29/12/2026") : T("fonte fornecida à equipa editorial (ainda não lida por nós)", "source supplied to the editorial team (not yet read by us)", "fuente aportada al equipo editorial (aún no leída por nosotros)", "source fournie à l’équipe éditoriale (pas encore lue par nous)");
+const read = (e: any) => e.fonte_lida === "lida"
+  ? T(`fonte lida por nós a ${fmtDate(e.verificado_em, lang)}`, `source read by us on ${fmtDate(e.verificado_em, lang)}`, `fuente leída por nosotros el ${fmtDate(e.verificado_em, lang)}`, `source lue par nous le ${fmtDate(e.verificado_em, lang)}`)
+  : T("fonte indicada à equipa editorial, ainda não verificada por nós", "source supplied to the editorial team, not yet verified by us", "fuente aportada al equipo editorial, aún no verificada por nosotros", "source fournie à l’équipe éditoriale, pas encore vérifiée par nous")
+    + (e.tentativa_em ? T(` · leitura tentada a ${fmtDate(e.tentativa_em, lang)} sem sucesso (página inacessível ou sem o artigo)`, ` · reading attempted on ${fmtDate(e.tentativa_em, lang)} without success (page unavailable or article missing)`, ` · lectura intentada el ${fmtDate(e.tentativa_em, lang)} sin éxito (página inaccesible o sin el artículo)`, ` · lecture tentée le ${fmtDate(e.tentativa_em, lang)} sans succès (page inaccessible ou article absent)`) : "");
 const dataAttrs = (e: any) => ({ "data-cat": e.categoria, "data-reg": e.regiao, "data-months": monthsOf(e).join(","), "data-racas": (e.racas ?? []).join(","), "data-estado": e.estado_data });
 const PEC: Record<string, string> = {
   confirmado: T("confirmado pelo organizador", "confirmed by the organiser", "confirmado por el organizador", "confirmé par l’organisateur"),
@@ -44,42 +49,55 @@ const PEC: Record<string, string> = {
   por_confirmar: T("por confirmar", "to be confirmed", "por confirmar", "à confirmer"),
 };
 const title = T("Agenda e feiras", "Events and fairs", "Agenda y ferias", "Agenda et foires");
+const base = import.meta.env.BASE_URL;
+const ph = locImg((credits as Record<string, any>)["ramo-grande-feira"], lang);
 const L = (u: string, t: string) => `<a href="${u}" rel="noopener">${t} ↗</a>`;
 ---
 <Base lang={lang} title={title} description={T("Feiras, concursos e encontros de bovinos em 2027: só datas confirmadas pelo organizador ou pelo município, e um guia para encontrar as restantes nas fontes oficiais.", "Cattle fairs, shows and meetings in 2027: only dates confirmed by the organiser or municipality, plus a guide to finding the rest at official sources.", "Ferias, concursos y encuentros de bovinos en 2027: solo fechas confirmadas por el organizador o el municipio, y una guía para encontrar el resto en fuentes oficiales.", "Foires, concours et rencontres de bovins en 2027 : seules les dates confirmées par l'organisateur ou la commune, et un guide pour trouver le reste aux sources officielles.")}>
-  <article class="block" style="border-top:0;padding-top:clamp(90px,10vw,130px)"><div class="wrap narrow">
-    <Crumbs lang={lang} trail={[{ t: T("Mercado", "Market", "Mercado", "Marché"), p: "mercado-em-portugal/" }, { t: title }]} />
-    <h1>{title}</h1>
-    <p class="lede">{T("Só publicamos uma data quando o organizador ou o município a confirma numa página oficial, com a data em que a verificámos. Eventos sem data de 2027 confirmada ficam em secção própria, só com o mês habitual como indicação.", "We only publish a date when the organiser or municipality confirms it on an official page, with the date we checked it. Events without a confirmed 2027 date sit in their own section, with only the usual month as a hint.", "Solo publicamos una fecha cuando el organizador o el municipio la confirma en una página oficial, con la fecha en que la comprobamos. Los eventos sin fecha de 2027 confirmada van en su propia sección, solo con el mes habitual como indicación.", "Nous ne publions une date que lorsque l'organisateur ou la commune la confirme sur une page officielle, avec la date de notre vérification. Les événements sans date 2027 confirmée figurent dans leur propre section, avec le seul mois habituel comme indication.")}</p>
-
+  <article class="block" style="border-top:0;padding-top:clamp(90px,10vw,130px)"><div class="wrap ag-wrap">
+    <Crumbs lang={lang} trail={[{ t: T("Guia de mercado", "Market guide", "Guía de mercado", "Guide du marché"), p: "mercado-em-portugal/" }, { t: title }]} />
+    <div class="ag-head">
+      <div class="ag-head-text">
+        <h1>{title}</h1>
+        <p class="lede">{T("Só publicamos uma data quando o organizador ou o município a confirma numa página oficial, com a data em que a verificámos. Eventos sem data de 2027 confirmada ficam em secção própria, só com o mês habitual como indicação.", "We only publish a date when the organiser or municipality confirms it on an official page, with the date we checked it. Events without a confirmed 2027 date sit in their own section, with only the usual month as a hint.", "Solo publicamos una fecha cuando el organizador o el municipio la confirma en una página oficial, con la fecha en que la comprobamos. Los eventos sin fecha de 2027 confirmada van en su propia sección, solo con el mes habitual como indicación.", "Nous ne publions une date que lorsque l'organisateur ou la commune la confirme sur une page officielle, avec la date de notre vérification. Les événements sans date 2027 confirmée figurent dans leur propre section, avec le seul mois habituel comme indication.")}</p>
+      </div>
+      <div class="ag-head-photo">
+        <figure class="ag-fig"><img src={`${base}img/ramo-grande-feira-md.webp`} srcset={`${base}img/ramo-grande-feira-sm.webp 480w, ${base}img/ramo-grande-feira-md.webp 900w, ${base}img/ramo-grande-feira-lg.webp 1800w`} sizes="(max-width:760px) 100vw, 400px" alt={ph.alt} width={ph.width} height={ph.height} loading="eager" decoding="async" />
+          <figcaption>{ph.caption} · <span>{lang !== "pt" ? "Photo" : "Foto"}: <a href={ph.source_page} rel="noopener">{ph.author}</a> · {licenseLabel(lang, ph.license)}</span></figcaption></figure>
+        <p class="ag-photo-note">{T("Fotografia de arquivo, de 2010: não ilustra nenhum evento desta lista.", "Archive photograph from 2010: it does not illustrate any event on this list.", "Fotografía de archivo, de 2010: no ilustra ningún evento de esta lista.", "Photographie d’archives de 2010 : elle n’illustre aucun événement de cette liste.")}</p>
+      </div>
     <div class="agenda-filter" role="search" aria-label={T("Filtrar agenda", "Filter the agenda", "Filtrar la agenda", "Filtrer l’agenda")}>
       <div><label for="ag-reg">{T("Região", "Region", "Región", "Région")}</label><select id="ag-reg"><option value="">{T("Todas", "All", "Todas", "Toutes")}</option>{REG.map(([v, t]) => <option value={v}>{t}</option>)}</select></div>
       <div><label for="ag-mes">{T("Mês", "Month", "Mes", "Mois")}</label><select id="ag-mes"><option value="">{T("Todos", "All", "Todos", "Tous")}</option>{Array.from({ length: 12 }, (_, i) => <option value={String(i + 1)}>{monthName(i + 1)}</option>)}</select></div>
       <div><label for="ag-raca">{T("Raça", "Breed", "Raza", "Race")}</label><select id="ag-raca"><option value="">{T("Todas", "All", "Todas", "Toutes")}</option>{Object.entries(slugName).filter(([k]) => [...events, ...watch, ...others].some((e) => (e.racas ?? []).includes(k))).map(([k, n]) => <option value={k}>{n}</option>)}</select></div>
       <div><label for="ag-estado">{T("Estado da data", "Date status", "Estado de la fecha", "Statut de la date")}</label><select id="ag-estado"><option value="">{T("Todos", "All", "Todos", "Tous")}</option><option value="confirmada">{T("Data 2027 confirmada", "2027 date confirmed", "Fecha 2027 confirmada", "Date 2027 confirmée")}</option><option value="por_confirmar">{T("Data 2027 por confirmar", "2027 date to be confirmed", "Fecha 2027 por confirmar", "Date 2027 à confirmer")}</option></select></div>
       <div><label for="ag-cat">{T("Tipo", "Type", "Tipo", "Type")}</label><select id="ag-cat"><option value="">{T("Todos", "All", "Todos", "Tous")}</option>{["geral", "profissional", "concurso_raca", "leilao"].map((c) => <option value={c}>{CAT[c]}</option>)}</select></div>
-      <button type="button" id="ag-clear" class="ag-ics">{T("Limpar", "Clear", "Limpiar", "Borrar")}</button>
-      <span id="ag-count" role="status" aria-live="polite"></span>
+      <button type="button" id="ag-clear" class="ag-ics" aria-controls="ag-count">{T("Limpar", "Clear", "Limpiar", "Borrar")}</button>
+      <span id="ag-count" role="status" aria-live="polite" data-of={T("de", "of", "de", "sur")} data-unit={T("eventos", "events", "eventos", "événements")}></span>
+    </div>
     </div>
 
-    <h2 id="confirmadas">{T("Datas confirmadas para 2027", "Confirmed dates for 2027", "Fechas confirmadas para 2027", "Dates confirmées pour 2027")}</h2>
-    <p class="srcs" style="margin-top:0">{T("Cinco feiras com datas confirmadas pelo organizador. Só afirmamos concursos ou exposições de bovinos quando o organizador os confirma; até lá, o programa bovino aparece como «por confirmar».", "Five fairs with dates confirmed by the organiser. We only state cattle shows or exhibitions when the organiser confirms them; until then the cattle programme is shown as “to be confirmed”.", "Cinco ferias con fechas confirmadas por el organizador. Solo afirmamos concursos o exposiciones de bovinos cuando el organizador los confirma; hasta entonces el programa bovino figura «por confirmar».", "Cinq foires aux dates confirmées par l’organisateur. Nous n’affirmons concours ou expositions de bovins que si l’organisateur les confirme ; d’ici là, le programme bovin est « à confirmer ».")}</p>
+    <section class="ag-sec" aria-labelledby="confirmadas"><h2 id="confirmadas">{T("Datas confirmadas para 2027", "Confirmed dates for 2027", "Fechas confirmadas para 2027", "Dates confirmées pour 2027")}</h2>
+    <p class="srcs" style="margin-top:0">{T("Feiras com datas confirmadas pelo organizador. Só afirmamos concursos ou exposições de bovinos quando o organizador os confirma; até lá, o programa bovino aparece como «por confirmar».", "Fairs with dates confirmed by the organiser. We only state cattle shows or exhibitions when the organiser confirms them; until then the cattle programme is shown as “to be confirmed”.", "Ferias con fechas confirmadas por el organizador. Solo afirmamos concursos o exposiciones de bovinos cuando el organizador los confirma; hasta entonces el programa bovino figura «por confirmar».", "Foires aux dates confirmées par l’organisateur. Nous n’affirmons concours ou expositions de bovins que si l’organisateur les confirme ; d’ici là, le programme bovin est « à confirmer ».")}</p>
     <ul class="agenda-list">{events.map((e) => <li id={e.id} class="ag-item" {...dataAttrs(e)}><strong>{e.nome}</strong> <span class="ag-chip">{CAT[e.categoria]}</span> <span class="ag-chip ag-ok">{T("data confirmada", "date confirmed", "fecha confirmada", "date confirmée")}</span><br />{fmtDate(e.data_inicio, lang)}{e.data_fim !== e.data_inicio ? ` → ${fmtDate(e.data_fim, lang)}` : ""} · {e.municipio}<br /><small>{T("Organizador", "Organiser", "Organizador", "Organisateur")}: {e.organizador}</small>
         <p class="ag-livestock"><strong>{T("Programa bovino", "Cattle programme", "Programa bovino", "Programme bovin")}:</strong> {PEC[e.pecuario]}</p>
         <p class="ag-note"><small>{note(e)}</small></p>
         <small><a href={e.url} rel="noopener">{T("Página do organizador", "Organiser’s page", "Página del organizador", "Page de l’organisateur")} ↗</a> · {T("verificado em", "checked on", "verificado el", "vérifié le")} {fmtDate(e.verificado_em, lang)} · <a href={`#${e.id}`}>{T("ligação para esta feira", "link to this fair", "enlace a esta feria", "lien vers cette foire")}</a> · <button type="button" class="ag-ics" data-id={e.id}>{T("Adicionar ao calendário (.ics)", "Add to calendar (.ics)", "Añadir al calendario (.ics)", "Ajouter au calendrier (.ics)")}</button></small></li>)}</ul>
     <script type="application/json" id="ag-data" set:html={JSON.stringify(events.map((e) => ({ id: e.id, n: e.nome, s: e.data_inicio, e: e.data_fim, l: e.municipio, u: e.url, v: e.verificado_em })))}></script>
 
-    <h2 id="acompanhar">{T("A acompanhar — sem data de 2027 confirmada", "To follow — no confirmed 2027 date", "A seguir — sin fecha de 2027 confirmada", "À suivre — sans date 2027 confirmée")}</h2>
+    </section>
+    <section class="ag-sec" aria-labelledby="acompanhar"><h2 id="acompanhar">{T("A acompanhar — sem data de 2027 confirmada", "To follow — no confirmed 2027 date", "A seguir — sin fecha de 2027 confirmada", "À suivre — sans date 2027 confirmée")}</h2>
     <p class="srcs" style="margin-top:0">{T("Eventos que se realizaram em edições anteriores segundo as fontes indicadas. Não conhecemos ainda a data de 2027: o mês é só indicativo, baseado na periodicidade passada, e não é uma promessa. Confirme sempre junto do organizador.", "Events held in earlier editions according to the sources given. We do not yet know the 2027 date: the month is only indicative, based on past timing, and not a promise. Always confirm with the organiser.", "Eventos celebrados en ediciones anteriores según las fuentes indicadas. Aún no conocemos la fecha de 2027: el mes es solo indicativo, basado en la periodicidad pasada, y no es una promesa. Confirme siempre con el organizador.", "Événements tenus lors d’éditions précédentes selon les sources indiquées. Nous ne connaissons pas encore la date 2027 : le mois est indicatif, d’après le calendrier passé, et non une promesse. Confirmez toujours auprès de l’organisateur.")}</p>
     <ul class="agenda-list">{watch.map((e) => <li id={e.id} class="ag-item" {...dataAttrs(e)}><strong>{e.nome}</strong> <span class="ag-chip">{CAT[e.categoria]}</span> <span class="ag-chip ag-tbc">{T("data de 2027 por confirmar", "2027 date to be confirmed", "fecha de 2027 por confirmar", "date 2027 à confirmer")}</span><br />{T("Habitualmente (indicativo)", "Usually (indicative)", "Habitualmente (indicativo)", "Habituellement (indicatif)")}: <strong>{lang === "pt" ? e.periodicidade : (e.periodicidade_en ?? e.periodicidade)}</strong> · {e.municipio}
         {e.racas?.length > 0 && <><br /><small>{T("Raças associadas", "Associated breeds", "Razas asociadas", "Races associées")}: {e.racas.map((r: string) => slugName[r]).join(", ")}</small></>}
         <p class="ag-note"><small>{note(e)}</small></p>
-        <small>{e.urls.map((u: string, i: number) => <><a href={u} rel="noopener">{T("Fonte", "Source", "Fuente", "Source")}{e.urls.length > 1 ? ` ${i + 1}` : ""} ↗</a>{" · "}</>)}{read(e)} · {T("verificado em", "checked on", "verificado el", "vérifié le")} {fmtDate(e.verificado_em, lang)}</small></li>)}</ul>
+        <small>{e.urls.map((u: string, i: number) => <><a href={u} rel="noopener">{T("Fonte", "Source", "Fuente", "Source")}{e.urls.length > 1 ? ` ${i + 1}` : ""} ↗</a>{" · "}</>)}{read(e)}</small></li>)}</ul>
 
-    <h2 id="leiloes">{T("Leilões e outras pistas", "Auctions and other leads", "Subastas y otras pistas", "Ventes aux enchères et autres pistes")}</h2>
-    <ul class="agenda-list">{others.map((e) => <li id={e.id} class="ag-item" {...dataAttrs(e)}><strong>{e.nome}</strong> <span class="ag-chip">{CAT[e.categoria]}</span> <span class="ag-chip ag-tbc">{T("sem datas publicadas", "no dates published", "sin fechas publicadas", "sans dates publiées")}</span><br />{e.municipio}<p class="ag-note"><small>{note(e)}</small></p><small><a href={e.url} rel="noopener">{T("Fonte", "Source", "Fuente", "Source")} ↗</a> · {read(e)} · {T("verificado em", "checked on", "verificado el", "vérifié le")} {fmtDate(e.verificado_em, lang)}</small></li>)}</ul>
-    <p id="ag-none" hidden class="srcs">{T("Nenhum evento corresponde aos filtros. Experimente limpar a seleção.", "No event matches the filters. Try clearing the selection.", "Ningún evento coincide con los filtros. Pruebe a limpiar la selección.", "Aucun événement ne correspond aux filtres. Essayez d’effacer la sélection.")}</p>
+    </section>
+    <section class="ag-sec" aria-labelledby="leiloes"><h2 id="leiloes">{T("Leilões e outras pistas", "Auctions and other leads", "Subastas y otras pistas", "Ventes aux enchères et autres pistes")}</h2>
+    <ul class="agenda-list">{others.map((e) => <li id={e.id} class="ag-item" {...dataAttrs(e)}><strong>{e.nome}</strong> <span class="ag-chip">{CAT[e.categoria]}</span> <span class="ag-chip ag-tbc">{T("sem datas publicadas", "no dates published", "sin fechas publicadas", "sans dates publiées")}</span><br />{e.municipio}<p class="ag-note"><small>{note(e)}</small></p><small><a href={e.url} rel="noopener">{T("Fonte", "Source", "Fuente", "Source")} ↗</a> · {read(e)}</small></li>)}</ul>
+    </section>
+    <div id="ag-none" hidden class="ag-empty" role="status" tabindex="-1"><p><strong>{T("Nenhum evento corresponde aos filtros.", "No event matches the filters.", "Ningún evento coincide con los filtros.", "Aucun événement ne correspond aux filtres.")}</strong> {T("Experimente outra região, mês ou raça, ou limpe a seleção para ver todos os eventos.", "Try another region, month or breed, or clear the selection to see all events.", "Pruebe otra región, mes o raza, o limpie la selección para ver todos los eventos.", "Essayez une autre région, un autre mois ou une autre race, ou effacez la sélection pour tout voir.")}</p><button type="button" id="ag-clear2" class="ag-ics">{T("Limpar filtros", "Clear filters", "Limpiar filtros", "Effacer les filtres")}</button></div>
     <p class="srcs">{T("O ficheiro .ics é criado no seu navegador, não recolhemos dados. As páginas sociais públicas servem apenas de pistas; não copiamos publicações privadas nem inventamos datas.", "The .ics file is created in your browser; we collect no data. Public social pages are only leads; we do not copy private posts nor invent dates.", "El archivo .ics se crea en su navegador; no recogemos datos. Las páginas sociales públicas son solo pistas; no copiamos publicaciones privadas ni inventamos fechas.", "Le fichier .ics est créé dans votre navigateur ; nous ne collectons aucune donnée. Les pages sociales publiques ne sont que des pistes ; nous ne copions pas de publications privées et n’inventons pas de dates.")}</p>
 
     <h2>{T("Como encontrar feiras e concursos", "How to find fairs and shows", "Cómo encontrar ferias y concursos", "Comment trouver foires et concours")}</h2>
@@ -95,6 +113,16 @@ const L = (u: string, t: string) => `<a href="${u}" rel="noopener">${t} ↗</a>`
   </div></article>
 </Base>
 <style is:global>
+  .ag-wrap{max-width:1120px}
+  .ag-head-text{grid-area:t}.ag-head-photo{grid-area:p}.agenda-filter{grid-area:f;margin:.5rem 0 0}.ag-head{grid-template-areas:"t p" "f f";display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:clamp(1rem,3vw,2.5rem);align-items:start;margin-bottom:.5rem}
+  .ag-fig{margin:0}.ag-fig img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:50% 55%;border-radius:14px}.ag-fig figcaption{font-size:.74rem;color:var(--muted);margin-top:6px}.ag-fig a{color:inherit}
+  .ag-photo-note{margin:.1rem 0 0;font-size:.74rem;color:var(--muted)}
+  .ag-sec[hidden]{display:none}
+  .ag-sec .agenda-list{grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr))}
+  .ag-empty{padding:1.2rem 1.4rem;border:1px dashed rgba(41,61,48,.45);border-radius:14px;background:rgba(255,255,255,.6);margin:1rem 0}
+  .ag-empty[hidden]{display:none}
+  #ag-count{font-size:.85rem;color:var(--muted);align-self:center}
+    @media(max-width:760px){.ag-head{grid-template-columns:1fr;grid-template-areas:"t" "f" "p"}.ag-fig img{aspect-ratio:16/7}.agenda-filter select{min-width:0}.agenda-filter>div{flex:1 1 calc(50% - .6em)}.agenda-filter select{width:100%}}
   .agenda-list{list-style:none;padding:0;display:grid;gap:1rem;margin:1rem 0}
   .agenda-list li{padding:1rem 1.2rem;border:1px solid rgba(41,61,48,.2);border-radius:14px;background:rgba(255,255,255,.65);scroll-margin-top:90px}
   .agenda-list li:target{border-color:#183C32;box-shadow:0 0 0 3px rgba(24,60,50,.15)}
@@ -127,12 +155,16 @@ const L = (u: string, t: string) => `<a href="${u}" rel="noopener">${t} ↗</a>`
         const ok = (!el("reg").value || d.reg === el("reg").value) && (!el("mes").value || (d.months || "").split(",").includes(el("mes").value)) && (!el("raca").value || (d.racas || "").split(",").includes(el("raca").value)) && (!el("estado").value || d.estado === el("estado").value) && (!el("cat").value || d.cat === el("cat").value);
         li.hidden = !ok; if (ok) n++;
       });
-      cnt.textContent = n + " / " + items.length; none.hidden = n > 0;
+      cnt.textContent = n + " " + (cnt.dataset.of || "/") + " " + items.length + " " + (cnt.dataset.unit || "");
+      none.hidden = n > 0;
+      document.querySelectorAll<HTMLElement>(".ag-sec").forEach((sec) => { sec.hidden = !sec.querySelector(".ag-item:not([hidden])"); });
       if (push) { const u = new URLSearchParams(); (Object.keys(F) as (keyof typeof F)[]).forEach((k) => { if (el(k).value) u.set(k, el(k).value); }); history.replaceState(null, "", location.pathname + (u.toString() ? "?" + u : "") + location.hash); }
     };
     const q = new URLSearchParams(location.search); (Object.keys(F) as (keyof typeof F)[]).forEach((k) => { const v = q.get(k); if (v && Array.from(el(k).options).some((o) => o.value === v)) el(k).value = v; });
     (Object.keys(F) as (keyof typeof F)[]).forEach((k) => el(k).addEventListener("change", () => apply()));
-    document.getElementById("ag-clear")!.addEventListener("click", () => { (Object.keys(F) as (keyof typeof F)[]).forEach((k) => (el(k).value = "")); apply(); });
+    const clear = () => { (Object.keys(F) as (keyof typeof F)[]).forEach((k) => (el(k).value = "")); apply(); };
+    document.getElementById("ag-clear")!.addEventListener("click", clear);
+    document.getElementById("ag-clear2")!.addEventListener("click", () => { clear(); document.getElementById("ag-reg")!.focus(); });
     apply(false);
   }
 </script>

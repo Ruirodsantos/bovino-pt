@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29",
+ "atualizado": "2026-12-30",
  "regra": "'eventos': só 2027 com data confirmada pela página do organizador/município, município, organizador, URL e data de verificação. 'acompanhar': edições anteriores comprovadas, SEM data de 2027 (só mês indicativo). 'outros': leilões/pistas sem datas. 'fonte_lida': lida = lemos a página em 29/12/2026; indicada = fonte fornecida pela equipa editorial, não lida por nós. Nenhuma data inventada.",
  "eventos": [
   {
@@ -124,22 +124,23 @@
    "fonte_lida": "indicada",
    "pecuario": "por_confirmar",
    "estado_data": "por_confirmar",
-   "nota": "Realizado em 2025 e 2026 segundo a fonte indicada. Sem data de 2027. (Página não acessível na leitura de 30/12/2026.)",
-   "nota_en": "Held in 2025 and 2026 according to the source supplied. No 2027 date. (Page not accessible when read on 30/12/2026.)",
-   "organizador": null
+   "nota": "Realizado em 2025 e 2026 segundo a fonte indicada. Sem data de 2027.",
+   "nota_en": "Held in 2025 and 2026 according to the source supplied. No 2027 date.",
+   "organizador": null,
+   "tentativa_em": "2026-12-30"
   },
   {
    "id": "concurso-nacional-mirandesa",
    "nome": "Concurso Nacional de Bovinos de Raça Mirandesa",
    "categoria": "concurso_raca",
    "regiao": "Norte",
-   "municipio": "rotativo (2026: Macedo de Cavaleiros)",
+   "municipio": "Macedo de Cavaleiros em 2026; local de 2027 por confirmar",
    "racas": [
     "mirandesa"
    ],
    "mes_indicativo": 8,
-   "periodicidade": "agosto; local rotativo",
-   "periodicidade_en": "August; rotating venue",
+   "periodicidade": "agosto (edição de 2026 a partir de 28/8)",
+   "periodicidade_en": "August (2026 edition from 28 Aug)",
    "urls": [
     "https://ondalivrefm.net/2026/08/28/macedo-de-cavaleiros-acolhe-concurso-nacional-de-bovinos-de-raca-mirandesa-2/"
    ],
@@ -148,8 +149,8 @@
    "fonte_lida": "lida",
    "pecuario": "por_confirmar",
    "estado_data": "por_confirmar",
-   "nota": "Em 2026 decorreu em Macedo de Cavaleiros, no Parque Municipal de Exposições (notícia de 28/08/2026: «a partir de hoje» até domingo), em parceria entre o município e a Associação dos Criadores de Bovinos de Raça Mirandesa, no âmbito dos seis municípios do Solar da Raça Mirandesa. A notícia não declara rotação nem indica o local de 2027, por isso não se atribui a Macedo.",
-   "nota_en": "In 2026 it was held in Macedo de Cavaleiros, at the Municipal Exhibition Park (article of 28/08/2026: from that day until Sunday), as a partnership between the municipality and the Mirandesa breeders' association, within the six municipalities of the Mirandesa breed homeland. The article states no rotation and no 2027 venue, so it is not assigned to Macedo.",
+   "nota": "Em 2026 decorreu em Macedo de Cavaleiros, no Parque Municipal de Exposições (notícia de 28/08/2026: «a partir de hoje» até domingo), em parceria entre o município e a Associação dos Criadores de Bovinos de Raça Mirandesa, no âmbito dos seis municípios do Solar da Raça Mirandesa. A notícia não indica o local nem a data de 2027: ficam por confirmar.",
+   "nota_en": "In 2026 it was held in Macedo de Cavaleiros, at the Municipal Exhibition Park (article of 28/08/2026: from that day until Sunday), as a partnership between the municipality and the Mirandesa breeders' association, within the six municipalities of the Mirandesa breed homeland. The article gives neither the 2027 venue nor the date: both are to be confirmed.",
    "organizador": null
   },
   {
@@ -168,7 +169,7 @@
     "https://www.cm-vimioso.pt/cmvimioso/uploads/document/file/1730/agenda_final.pdf#page=3"
    ],
    "url": "https://www.cm-vimioso.pt/cmvimioso/uploads/document/file/1730/agenda_final.pdf#page=3",
-   "verificado_em": "2026-12-29",
+   "verificado_em": "2026-12-30",
    "fonte_lida": "lida",
    "pecuario": "por_confirmar",
    "estado_data": "por_confirmar",
@@ -196,9 +197,10 @@
    "fonte_lida": "indicada",
    "pecuario": "por_confirmar",
    "estado_data": "por_confirmar",
-   "nota": "Organizado pela freguesia e pela associação de criadores, segundo a fonte indicada. Sem data de 2027. A ligação fornecida devolveu a página inicial do município, não o artigo: não verificado.",
-   "nota_en": "Organised by the parish and the breeders' association, per the source supplied. No 2027 date. The link supplied returned the municipality's homepage, not the article: not verified.",
-   "organizador": null
+   "nota": "Organizado pela freguesia e pela associação de criadores, segundo a fonte indicada. Sem data de 2027. A ligação fornecida devolve a página inicial do município, não o artigo.",
+   "nota_en": "Organised by the parish and the breeders' association, per the source supplied. No 2027 date. The link supplied returns the municipality's homepage, not the article.",
+   "organizador": null,
+   "tentativa_em": "2026-12-30"
   },
   {
    "id": "feira-de-ano-mondim",
@@ -216,7 +218,7 @@
     "https://municipio.mondimdebasto.pt/index.php?catid=2&id=2877%3Afeira-de-ano-de-mondim-de-basto-para-visitar-a-19-de-outubro&view=article"
    ],
    "url": "https://municipio.mondimdebasto.pt/index.php?catid=2&id=2877%3Afeira-de-ano-de-mondim-de-basto-para-visitar-a-19-de-outubro&view=article",
-   "verificado_em": "2026-12-29",
+   "verificado_em": "2026-12-30",
    "fonte_lida": "lida",
    "pecuario": "por_confirmar",
    "estado_data": "por_confirmar",
@@ -240,7 +242,7 @@
     "https://www.cm-arouca.pt/municipio/areas-de-atuacao/eventos-periodicos/feira-das-colheitas/"
    ],
    "url": "https://www.cm-arouca.pt/municipio/areas-de-atuacao/eventos-periodicos/feira-das-colheitas/",
-   "verificado_em": "2026-12-29",
+   "verificado_em": "2026-12-30",
    "fonte_lida": "lida",
    "pecuario": "por_confirmar",
    "estado_data": "por_confirmar",
@@ -264,7 +266,7 @@
     "https://www.visitguarda.pt/ponto_de_interesse/jarmelo-sao-pedro/"
    ],
    "url": "https://www.visitguarda.pt/ponto_de_interesse/jarmelo-sao-pedro/",
-   "verificado_em": "2026-12-29",
+   "verificado_em": "2026-12-30",
    "fonte_lida": "lida",
    "pecuario": "por_confirmar",
    "estado_data": "por_confirmar",
@@ -288,7 +290,7 @@
     "https://www.altominho.com.pt/2026/08/26/feira-tradicional-da-portela-de-alvite-regressa-este-fim-de-semana-a-sistelo-e-merufe/"
    ],
    "url": "https://www.altominho.com.pt/2026/08/26/feira-tradicional-da-portela-de-alvite-regressa-este-fim-de-semana-a-sistelo-e-merufe/",
-   "verificado_em": "2026-12-29",
+   "verificado_em": "2026-12-30",
    "fonte_lida": "lida",
    "pecuario": "por_confirmar",
    "estado_data": "por_confirmar",
@@ -313,7 +315,7 @@
     "https://www.feirasnovas.pt/"
    ],
    "url": "https://auroradolima.com/regional/xxiii-concurso-nacional-de-bovinos-de-raca-minhota-arranca-no-dia-12-em-ponte-de-lima/",
-   "verificado_em": "2026-12-29",
+   "verificado_em": "2026-12-30",
    "fonte_lida": "lida",
    "pecuario": "por_confirmar",
    "estado_data": "por_confirmar",
@@ -337,7 +339,7 @@
     "https://www.cm-montalegre.pt/cmmontalegre/uploads/writer_file/document/4730/01___regulamento_venda_nova_2025.pdf#page=1"
    ],
    "url": "https://www.cm-montalegre.pt/cmmontalegre/uploads/writer_file/document/4730/01___regulamento_venda_nova_2025.pdf#page=1",
-   "verificado_em": "2026-12-29",
+   "verificado_em": "2026-12-30",
    "fonte_lida": "lida",
    "pecuario": "por_confirmar",
    "estado_data": "por_confirmar",
@@ -361,7 +363,7 @@
     "https://www.cm-montalegre.pt/cmmontalegre/uploads/document/file/4761/ata_n_o_18_20025.pdf#page=5"
    ],
    "url": "https://www.cm-montalegre.pt/cmmontalegre/uploads/document/file/4761/ata_n_o_18_20025.pdf#page=5",
-   "verificado_em": "2026-12-29",
+   "verificado_em": "2026-12-30",
    "fonte_lida": "lida",
    "pecuario": "por_confirmar",
    "estado_data": "por_confirmar",
@@ -389,9 +391,10 @@
    "fonte_lida": "indicada",
    "pecuario": "por_confirmar",
    "estado_data": "por_confirmar",
-   "nota": "Feira que promove a pecuária do concelho (fonte indicada). Sem data de 2027. (Página não acessível na leitura de 30/12/2026.)",
-   "nota_en": "Fair promoting the municipality's livestock (source supplied). No 2027 date. (Page not accessible when read on 30/12/2026.)",
-   "organizador": null
+   "nota": "Feira que promove a pecuária do concelho (fonte indicada). Sem data de 2027.",
+   "nota_en": "Fair promoting the municipality's livestock (source supplied). No 2027 date.",
+   "organizador": null,
+   "tentativa_em": "2026-12-30"
   },
   {
    "id": "faceco-odemira",
@@ -438,9 +441,10 @@
    "fonte_lida": "indicada",
    "pecuario": "por_confirmar",
    "estado_data": "por_confirmar",
-   "nota": "Em 2026 incluiu Mertolenga e outras raças (fonte indicada). Sem data de 2027. (Página não acessível na leitura de 30/12/2026.)",
-   "nota_en": "In 2026 it included Mertolenga and other breeds (source supplied). No 2027 date. (Page not accessible when read on 30/12/2026.)",
-   "organizador": null
+   "nota": "Em 2026 incluiu Mertolenga e outras raças (fonte indicada). Sem data de 2027.",
+   "nota_en": "In 2026 it included Mertolenga and other breeds (source supplied). No 2027 date.",
+   "organizador": null,
+   "tentativa_em": "2026-12-30"
   },
   {
    "id": "feira-agricola-acores",
@@ -459,7 +463,7 @@
     "https://portal.azores.gov.pt/web/comunicacao/news-detail?id=22887761"
    ],
    "url": "https://portal.azores.gov.pt/web/comunicacao/news-detail?id=22887761",
-   "verificado_em": "2026-12-29",
+   "verificado_em": "2026-12-30",
    "fonte_lida": "lida",
    "pecuario": "por_confirmar",
    "estado_data": "por_confirmar",
@@ -487,9 +491,10 @@
    "fonte_lida": "indicada",
    "pecuario": "por_confirmar",
    "estado_data": "por_confirmar",
-   "nota": "Festas concelhias (fonte indicada). Sem data de 2027. (Página não acessível na leitura de 30/12/2026.)",
-   "nota_en": "Municipal festivities (source supplied). No 2027 date. (Page not accessible when read on 30/12/2026.)",
-   "organizador": null
+   "nota": "Festas concelhias (fonte indicada). Sem data de 2027.",
+   "nota_en": "Municipal festivities (source supplied). No 2027 date.",
+   "organizador": null,
+   "tentativa_em": "2026-12-30"
   },
   {
    "id": "feira-sao-cristovao-resende",
@@ -507,7 +512,7 @@
     "https://cm-resende.pt/noticias/feira-de-s-cristovao-25-de-julho/"
    ],
    "url": "https://cm-resende.pt/noticias/feira-de-s-cristovao-25-de-julho/",
-   "verificado_em": "2026-12-29",
+   "verificado_em": "2026-12-30",
    "fonte_lida": "lida",
    "pecuario": "por_confirmar",
    "estado_data": "por_confirmar",
@@ -538,6 +543,33 @@
    "nota": "Edição de 2026: 14 a 18 de outubro; a Câmara de Aveiro escreve que, por motivos sanitários, a AgroVouga não teria a habitual presença de animais bovinos. Marinhoa em edições anteriores (fonte indicada, não lida). Aguardar programa e restrições de 2027.",
    "nota_en": "2026 edition: 14–18 October; Aveiro council wrote that, for health reasons, AgroVouga would not have its usual bovine animals. Marinhoa in earlier editions (source supplied, not read). Await 2027 programme and restrictions.",
    "organizador": null
+  },
+  {
+   "id": "concurso-pecuario-amarante",
+   "nome": "Concurso Pecuário das Festas do Junho (Amarante)",
+   "categoria": "concurso_raca",
+   "regiao": "Norte",
+   "municipio": "Amarante",
+   "racas": [
+    "maronesa",
+    "arouquesa",
+    "minhota"
+   ],
+   "mes_indicativo": 6,
+   "periodicidade": "junho (6/6 em 2026)",
+   "periodicidade_en": "June (6 June in 2026)",
+   "urls": [
+    "https://www.cm-amarante.pt/wp-content/uploads/2026/05/REGULAMENTO-SANITARIO-CONCURSO-PECUARIO-2026.pdf",
+    "https://www.cm-amarante.pt/amarante-celebra-as-festas-do-junho-2026-tradicao-e-modernidade-unem-se-na-grande-romaria-a-sao-goncalo/"
+   ],
+   "url": "https://www.cm-amarante.pt/wp-content/uploads/2026/05/REGULAMENTO-SANITARIO-CONCURSO-PECUARIO-2026.pdf",
+   "verificado_em": "2026-12-30",
+   "fonte_lida": "lida",
+   "pecuario": "por_confirmar",
+   "estado_data": "por_confirmar",
+   "nota": "Edição de 2026: sábado, 6 de junho, no Cavalinho, em Amarante, no programa das Festas do Junho; o regulamento sanitário, do Município de Amarante, admite as raças Maronesa, Arouquesa e Minhota. Não indicamos a freguesia: o regulamento cita o lugar de Padronelo e a notícia municipal não nomeia a freguesia. Data, local e programa de 2027 por confirmar.",
+   "nota_en": "2026 edition: Saturday 6 June at Cavalinho, Amarante, within the Festas do Junho programme; the sanitary regulation, issued by the Município de Amarante, admits the Maronesa, Arouquesa and Minhota breeds. We do not name the parish: the regulation cites the place Padronelo while the municipal news item does not name the parish. 2027 date, venue and programme to be confirmed.",
+   "organizador": "Município de Amarante"
   }
  ],
  "outros": [
@@ -553,7 +585,8 @@
    "fonte_lida": "indicada",
    "estado_data": "por_confirmar",
    "nota": "Leilões bovinos à terça-feira segundo a fonte indicada; calendário individual por confirmar. Não se publicam datas.",
-   "nota_en": "Cattle auctions on Tuesdays per the source supplied; individual calendar to be confirmed. No dates published."
+   "nota_en": "Cattle auctions on Tuesdays per the source supplied; individual calendar to be confirmed. No dates published.",
+   "tentativa_em": "2026-12-30"
   }
  ]
 }

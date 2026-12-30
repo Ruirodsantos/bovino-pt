@@ -1,0 +1,13 @@
+---
+import { tr, type Lang } from "../i18n";
+interface Props { lang: Lang; pos?: "tl" | "tr" | "bl" | "br" }
+const { lang, pos = "tr" } = Astro.props;
+const T = tr(lang);
+const full = T("Ilustração artística, não é fotografia documental", "Artistic illustration, not a documentary photograph", "Ilustración artística, no es fotografía documental", "Illustration artistique, et non photographie documentaire");
+---
+<span class={`art-tag art-${pos}`} title={full}><span aria-hidden="true">{T("Ilustração", "Illustration", "Ilustración", "Illustration")}</span><span class="sr-only">{full}</span></span>
+<style is:global>
+  .art-tag{position:absolute;z-index:3;font:600 .68rem/1 var(--sans,system-ui);letter-spacing:.04em;text-transform:uppercase;color:#fff;background:rgba(10,24,20,.55);border:1px solid rgba(255,255,255,.28);padding:.35em .7em;border-radius:99px;pointer-events:auto;backdrop-filter:blur(3px)}
+  .art-tr{top:12px;right:12px}.art-tl{top:12px;left:12px}.art-br{bottom:12px;right:12px}.art-bl{bottom:12px;left:12px}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
