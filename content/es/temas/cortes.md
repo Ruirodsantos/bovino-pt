@@ -19,6 +19,7 @@ scenes:
     No deben traducirse al pie de la letra cortes españoles, franceses, británicos o brasileños: el mismo nombre puede designar piezas diferentes. La localización de *vazia*, *lombo*, *lombinho* y *posta* sigue pendiente de validar con un profesional del despiece.'
   diagram: cuts
 - title: Los cortes, uno a uno.
+  id: cortes-tabela
   text: '| Corte | Dónde está | Carácter | Método ideal |
 
     |---|---|---|---|

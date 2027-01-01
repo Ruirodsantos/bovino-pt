@@ -19,6 +19,7 @@ scenes:
     Il ne faut pas traduire à la lettre les morceaux espagnols, français, britanniques ou brésiliens : un même nom peut désigner des pièces différentes. La localisation de *vazia*, *lombo*, *lombinho* et *posta* reste à valider avec un professionnel de la découpe.'
   diagram: cuts
 - title: Les morceaux, un par un.
+  id: cortes-tabela
   text: '| Morceau | Où il se trouve | Caractère | Méthode idéale |
 
     |---|---|---|---|

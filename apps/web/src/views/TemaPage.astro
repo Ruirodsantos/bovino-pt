@@ -46,7 +46,7 @@ const bgCredit = has(bgId) && !cr(bgId).ai ? cr(bgId) : null;
     {d.data.scenes.map((s: any, i: number) => {
       const fid = s.fig ?? s.photo ?? (i === capaIdx ? capaFig : null);
       return (
-        <section class="tp-s">
+        <section class="tp-s" id={s.id}>
           <div class:list={["tp-card", fid && "has-fig", wide(s) && "is-wide"]}>
             <div class="tp-txt"><span class="tp-n">{i + 1} / {N}</span><h2>{s.title}</h2><div class="tp-md" set:html={md(s.text)} /></div>
             {fid && (has(fid) ? <figure class="tp-ph"><Img id={fid} sizes="(min-width:900px) 420px, 100vw" flat lang={lang} />{s.fig && <figcaption>{cr(fid).caption}</figcaption>}</figure> : <figure class="tp-ph tp-slot"><div class="tp-slotlabel"><b>FOTO · CENA</b> {fid}</div></figure>)}
@@ -89,7 +89,7 @@ const bgCredit = has(bgId) && !cr(bgId).ai ? cr(bgId) : null;
   @media(min-width:900px){.tp-card.has-fig{grid-template-columns:minmax(0,1fr) minmax(0,24rem)}.tp-top-in:has(.tp-ph){grid-template-columns:minmax(0,1fr) minmax(0,24rem)}.tp-card .tp-diag-in{grid-column:1/-1}}
   .tp-n{font-size:.8rem;letter-spacing:.2em;color:var(--tp-mute);display:block}
   .tp-card h2{font-size:clamp(1.8rem,2.8vw,2.8rem);line-height:1.12;letter-spacing:-.03em;margin:.5rem 0 1.1rem;color:#fff;font-weight:300}
-  .tp-md{font-size:clamp(1.05rem,.9vw + .6rem,1.3rem);line-height:1.8;font-weight:400}
+  .tp-s[id]{scroll-margin-top:84px}.tp-md{font-size:clamp(1.05rem,.9vw + .6rem,1.3rem);line-height:1.8;font-weight:400}
   .tp-md p{margin:0 0 1em}.tp-md ul,.tp-md ol{padding-left:1.2em;margin:0 0 1em}.tp-md li{margin-bottom:.5em}.tp-md a,.tp-end a{color:#bcd9a8;text-decoration:underline}.tp-md strong{color:#fff}
   .tp-md table{width:100%;border-collapse:collapse;font-size:.98rem;margin:1rem 0;display:block;overflow-x:auto}.tp-md th,.tp-md td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--tp-line);vertical-align:top;min-width:110px}.tp-md th{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--tp-mute)}
   .tp-ph{margin:0}.tp-ph img{display:block;width:100%;height:auto;border-radius:3px}.tp-ph figcaption{font-size:.85rem;color:var(--tp-mute);margin-top:.6rem}

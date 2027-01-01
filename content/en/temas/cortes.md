@@ -19,6 +19,7 @@ scenes:
     Spanish, French, British or Brazilian cuts should not be translated literally: the same name can mean different cuts. The location of *vazia*, *lombo*, *lombinho* and *posta* is still to be validated with a professional butcher.'
   diagram: cuts
 - title: The cuts, one by one.
+  id: cortes-tabela
   text: '| Cut | Where it sits | Character | Ideal method |
 
     |---|---|---|---|

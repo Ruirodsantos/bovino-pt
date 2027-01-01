@@ -1,9 +1,24 @@
 ---
-import { CUTS } from "../../scripts/cow-anatomy/cuts-data";
+import { CUTS, FONTES } from "../../scripts/cow-anatomy/cuts-data";
+import credits from "../../data/images.json";
+import { locImg, licenseLabel, href } from "../../i18n";
 import { tr, type Lang } from "../../i18n";
 interface Props { lang?: Lang }
 const { lang = "pt" } = Astro.props;
 const T = tr(lang);
+const base = import.meta.env.BASE_URL;
+const ph = locImg((credits as Record<string, any>)["carne-variedade"], lang);
+const rows: [string, string, string, string, string][] = [
+  ["onde", "Localização anatómica", "Anatomical location", "Localización anatómica", "Emplacement anatomique"],
+  ["caracteristicas", "Características da carne", "Meat characteristics", "Características de la carne", "Caractéristiques de la viande"],
+  ["textura", "Textura", "Texture", "Textura", "Texture"],
+  ["gordura", "Teor de gordura", "Fat content", "Contenido de grasa", "Teneur en matières grasses"],
+  ["metodos", "Melhores métodos de confeção", "Best cooking methods", "Mejores métodos de cocinado", "Meilleures méthodes de cuisson"],
+  ["pratos", "Pratos tradicionais portugueses", "Traditional Portuguese dishes", "Platos tradicionales portugueses", "Plats traditionnels portugais"],
+];
+const li = { pt: 1, en: 2, es: 3, fr: 4 }[lang] ?? 2;
+const pv = T("Por validar", "To be validated", "Por validar", "À valider");
+const tabela = href(lang, "viagem/cortes/") + "#cortes-tabela";
 ---
 <figure class="cv" data-cv>
   <div class="cv-stage">
@@ -26,6 +41,32 @@ const T = tr(lang);
       <details class="cv-src"><summary>{T("Fontes consultadas", "Sources consulted", "Fuentes consultadas", "Sources consultées")}</summary><ul class="cv-srcl"></ul></details>
     </aside>
   </div>
+  <details class="cv-text" open>
+    <summary>{T("Os cortes em texto", "The cuts as text", "Los cortes en texto", "Les morceaux en texte")} ({CUTS.length})</summary>
+    <div class="cv-fb">
+      <div class="cv-fb-head">
+        <div class="cv-fb-note">
+          <p><strong>{T("A vista 3D não está disponível aqui.", "The 3D view is not available here.", "La vista 3D no está disponible aquí.", "La vue 3D n’est pas disponible ici.")}</strong> {T("Precisa de JavaScript e de WebGL. Os mesmos cortes estão abaixo, em texto, e na tabela do guia.", "It needs JavaScript and WebGL. The same cuts are listed below as text, and in the guide's table.", "Necesita JavaScript y WebGL. Los mismos cortes están abajo, en texto, y en la tabla de la guía.", "Elle nécessite JavaScript et WebGL. Les mêmes morceaux figurent ci-dessous en texte et dans le tableau du guide.")}</p>
+          <p><a class="cv-fb-link" href={tabela}>{T("Ver a tabela «Os cortes, um a um» →", "See the table “The cuts, one by one” →", "Ver la tabla «Los cortes, uno a uno» →", "Voir le tableau « Les morceaux, un par un » →")}</a></p>
+        </div>
+        {ph && <figure class="cv-fb-photo"><img src={`${base}img/carne-variedade-sm.webp`} srcset={`${base}img/carne-variedade-sm.webp 480w, ${base}img/carne-variedade-md.webp 900w`} sizes="(max-width:760px) 0px, 320px" alt={ph.alt} width={ph.width} height={ph.height} loading="lazy" decoding="async" /><figcaption>{T("Fotografia ilustrativa de peças de bovino; não identifica os cortes desta lista.", "Illustrative photograph of beef pieces; it does not identify the cuts on this list.", "Fotografía ilustrativa de piezas de vacuno; no identifica los cortes de esta lista.", "Photographie illustrative de pièces de bœuf ; elle n’identifie pas les morceaux de cette liste.")} {T("Foto", "Photo", "Foto", "Photo")}: <a href={ph.source_page} rel="noopener">{ph.author}</a>, {licenseLabel(lang, ph.license)}</figcaption></figure>}
+      </div>
+      {lang !== "pt" && <p class="cv-fb-lang">{T("", "The cut cards are written in Portuguese, the language of the cut names.", "Las fichas de los cortes están en portugués, el idioma de los nombres de los cortes.", "Les fiches des morceaux sont rédigées en portugais, langue des noms des morceaux.")}</p>}
+      <div class="cv-fichas">
+        {CUTS.map((c) => (
+          <details class="cv-ficha" id={`cv-ficha-${c.id}`}>
+            <summary><span class="cv-fn">{c.nome}</span>{c.estado === "validar" && <em class="cv-tag">{T("a validar", "to be validated", "por validar", "à valider")}</em>}</summary>
+            <div class="cv-fbody">
+              {c.categoria && <p class="cv-fcat">{c.categoria}</p>}
+              {c.estado === "validar" && <p class="cv-fflag"><strong>{T("A validar", "To be validated", "Por validar", "À valider")}</strong>{c.nota ? " · " + c.nota : ""}</p>}
+              <dl>{rows.map((r) => <><dt>{r[li]}</dt><dd class={(c as any)[r[0]] === "Por validar" ? "pv" : ""}>{(c as any)[r[0]] === "Por validar" ? pv : (c as any)[r[0]]}</dd></>)}</dl>
+              <p class="cv-fsrc">{T("Fontes", "Sources", "Fuentes", "Sources")}: {c.fontes.map((f, i) => <>{i > 0 && ", "}<a href={(FONTES as any)[f].url.startsWith("http") ? (FONTES as any)[f].url : href(lang, "viagem/cortes/")} rel="noopener">{(FONTES as any)[f].nome}</a></>)}</p>
+            </div>
+          </details>
+        ))}
+      </div>
+    </div>
+  </details>
   <figcaption>{T("Modelo 3D de um bovino com as regiões sobrepostas à própria superfície. Os limites são aproximados e os nomes dos cortes variam entre regiões e talhos; as peças assinaladas «a validar» aguardam confirmação de um profissional de desmancha. A fotografia real de cada corte está em recolha.", "3D model of a bovine with the regions laid on its own surface. Boundaries are approximate and cut names vary between regions and butchers; pieces marked “to be validated” await confirmation by a cutting professional. A real photograph of each cut is being sourced.", "Modelo 3D de un bovino con las regiones superpuestas a su propia superficie. Los límites son aproximados y los nombres de los cortes varían entre regiones y carnicerías; las piezas marcadas «por validar» esperan la confirmación de un profesional del despiece. La fotografía real de cada corte está en proceso de recopilación.", "Modèle 3D d’un bovin avec les régions superposées à sa propre surface. Les limites sont approximatives et les noms des morceaux varient selon les régions et les bouchers ; les pièces signalées « à valider » attendent la confirmation d’un professionnel de la découpe. La photographie réelle de chaque morceau est en cours de collecte.")}</figcaption>
   <script type="application/json" data-lang-json set:html={JSON.stringify({ lang })} />
 </figure>
@@ -52,7 +93,12 @@ const T = tr(lang);
     const L = (...a: string[]) => a[li] ?? a[1];
     const $ = <T extends HTMLElement>(s: string) => root.querySelector<T>(s)!;
     const panel = $(".cv-panel"), tip = $(".cv-tip"), loading = $(".cv-loading"), state = $(".cv-state"), list = $(".cv-list");
+    const text = root.querySelector<HTMLDetailsElement>(".cv-text");
+    const hasGL = (() => { try { const c = document.createElement("canvas"); return !!(c.getContext("webgl2") || c.getContext("webgl")); } catch { return false; } })();
+    const toFallback = () => { root.classList.remove("cv-3d"); root.classList.add("cv-fallback"); if (text) text.open = true; document.documentElement.dataset.cv3d = "fallback"; };
     let v: any = null, started = false;
+    if (!hasGL) { toFallback(); return; }
+    root.classList.add("cv-3d"); if (text) text.open = false; if (document.documentElement.dataset.cv3d !== "fallback") document.documentElement.dataset.cv3d = "ok";
     const show = (id: string | null) => {
       panel.hidden = !id; root.classList.toggle("sel", !!id);
       list.querySelectorAll("button").forEach((b) => b.classList.toggle("on", (b as HTMLElement).dataset.id === id));
@@ -72,11 +118,11 @@ const T = tr(lang);
       v = await startCutsViewer({
         root: $(".cv-stage"), base, embed: true,
         onProgress: (p) => { ($(".cv-loading .bar i") as HTMLElement).style.width = `${Math.round(p * 100)}%`; },
-        onState: (s, m) => { loading.hidden = s !== "loading"; if (s === "error") { state.hidden = false; state.textContent = m === "WebGL" ? L("Este navegador não suporta WebGL.", "This browser does not support WebGL.", "Este navegador no es compatible con WebGL.", "Ce navigateur ne prend pas en charge WebGL.") : L("Não foi possível carregar o modelo.", "Could not load the model.", "No se pudo cargar el modelo.", "Impossible de charger le modèle."); } },
+        onState: (s, m) => { loading.hidden = s !== "loading"; if (s === "error") toFallback(); },
         onHover: (id) => { if (!id) { tip.hidden = true; return; } tip.hidden = false; tip.textContent = byId.get(id)!.nome; },
         onSelect: (id) => { show(id); if (id) tip.hidden = true; },
       });
-      (root as any).__v = v; setMode("cortes");
+      if (!v) { toFallback(); return; } (root as any).__v = v; setMode("cortes");
     };
     root.querySelectorAll<HTMLElement>("[data-mode]").forEach((b) => b.addEventListener("click", () => setMode(b.dataset.mode as any)));
     $(".cv-panel .x").addEventListener("click", () => v?.select(v.getSelected()));
@@ -89,6 +135,30 @@ const T = tr(lang);
 </script>
 
 <style is:global>
+  .cv:not(.cv-3d) .cv-stage { display: none; }
+  .cv:not(.cv-3d) > figcaption { display: none; }
+  .cv.cv-3d .cv-fb-note, .cv.cv-3d .cv-fb-photo { display: none; }
+  .cv-text { margin-top: 1rem; border: 1px solid var(--line); border-radius: 16px; background: #fffc; padding: 0 1.1rem; }
+  .cv-text > summary { cursor: pointer; font-weight: 600; padding: .9rem 0; min-height: 44px; }
+  .cv-fb { padding-bottom: 1.1rem; }
+  .cv-fb-head { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 1.4rem; align-items: start; margin-bottom: 1rem; }
+  .cv-fb-head:not(:has(.cv-fb-photo)) { grid-template-columns: 1fr; }
+  .cv-fb-note p { margin: 0 0 .6rem; line-height: 1.55; }
+  .cv-fb-link { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+  .cv-fb-photo { margin: 0; } .cv-fb-photo img { display: block; width: 100%; height: 150px; object-fit: cover; border-radius: 12px; }
+  .cv-fb-photo figcaption, .cv-fb-lang { font-size: .74rem; color: var(--muted); margin: .4rem 0 0; } .cv-fb-photo a { color: inherit; }
+  .cv-fichas { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: .5rem .8rem; align-items: start; margin-top: .8rem; }
+  .cv-ficha { border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+  .cv-ficha > summary { list-style: none; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem; align-items: center; cursor: pointer; padding: .7rem .9rem; min-height: 44px; font-weight: 600; }
+  .cv-ficha > summary::-webkit-details-marker { display: none; }
+  .cv-ficha > summary::after { content: "+"; font-weight: 400; margin-left: auto; } .cv-ficha[open] > summary::after { content: "−"; }
+  .cv-tag { white-space: nowrap; font-style: normal; font-weight: 500; font-size: .7rem; letter-spacing: .04em; text-transform: uppercase; border: 1px solid var(--gold); background: #f7efdc; color: #5a4a22; border-radius: 99px; padding: .15em .6em; }
+  .cv-fbody { padding: 0 .9rem .9rem; font-size: .9rem; } .cv-fcat { margin: 0 0 .4rem; color: var(--muted); font-size: .8rem; }
+  .cv-fflag { background: #f7efdc; border: 1px solid var(--gold); color: #5a4a22; border-radius: 8px; padding: 7px 9px; font-size: .78rem; line-height: 1.4; margin: 0 0 .4rem; }
+  .cv-fbody dl { margin: 0; } .cv-fbody dt { font-size: .66rem; letter-spacing: .09em; text-transform: uppercase; color: var(--green); margin-top: .7rem; } .cv-fbody dd { margin: 2px 0 0; line-height: 1.5; } .cv-fbody dd.pv { color: var(--muted); font-style: italic; }
+  .cv-fsrc { font-size: .75rem; color: var(--muted); margin: .8rem 0 0; } .cv-fsrc a { color: inherit; }
+  .cv-ficha:focus-within, .cv-text > summary:focus-visible { outline: 2px solid var(--green-deep); outline-offset: 2px; }
+  @media (max-width: 760px) { .cv-fb-head { grid-template-columns: 1fr; } .cv-fb-photo { display: none; } }
   .cv { margin: 1.5rem 0; }
   .cv-stage { position: relative; height: clamp(520px, 78svh, 760px); border-radius: 20px; overflow: hidden; border: 1px solid var(--line); background: radial-gradient(ellipse 80% 70% at 50% 45%, #fbf9f3 0%, #f1ece0 70%, #e6dfcf 100%); }
   .cv-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; outline: none; }

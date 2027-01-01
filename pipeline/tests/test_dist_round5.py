@@ -91,3 +91,14 @@ def test_round12_catrina_no_2019_and_joao_angelo():
     for f in (root / "content").glob("**/fichas/catrina.yaml"):
         t = f.read_text(encoding="utf-8")
         assert "2019" not in t and "João Ângelo" in t and "Port_06.pdf" in t, f
+
+
+def test_round13_cuts_viewer_has_no_webgl_fallback():
+    for u in ("anatomia-cortes", "viagem/cortes", "en/anatomia-cortes", "es/viagem/cortes", "fr/anatomia-cortes"):
+        html = (DIST / u / "index.html").read_text(encoding="utf-8")
+        assert html.count('class="cv-ficha"') == 14, u
+        assert 'id="cv-ficha-lombo"' in html and 'id="cv-ficha-vazia"' in html, u
+        assert "#cortes-tabela" in html, u
+    t = (DIST / "viagem" / "cortes" / "index.html").read_text(encoding="utf-8")
+    assert 'id="cortes-tabela"' in t
+    assert "Este navegador não suporta WebGL" not in (DIST / "anatomia-cortes" / "index.html").read_text(encoding="utf-8")
