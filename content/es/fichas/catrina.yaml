@@ -20,6 +20,12 @@ sections:
     sources: &id001
     - label: Ficha de la raza Catrina (DGAV, Libros Genealógicos)
       url: https://www.dgav.pt/wp-content/uploads/2022/11/Catrina.pdf
+  - title: "La aportación de João Ângelo"
+    paras:
+    - "Según Ana Rita Faria Azevedo, secretaria técnica de la Associação de Criadores de Gado Catrina, el ganado Catrina llegó a nuestros días gracias a la «sensibilidade e perspicácia» (sensibilidad y perspicacia) de João Ângelo, labrador y cantador popular terceirense. El texto no da fechas. Hoy, explica, los criadores mantienen la población con líneas puras, tras la caída de los efectivos por la preferencia por razas exóticas de alta producción."
+    sources:
+    - label: "Portugalidade, dic. 2023, pp. 32–33 (A. R. F. Azevedo, ACGC)"
+      url: https://portugalidademagazine.pt/wp-content/uploads/2023/12/Port_06.pdf#page=32
 - id: caracteristicas
   title: Características
   summary: Cómo se reconoce al animal.
@@ -45,7 +51,7 @@ sections:
   - title: Otras series oficiales
     paras:
     - 'Animales registrados en los libros de la raza: 36 en 2021 y 46 en 2023.'
-    - Universos y fuentes distintos — no son comparables entre sí, ni con el efectivo del censo de 2019 anterior.
+    - "Universos y fuentes distintos — no son comparables entre sí, ni con el efectivo anterior, para el que la ficha no indica año de referencia."
     sources:
     - label: DGAV — Evolución de las razas autóctonas 2017–2023
       url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/

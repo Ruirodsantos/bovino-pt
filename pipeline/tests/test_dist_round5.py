@@ -74,3 +74,20 @@ def test_agenda_round11_mirandesa_no_rotation_and_amarante_and_labels():
     assert "ainda não verificada por nós" in html
     raças = (DIST / "racas" / "index.html").read_text(encoding="utf-8")
     assert "art-tag" in raças and "Ilustração" in raças
+
+
+def test_round12_nine_breeds_without_own_photo_are_labelled_and_linked():
+    for lang in ("", "en/", "es/", "fr/"):
+        for s in ["catrina", "minhota", "marinhoa", "garvonesa", "algarvia", "preta", "jarmelista", "brava-de-lide", "brava-dos-acores"]:
+            html = (DIST / lang / "racas" / s / "index.html").read_text(encoding="utf-8")
+            assert 'class="land-tag"' in html, (lang, s)
+            assert "dgav.pt" in html or "agricultura.azores.gov.pt" in html, (lang, s)
+            low = html.lower()
+            assert "fotografia documental identificada" not in low and "documentary photograph identified" not in low, (lang, s)
+
+
+def test_round12_catrina_no_2019_and_joao_angelo():
+    root = Path(__file__).resolve().parents[2]
+    for f in (root / "content").glob("**/fichas/catrina.yaml"):
+        t = f.read_text(encoding="utf-8")
+        assert "2019" not in t and "João Ângelo" in t and "Port_06.pdf" in t, f

@@ -2,9 +2,11 @@
 import fs from "node:fs";
 import path from "node:path";
 import Base from "../layouts/Base.astro";
+import ArtTag from "../components/ArtTag.astro";
 import ToolCards from "../components/ToolCards.astro";
 import Img from "../components/proto/Img.astro";
 import credits from "../data/images.json";
+import photoCand from "../../../../data/registry/photo_candidates.json";
 import { breeds, breedL, cardPhoto, fmtDate, num, type Breed } from "../lib/data";
 import { TERRA, frase } from "../lib/proto";
 import { render } from "astro:content";
@@ -17,6 +19,8 @@ const N = breeds().length;
 const base = import.meta.env.BASE_URL;
 const bd = breedL(b.slug, lang);
 const own = cardPhoto(b.slug);
+const gal = (photoCand as any).racas?.[b.slug]?.galeria_oficial as string | undefined;
+const needsPhoto = !own || own.kind !== "raça";
 const heroC0 = own ? (credits as any)[own.id] : null;
 const heroC = locImg(heroC0, lang);
 const FRAMED = new Set(["ramo-grande-feira", "arouquesa-touro", "barrosa-festa"]);
@@ -25,6 +29,7 @@ const BG_LAND: Record<string, string> = { alentejana: "hero-alentejo", mertoleng
 const bgId0: string = b.slug === "ramo-grande" ? "terceira" : (own?.kind === "raça" ? (BG_LAND[b.slug] ?? "montado-pasto") : own?.id ?? "montado-pasto");
 const bgCount = breeds().reduce((m: Record<string, number>, x) => { const k = x.slug === "ramo-grande" ? "terceira" : (BG_LAND[x.slug] ?? "montado-pasto"); m[k] = (m[k] ?? 0) + 1; return m; }, {});
 const bgId: string | null = bgCount[bgId0] > 1 && own?.id !== bgId0 ? null : bgId0;
+const cattle = (id: string) => /bovin|vaca|boi\b|manada|cows/i.test(((credits as any)[id]?.alt ?? "") + ((credits as any)[id]?.caption ?? ""));
 const isBreedPhoto = own?.kind === "raça";
 const ficha = (await entryL("fichas", b.slug, lang))?.data ?? null;
 const prof = await entryL("racas", b.slug, lang);
@@ -108,7 +113,7 @@ const srcLine = (s?: { label: string; url: string }[]) => s && s.length > 0 ? s 
 ---
 <Base lang={lang} overlay title={T(`Raça ${b.official_name}`, `${b.official_name} breed`, `Raza ${b.official_name}`, `Race ${b.official_name}`)} description={intro}
   image={own ? `${base}img/${own.id}-lg.webp` : undefined}>
-  <section class:list={["hero", "rg", "breed-quiet-hero"]} style="min-height:92svh">
+  <section class:list={["hero", "rg", "breed-quiet-hero", needsPhoto && "has-tag"]} style="min-height:92svh">
     {bgId && <img class="bg" src={`${base}img/${bgId}-lg.webp`} srcset={`${base}img/${bgId}-md.webp 900w, ${base}img/${bgId}-lg.webp 1800w`} sizes="100vw" alt={framed ? "" : (heroC?.alt ?? "")} width={(credits as any)[bgId]?.width} height={(credits as any)[bgId]?.height} fetchpriority="high" />}
     <div class="wrap breed-hero-content">
       <a class="breed-back" href={href(lang, "racas/")}>← {T(`As ${N} raças`, `The ${N} breeds`, `Las ${N} razas`, `Les ${N} races`)}</a>
@@ -117,7 +122,7 @@ const srcLine = (s?: { label: string; url: string }[]) => s && s.length > 0 ? s 
       <p class="breed-hero-line">{frase(lang, b.slug)}</p>
       <a class="breed-discover" href="#conhecer">{T("Descobrir a raça", "Discover the breed", "Descubrir la raza", "Découvrir la race")} ↓</a>
     </div>
-    <div class="breed-hero-bottom">{!bgId ? null : bgId.endsWith("-ia") ? T("Paisagem do Alentejo", "Alentejo landscape", "Paisaje del Alentejo", "Paysage de l'Alentejo") : <>{lf((credits as any)[bgId], "caption", lang)}{(credits as any)[bgId] && <> · {T("Foto", "Photo", "Foto", "Photo")}: <a href={(credits as any)[bgId].source_page} rel="noopener" style="color:inherit">{(credits as any)[bgId].author}</a>, {licenseLabel(lang, (credits as any)[bgId].license)}</>}</>}</div>
+    <div class="breed-hero-bottom">{needsPhoto && !(bgId && bgId.endsWith("-ia")) && <span class="land-tag">{bgId ? T("Paisagem do território · fotografia da raça por obter", "Landscape of the territory · breed photograph still to be obtained", "Paisaje del territorio · fotografía de la raza por obtener", "Paysage du territoire · photographie de la race à obtenir") : T("Fotografia da raça por obter", "Breed photograph still to be obtained", "Fotografía de la raza por obtener", "Photographie de la race à obtenir")}{bgId && cattle(bgId) ? T(" · os bovinos visíveis não estão identificados como desta raça", " · the cattle visible are not identified as this breed", " · los bovinos visibles no están identificados como de esta raza", " · les bovins visibles ne sont pas identifiés comme de cette race") : ""}</span>}{!bgId ? null : bgId.endsWith("-ia") ? <><ArtTag lang={lang} pos="br" />{T("Paisagem do Alentejo", "Alentejo landscape", "Paisaje del Alentejo", "Paysage de l'Alentejo")}</> : <>{lf((credits as any)[bgId], "caption", lang)}{(credits as any)[bgId] && <> · {T("Foto", "Photo", "Foto", "Photo")}: <a href={(credits as any)[bgId].source_page} rel="noopener" style="color:inherit">{(credits as any)[bgId].author}</a>, {licenseLabel(lang, (credits as any)[bgId].license)}</>}</>}</div>
   </section>
 
   <section class="breed-introduction sec" id="conhecer">
@@ -128,7 +133,8 @@ const srcLine = (s?: { label: string; url: string }[]) => s && s.length > 0 ? s 
         <p class="lead">{intro}</p>
         <dl class="breed-facts">{facts.slice(0, 4).map((f) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}</dl>
       </div>
-      {own && <figure class="breed-intro-photo rv"><Img id={own.id} sizes="(max-width:850px) 100vw, 640px" credit lang={lang} /><figcaption>{T("Fotografia documental identificada da raça", "Documentary photograph identified as this breed", "Fotografía documental identificada de la raza", "Photographie documentaire identifiée de la race")}{own.kind !== "raça" ? T(" · imagem do território, não do animal", " · landscape, not the animal", " · imagen del territorio, no del animal", " · image du territoire, pas de l'animal") : ""}</figcaption></figure>}
+      {own && <figure class="breed-intro-photo rv"><Img id={own.id} sizes="(max-width:850px) 100vw, 640px" credit lang={lang} /><figcaption>{own.kind === "raça" ? T("Fotografia documental identificada da raça", "Documentary photograph identified as this breed", "Fotografía documental identificada de la raza", "Photographie documentaire identifiée de la race") : T("Imagem do território · não é fotografia da raça", "Image of the territory · not a photograph of the breed", "Imagen del territorio · no es fotografía de la raza", "Image du territoire · pas une photographie de la race")}</figcaption></figure>}
+      {needsPhoto && gal && <p class="photo-src rv"><a href={gal} rel="noopener noreferrer" target="_blank">{T("Ver fotografias da raça na fonte oficial", "See photographs of the breed at the official source", "Ver fotografías de la raza en la fuente oficial", "Voir les photographies de la race à la source officielle")} ↗</a></p>}
     </div>
   </section>
 
@@ -305,11 +311,11 @@ const srcLine = (s?: { label: string; url: string }[]) => s && s.length > 0 ? s 
 .breed-quiet-hero h1{font-size:clamp(3.2rem,8vw,8.8rem)!important;line-height:1.03!important;max-width:11ch;margin:.16em 0 .16em;letter-spacing:-.04em!important;text-transform:none!important;font-weight:500!important;color:white}
 .breed-hero-line{font-size:clamp(1.05rem,1.9vw,1.55rem);color:white;max-width:44ch;line-height:1.5}
 .breed-discover{display:inline-block;color:#fff!important;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.7);padding:0 0 7px;margin-top:22px;font-size:.88rem}
-.breed-hero-bottom{position:absolute;right:clamp(24px,5vw,80px);bottom:20px;z-index:2;color:rgba(255,255,255,.75);font-size:.7rem;letter-spacing:.06em}
+.land-tag{display:block;margin-bottom:6px;width:fit-content;margin-left:auto;background:rgba(10,24,20,.6);border:1px solid rgba(255,255,255,.3);color:#fff;font-size:.74rem;letter-spacing:.03em;padding:.4em .8em;border-radius:99px;text-align:right;line-height:1.35}.photo-src{grid-column:1/-1;margin:0;font-size:.85rem}.photo-src a{border-bottom:1px solid currentColor}.breed-hero-bottom{position:absolute;right:clamp(24px,5vw,80px);bottom:20px;z-index:2;color:rgba(255,255,255,.75);font-size:.7rem;letter-spacing:.06em}
 .breed-introduction{background:#f7f5ef}.breed-intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,110px);align-items:center}
 .breed-intro-copy h2{font-size:clamp(2.7rem,5vw,5rem);margin:.2em 0 .4em}.breed-intro-copy .lead{line-height:1.75;max-width:56ch}
 .breed-facts{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:38px;padding-top:24px;border-top:1px solid #d9d6ca}
 .breed-facts dt{font-size:.72rem;text-transform:uppercase;letter-spacing:.12em;color:#677468;margin-bottom:8px}.breed-facts dd{margin:0;font-size:1.15rem}
 .breed-intro-photo{margin:0}.breed-intro-photo img{display:block;width:100%;height:auto;max-height:680px;object-fit:cover;border-radius:3px}.breed-intro-photo figcaption{font-size:.75rem;color:#637267;margin-top:12px}
-@media(max-width:850px){.breed-intro-grid{grid-template-columns:1fr}.rg.breed-quiet-hero .breed-hero-content{width:calc(100% - 40px);padding:130px 0 85px!important}.breed-hero-bottom{right:20px;font-size:.6rem}.breed-quiet-hero h1{font-size:clamp(2.8rem,12vw,5rem)!important}}
+@media(max-width:850px){.rg.breed-quiet-hero.has-tag .breed-hero-content{padding-bottom:165px!important}.land-tag{margin-left:0;text-align:left;border-radius:14px}.breed-hero-bottom{left:20px}.breed-intro-grid{grid-template-columns:1fr}.rg.breed-quiet-hero .breed-hero-content{width:calc(100% - 40px);padding:130px 0 85px!important}.breed-hero-bottom{right:20px;font-size:.6rem}.breed-quiet-hero h1{font-size:clamp(2.8rem,12vw,5rem)!important}}
 </style>

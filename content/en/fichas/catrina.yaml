@@ -20,6 +20,12 @@ sections:
     sources: &id001
     - label: Ficha da raça Catrina (DGAV, Livros Genealógicos)
       url: https://www.dgav.pt/wp-content/uploads/2022/11/Catrina.pdf
+  - title: "João Ângelo’s contribution"
+    paras:
+    - "According to Ana Rita Faria Azevedo, technical secretary of the Associação de Criadores de Gado Catrina, the Catrina herd reached the present day thanks to the “sensibilidade e perspicácia” (sensitivity and insight) of João Ângelo, a farmer and popular singer from Terceira. The text gives no dates. Today, she explains, breeders keep the population going through pure lines, after numbers fell under the preference for exotic high-yield breeds."
+    sources:
+    - label: "Portugalidade, Dec. 2023, pp. 32–33 (A. R. F. Azevedo, ACGC)"
+      url: https://portugalidademagazine.pt/wp-content/uploads/2023/12/Port_06.pdf#page=32
 - id: caracteristicas
   title: Characteristics
   summary: How to recognise the animal.
@@ -45,7 +51,7 @@ sections:
   - title: Other official series
     paras:
     - 'Animals registered in the breed''s books: 36 in 2021 and 46 in 2023.'
-    - Different universes and sources — not comparable with each other, nor with the 2019 census herd above.
+    - "Different universes and sources — not comparable with each other, nor with the herd figure above, for which the sheet gives no reference year."
     sources:
     - label: DGAV — Evolution of native breeds 2017–2023
       url: https://www.dgav.pt/animais/conteudo/recursos-geneticos-animais/dados-estatisticos-grga/
