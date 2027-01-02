@@ -300,7 +300,7 @@
   },
   {
    "id": "feiras-novas-minhota",
-   "nome": "Feiras Novas — Concurso Nacional de Bovinos de Raça Minhota",
+   "nome": "Feiras Novas (Ponte de Lima) — concursos pecuários, com o Nacional de Minhota",
    "categoria": "concurso_raca",
    "regiao": "Norte",
    "municipio": "Ponte de Lima",
@@ -308,19 +308,20 @@
     "minhota"
    ],
    "mes_indicativo": 9,
-   "periodicidade": "setembro (12/9 em 2026)",
-   "periodicidade_en": "September (12 Sep in 2026)",
+   "periodicidade": "setembro (12/9 em 2026; pista de imprensa para 2027: 8–13/9, por confirmar)",
+   "periodicidade_en": "September (12 Sep in 2026; press lead for 2027: 8–13 Sep, to be confirmed)",
    "urls": [
+    "https://www.feirasnovas.pt/sabado",
     "https://auroradolima.com/regional/xxiii-concurso-nacional-de-bovinos-de-raca-minhota-arranca-no-dia-12-em-ponte-de-lima/",
-    "https://www.feirasnovas.pt/"
+    "https://www.altominho.tv/site/2026/09/17/feiras-novas-estao-de-regresso-de-8-a-13-de-setembro-de-2027/"
    ],
-   "url": "https://auroradolima.com/regional/xxiii-concurso-nacional-de-bovinos-de-raca-minhota-arranca-no-dia-12-em-ponte-de-lima/",
-   "verificado_em": "2026-12-30",
+   "url": "https://www.feirasnovas.pt/sabado",
+   "verificado_em": "2027-01-02",
    "fonte_lida": "lida",
    "pecuario": "por_confirmar",
    "estado_data": "por_confirmar",
-   "nota": "O XXIII Concurso Nacional de Bovinos de Raça Minhota arrancou a 12 de setembro às 9h30 no Expolima, em Ponte de Lima (ano deduzido da data da notícia, 7/9/2026; a notícia não nomeia o organizador). Sem data de 2027.",
-   "nota_en": "The 23rd National Minhota Cattle Contest started on 12 September at 09:30 at Expolima, Ponte de Lima (year inferred from the article date, 7 Sep 2026; the article names no organiser). No 2027 date.",
+   "nota": "Programa oficial de 2026 (sábado, 12 de setembro, a partir das 9h30, no Expolima): XXIII Concurso Nacional de Bovinos de Raça Minhota e concursos de Barrosã e de Cachena, além de aves e ovinos. É histórico, não o programa de 2027. Pista de imprensa: o Alto Minho TV (17/09/2026) escreve que o município anunciou as Feiras Novas de 2027 de 8 a 13 de setembro; a notícia não fala de concursos pecuários e não encontrámos publicação oficial direta. Por isso não marcamos 2027 como confirmado nem atribuímos raças ao futuro programa.",
+   "nota_en": "Official 2026 programme (Saturday 12 September, from 09:30, at Expolima): the 23rd National Minhota Cattle Contest plus Barrosã and Cachena contests, as well as poultry and sheep. This is history, not the 2027 programme. Press lead: Alto Minho TV (17/09/2026) writes that the municipality announced the 2027 Feiras Novas for 8–13 September; the article does not mention livestock contests and we found no direct official publication. We therefore do not mark 2027 as confirmed nor attribute breeds to the future programme.",
    "organizador": null
   },
   {

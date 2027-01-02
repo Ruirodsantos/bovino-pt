@@ -52,7 +52,7 @@ def test_agenda_watchlist_has_no_2027_dates_and_is_sourced():
     for e in d["acompanhar"]:
         assert "data_inicio" not in e and "data_fim" not in e and e["estado_data"] == "por_confirmar"
         assert 1 <= e["mes_indicativo"] <= 12 and e["fonte_lida"] in ("lida", "indicada")
-        assert all(u.startswith("https://") for u in e["urls"]) and e["verificado_em"] in ("2026-12-29", "2026-12-30")
+        assert all(u.startswith("https://") for u in e["urls"]) and e["verificado_em"] in ("2026-12-29", "2026-12-30", "2027-01-02")
     ids = [e["id"] for e in d["eventos"] + d["acompanhar"] + d["outros"]]
     assert len(ids) == len(set(ids))
     assert not any(d["acompanhar"][i].get("sintetico") for i in range(19))
@@ -102,3 +102,15 @@ def test_round13_cuts_viewer_has_no_webgl_fallback():
     t = (DIST / "viagem" / "cortes" / "index.html").read_text(encoding="utf-8")
     assert 'id="cortes-tabela"' in t
     assert "Este navegador não suporta WebGL" not in (DIST / "anatomia-cortes" / "index.html").read_text(encoding="utf-8")
+
+
+def test_round14_translations_and_ponte_de_lima():
+    root = Path(__file__).resolve().parents[2]
+    for l in ("en", "es", "fr"):
+        t = (root / f"content/{l}/descobertas/2027-01-01-abates-janeiro-outubro-2026.md").read_text(encoding="utf-8")
+        assert re.search(r"286[ ,.\u00a0\u202f]?840", t) and "ec.europa.eu/eurostat" in t
+        assert "2021" in (root / f"content/{l}/descobertas/2026-10-17-15-racas-autoctones.md").read_text(encoding="utf-8")
+    d = json.loads((root / "data/registry/agenda.json").read_text(encoding="utf-8"))
+    fn = [e for e in d["acompanhar"] if "feiras-novas" in e["id"]]
+    assert len(fn) == 1 and fn[0]["estado_data"] == "por_confirmar" and "data_inicio" not in fn[0]
+    assert any("altominho.tv" in u for u in fn[0]["urls"]) and any("feirasnovas.pt/sabado" in u for u in fn[0]["urls"])
